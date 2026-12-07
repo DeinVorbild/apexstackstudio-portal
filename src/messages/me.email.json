@@ -1,0 +1,112 @@
+{
+  "email": {
+    "title": "E-pošta",
+    "lead": "Tvoja poslovna pošta na tvom domenu – čitaj, odgovaraj i šalji direktno iz zone.",
+    "mailboxes": "Sandučići",
+    "mailboxLabel": "Sanduče",
+    "compose": "Nova poruka",
+    "search": {
+      "label": "Pretraga pošte",
+      "placeholder": "Pretraži poštu…",
+      "clear": "Obriši pretragu",
+      "results": "Rezultati za „{query}“"
+    },
+    "folders": {
+      "label": "Folderi",
+      "inbox": "Prijemno sanduče",
+      "sent": "Poslato",
+      "drafts": "Nacrti",
+      "trash": "Korpa",
+      "junk": "Neželjeno",
+      "archive": "Arhiva",
+      "flagged": "Označeno",
+      "unread": "{count} nepročitano"
+    },
+    "list": {
+      "label": "Poruke",
+      "empty": "Ovdje nema poruka.",
+      "emptySearch": "Nijedna poruka ne odgovara pretrazi.",
+      "more": "Učitaj još",
+      "loading": "Učitava se…",
+      "noSubject": "(bez naslova)",
+      "unknownSender": "Nepoznat pošiljalac",
+      "attachment": "Ima prilog",
+      "flagged": "Označeno",
+      "unread": "Nepročitano",
+      "to": "Za: {names}"
+    },
+    "reader": {
+      "empty": "Izaberi poruku da je pročitaš.",
+      "back": "Nazad na poruke",
+      "from": "Od",
+      "to": "Za",
+      "cc": "Kopija",
+      "date": "Datum",
+      "reply": "Odgovori",
+      "replyAll": "Odgovori svima",
+      "forward": "Proslijedi",
+      "delete": "Obriši",
+      "deleteForever": "U korpu",
+      "flag": "Označi",
+      "unflag": "Ukloni oznaku",
+      "markUnread": "Označi kao nepročitano",
+      "move": "Premjesti u…",
+      "moveLabel": "Premjesti poruku",
+      "attachments": "Prilozi ({count})",
+      "remoteImages": "Slike sa interneta su blokirane radi tvoje privatnosti.",
+      "showImages": "Prikaži slike",
+      "frameTitle": "Sadržaj poruke",
+      "loadError": "Poruka trenutno ne može da se otvori.",
+      "more": "Još radnji"
+    },
+    "composer": {
+      "title": "Nova poruka",
+      "titleReply": "Odgovor",
+      "titleForward": "Prosljeđivanje",
+      "from": "Od",
+      "to": "Za",
+      "cc": "Kopija",
+      "bcc": "Skrivena kopija",
+      "showCc": "Kopija / skrivena kopija",
+      "subject": "Naslov",
+      "text": "Poruka",
+      "recipientsHint": "Više adresa odvoji zarezom.",
+      "attach": "Dodaj prilog",
+      "removeAttachment": "Ukloni {name}",
+      "attachmentsTotal": "Prilozi: {size} od najviše 25 MB",
+      "send": "Pošalji",
+      "sending": "Šalje se…",
+      "discard": "Odbaci",
+      "discardConfirm": "Odbaciti poruku? Tekst neće biti sačuvan.",
+      "forwardNote": "Prilozi originalne poruke se ne šalju automatski – po potrebi ih preuzmi i dodaj.",
+      "quoteHeader": "{date}, {name} je napisao/la:",
+      "forwardHeader": "---------- Proslijeđena poruka ----------",
+      "errors": {
+        "toRequired": "Unesi barem jednog primaoca.",
+        "toInvalid": "Ova adresa nije ispravna: {address}",
+        "empty": "Napiši naslov ili tekst poruke.",
+        "tooLarge": "Prilozi su zajedno veći od 25 MB.",
+        "tooMany": "Najviše 20 priloga.",
+        "tooManyRecipients": "Najviše 50 primalaca po polju."
+      }
+    },
+    "notices": {
+      "sent": "Poruka je poslata.",
+      "sentNoCopy": "Poruka je poslata, ali kopija nije sačuvana u „Poslato“.",
+      "deleted": "Poruka je premještena u korpu.",
+      "moved": "Poruka je premještena.",
+      "markedUnread": "Poruka je označena kao nepročitana."
+    },
+    "errors": {
+      "mailUnavailable": "Trenutno ne možemo da se povežemo sa tvojim sandučetom. Pokušaj ponovo za koji minut – ako se ponavlja, javi nam se u Porukama.",
+      "generic": "Nešto nije uspjelo. Pokušaj ponovo."
+    },
+    "empty": {
+      "title": "Još nema sandučića",
+      "text": "Kad ti podesimo poslovnu e-poštu na tvom domenu, ovdje ćeš je čitati i slati. Javi nam se ako je želiš."
+    },
+    "status": {
+      "error": "Veza sa ovim sandučetom trenutno ne radi."
+    }
+  }
+}

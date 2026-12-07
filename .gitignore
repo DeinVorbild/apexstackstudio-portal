@@ -24,6 +24,6 @@ npm-debug.log*
 *.db-*
 *.sqlite*
 *.log
-logs/
-outbox/
-mail/
+/logs/
+/outbox/
+/mail/

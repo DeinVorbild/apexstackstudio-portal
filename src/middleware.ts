@@ -56,7 +56,7 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
-    // alles außer API, statischen Dateien und Bildern
-    "/((?!api/|_next/static|_next/image|favicon.ico|icon.svg|apple-icon.png|app-icon-192.png|app-icon-512.png|manifest.webmanifest|robots.txt).*)",
+    // alles außer API, Mail-Rahmen (eigene CSP), statischen Dateien und Bildern
+    "/((?!api/|okvir/|_next/static|_next/image|favicon.ico|icon.svg|apple-icon.png|app-icon-192.png|app-icon-512.png|manifest.webmanifest|robots.txt).*)",
   ],
 };

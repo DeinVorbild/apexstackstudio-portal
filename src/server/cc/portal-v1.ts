@@ -8,6 +8,11 @@ import { CcError, isCcError } from "./errors";
 import { PortalHttp } from "./http";
 import type { Ctx, PanelData } from "./panel-data";
 import {
+  mailboxesSchema,
+  mailFoldersSchema,
+  mailListSchema,
+  mailMessageSchema,
+  mailSentSchema,
   appUsageSchema,
   appsSchema,
   chatMessageSchema,
@@ -39,6 +44,13 @@ import {
   websitesSchema,
 } from "./schemas";
 import type {
+  MailFolders,
+  MailList,
+  MailListQuery,
+  MailMessage,
+  MailSendInput,
+  MailSent,
+  PortalMailboxes,
   BinaryFile,
   ChatMessage,
   InvitationInfo,
@@ -129,6 +141,15 @@ const ISSUE_TITLE = { min: 3, max: 120 };
 const ISSUE_DESCRIPTION = { min: 10, max: 4000 };
 const MAX_ISSUE_WHERE = 300;
 const ISSUE_COMMENT = { min: 5, max: 1000 };
+/** E-pošta (3d) */
+const MAILBOX_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const MAIL_ATTACHMENT_ID = /^\d{1,4}$/;
+const MAIL_MAX_UIDS = 500;
+const MAIL_MAX_RECIPIENTS = 50;
+const MAIL_MAX_SUBJECT = 500;
+const MAIL_MAX_TEXT = 200_000;
+const MAIL_MAX_ATTACHMENTS = 20;
+export const MAIL_SEND_MAX_BYTES = 25 * 1024 * 1024;
 /** Gespräch zum Ticket (Fassung 12): Kunden-Antwort */
 const TICKET_MESSAGE = { min: 1, max: 2000 };
 
@@ -143,6 +164,37 @@ function segment(value: string, field: string): string {
     throw new CcError("not_found", { detail: field });
   }
   return encodeURIComponent(value);
+}
+
+function mailbox(id: string): string {
+  if (!MAILBOX_ID.test(id)) throw new CcError("not_found", { detail: "mailbox" });
+  return id.toLowerCase();
+}
+
+function mailFolder(path: string): string {
+  // Ordnerpfade kommen aus der Ordnerliste des Postfachs (z. B. „INBOX.Sent“) – nur Länge und Steuerzeichen prüfen
+  if (path.length < 1 || path.length > 500 || /[\u0000-\u001f\u007f]/.test(path)) throw new CcError("not_found", { detail: "folder" });
+  return path;
+}
+
+function mailUid(uid: number): number {
+  if (!Number.isSafeInteger(uid) || uid < 1) throw new CcError("not_found", { detail: "uid" });
+  return uid;
+}
+
+function mailUids(uids: number[]): number[] {
+  if (uids.length < 1 || uids.length > MAIL_MAX_UIDS) throw new CcError("invalid", { fields: { uids: "count" } });
+  return uids.map(mailUid);
+}
+
+const EMAIL = /^[^\s@<>(),;:"\\]{1,64}@[^\s@<>(),;:"\\]{1,253}\.[^\s@<>(),;:"\\]{2,63}$/;
+
+function recipients(list: string[] | undefined, field: string, required: boolean): string[] {
+  const clean = (list ?? []).map((a) => a.trim()).filter(Boolean);
+  if (required && clean.length === 0) throw new CcError("invalid", { fields: { [field]: "required" } });
+  if (clean.length > MAIL_MAX_RECIPIENTS) throw new CcError("invalid", { fields: { [field]: "too_many" } });
+  for (const a of clean) if (!EMAIL.test(a)) throw new CcError("invalid", { fields: { [field]: "format" } });
+  return clean;
 }
 
 function notAvailable(): never {
@@ -550,6 +602,102 @@ export class PortalV1Adapter implements PanelData {
   // ---- ⏳ im Control Center noch nicht gebaut (Freigaben, Geschäftszahlen) -------------------
   // Sobald ein Teil dort fertig ist: hier die feste Adresse eintragen, Schema in ./schemas.ts
   // ergänzen, POST-Aufrufe mit `Idempotency-Key` senden.
+
+  // ---- E-pošta (Schnittstelle 3d) ------------------------------------------------------------
+
+  getMailboxes(ctx: Ctx): Promise<PortalMailboxes> {
+    return this.get(ctx, "/mail/mailboxes", mailboxesSchema);
+  }
+
+  getMailFolders(ctx: Ctx, mailboxId: string): Promise<MailFolders> {
+    return this.get(ctx, `/mail/${mailbox(mailboxId)}/folders`, mailFoldersSchema);
+  }
+
+  getMailMessages(ctx: Ctx, mailboxId: string, query: MailListQuery): Promise<MailList> {
+    const params = new URLSearchParams({ folder: mailFolder(query.folder) });
+    if (query.page !== undefined) params.set("page", String(Math.min(10_000, Math.max(1, Math.trunc(query.page) || 1))));
+    if (query.pageSize !== undefined) params.set("pageSize", String(Math.min(100, Math.max(10, Math.trunc(query.pageSize) || 50))));
+    const search = query.search?.trim().slice(0, 200);
+    if (search) params.set("search", search);
+    return this.get(ctx, `/mail/${mailbox(mailboxId)}/messages?${params.toString()}`, mailListSchema);
+  }
+
+  getMailMessage(ctx: Ctx, mailboxId: string, folder: string, uid: number, remoteImages: boolean): Promise<MailMessage> {
+    const params = new URLSearchParams({ folder: mailFolder(folder) });
+    if (remoteImages) params.set("remoteImages", "1");
+    return this.get(ctx, `/mail/${mailbox(mailboxId)}/messages/${mailUid(uid)}?${params.toString()}`, mailMessageSchema);
+  }
+
+  async downloadMailAttachment(ctx: Ctx, mailboxId: string, folder: string, uid: number, attachmentId: string): Promise<BinaryFile> {
+    if (!MAIL_ATTACHMENT_ID.test(attachmentId)) throw new CcError("not_found", { detail: "attachment" });
+    const params = new URLSearchParams({ folder: mailFolder(folder) });
+    const file = await this.transport().binary(
+      `/mail/${mailbox(mailboxId)}/messages/${mailUid(uid)}/attachments/${attachmentId}?${params.toString()}`,
+      ctx.key,
+      "*/*",
+    );
+    return { name: file.fileName ?? "prilog", mime: file.mime, data: file.data };
+  }
+
+  async setMailFlags(
+    ctx: Ctx,
+    mailboxId: string,
+    folder: string,
+    uids: number[],
+    flags: { seen?: boolean; flagged?: boolean },
+  ): Promise<void> {
+    if (flags.seen === undefined && flags.flagged === undefined) throw new CcError("invalid", { fields: { flags: "required" } });
+    await this.transport().json({
+      method: "POST",
+      path: `/mail/${mailbox(mailboxId)}/flags`,
+      key: ctx.key,
+      body: { folder: mailFolder(folder), uids: mailUids(uids), ...flags },
+      idempotencyKey: this.idempotencyKey(),
+    });
+  }
+
+  async moveMail(ctx: Ctx, mailboxId: string, folder: string, uids: number[], to: string): Promise<void> {
+    await this.transport().json({
+      method: "POST",
+      path: `/mail/${mailbox(mailboxId)}/move`,
+      key: ctx.key,
+      body: { folder: mailFolder(folder), uids: mailUids(uids), to: to === "trash" ? "trash" : mailFolder(to) },
+      idempotencyKey: this.idempotencyKey(),
+    });
+  }
+
+  async sendMail(ctx: Ctx, mailboxId: string, input: MailSendInput, idempotencyKey?: string): Promise<MailSent> {
+    const to = recipients(input.to, "to", true);
+    const cc = recipients(input.cc, "cc", false);
+    const bcc = recipients(input.bcc, "bcc", false);
+    const subject = input.subject.replace(/[\r\n]+/g, " ").trim();
+    if (subject.length > MAIL_MAX_SUBJECT) throw new CcError("invalid", { fields: { subject: "too_long" } });
+    if (input.text.length > MAIL_MAX_TEXT) throw new CcError("invalid", { fields: { text: "too_long" } });
+    const files = input.attachments ?? [];
+    if (files.length > MAIL_MAX_ATTACHMENTS) throw new CcError("invalid", { fields: { attachments: "too_many" } });
+    if (files.reduce((n, f) => n + f.data.byteLength, 0) > MAIL_SEND_MAX_BYTES) throw new CcError("too_large");
+    const inReplyTo = input.inReplyTo && input.inReplyTo.length <= 998 && !/[\r\n]/.test(input.inReplyTo) ? input.inReplyTo : undefined;
+    const raw = await this.transport().json({
+      method: "POST",
+      path: `/mail/${mailbox(mailboxId)}/send`,
+      key: ctx.key,
+      body: {
+        to,
+        cc,
+        bcc,
+        subject,
+        text: input.text,
+        ...(inReplyTo ? { inReplyTo } : {}),
+        attachments: files.map((f) => ({
+          filename: f.filename,
+          contentType: f.contentType,
+          base64: Buffer.from(f.data).toString("base64"),
+        })),
+      },
+      idempotencyKey: this.idempotencyKey(idempotencyKey),
+    });
+    return this.parse(mailSentSchema, raw);
+  }
 
   async getActivity(): Promise<never> { return notAvailable(); }
   async getApprovals(): Promise<never> { return notAvailable(); }

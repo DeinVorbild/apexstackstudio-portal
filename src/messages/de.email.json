@@ -1,0 +1,112 @@
+{
+  "email": {
+    "title": "E-Mail",
+    "lead": "Ihre geschäftliche E-Mail auf Ihrer eigenen Domain – lesen, beantworten und senden direkt hier.",
+    "mailboxes": "Postfächer",
+    "mailboxLabel": "Postfach",
+    "compose": "Neue Nachricht",
+    "search": {
+      "label": "E-Mails durchsuchen",
+      "placeholder": "E-Mails durchsuchen…",
+      "clear": "Suche löschen",
+      "results": "Ergebnisse für „{query}“"
+    },
+    "folders": {
+      "label": "Ordner",
+      "inbox": "Posteingang",
+      "sent": "Gesendet",
+      "drafts": "Entwürfe",
+      "trash": "Papierkorb",
+      "junk": "Spam",
+      "archive": "Archiv",
+      "flagged": "Markiert",
+      "unread": "{count} ungelesen"
+    },
+    "list": {
+      "label": "Nachrichten",
+      "empty": "Hier sind keine Nachrichten.",
+      "emptySearch": "Keine Nachricht passt zur Suche.",
+      "more": "Weitere laden",
+      "loading": "Wird geladen…",
+      "noSubject": "(kein Betreff)",
+      "unknownSender": "Unbekannter Absender",
+      "attachment": "Mit Anhang",
+      "flagged": "Markiert",
+      "unread": "Ungelesen",
+      "to": "An: {names}"
+    },
+    "reader": {
+      "empty": "Wählen Sie eine Nachricht aus, um sie zu lesen.",
+      "back": "Zurück zu den Nachrichten",
+      "from": "Von",
+      "to": "An",
+      "cc": "Kopie",
+      "date": "Datum",
+      "reply": "Antworten",
+      "replyAll": "Allen antworten",
+      "forward": "Weiterleiten",
+      "delete": "Löschen",
+      "deleteForever": "In den Papierkorb",
+      "flag": "Markieren",
+      "unflag": "Markierung entfernen",
+      "markUnread": "Als ungelesen markieren",
+      "move": "Verschieben nach…",
+      "moveLabel": "Nachricht verschieben",
+      "attachments": "Anhänge ({count})",
+      "remoteImages": "Bilder aus dem Internet sind zum Schutz Ihrer Privatsphäre blockiert.",
+      "showImages": "Bilder anzeigen",
+      "frameTitle": "Inhalt der Nachricht",
+      "loadError": "Diese Nachricht lässt sich gerade nicht öffnen.",
+      "more": "Weitere Aktionen"
+    },
+    "composer": {
+      "title": "Neue Nachricht",
+      "titleReply": "Antwort",
+      "titleForward": "Weiterleiten",
+      "from": "Von",
+      "to": "An",
+      "cc": "Kopie",
+      "bcc": "Blindkopie",
+      "showCc": "Kopie / Blindkopie",
+      "subject": "Betreff",
+      "text": "Nachricht",
+      "recipientsHint": "Mehrere Adressen mit Komma trennen.",
+      "attach": "Anhang hinzufügen",
+      "removeAttachment": "{name} entfernen",
+      "attachmentsTotal": "Anhänge: {size} von höchstens 25 MB",
+      "send": "Senden",
+      "sending": "Wird gesendet…",
+      "discard": "Verwerfen",
+      "discardConfirm": "Nachricht verwerfen? Der Text wird nicht gespeichert.",
+      "forwardNote": "Anhänge der ursprünglichen Nachricht werden nicht automatisch mitgesendet – bei Bedarf herunterladen und anhängen.",
+      "quoteHeader": "Am {date} schrieb {name}:",
+      "forwardHeader": "---------- Weitergeleitete Nachricht ----------",
+      "errors": {
+        "toRequired": "Bitte mindestens einen Empfänger angeben.",
+        "toInvalid": "Diese Adresse ist nicht gültig: {address}",
+        "empty": "Bitte Betreff oder Text eingeben.",
+        "tooLarge": "Die Anhänge sind zusammen größer als 25 MB.",
+        "tooMany": "Höchstens 20 Anhänge.",
+        "tooManyRecipients": "Höchstens 50 Empfänger je Feld."
+      }
+    },
+    "notices": {
+      "sent": "Die Nachricht wurde gesendet.",
+      "sentNoCopy": "Die Nachricht wurde gesendet, aber keine Kopie unter „Gesendet“ abgelegt.",
+      "deleted": "Die Nachricht liegt jetzt im Papierkorb.",
+      "moved": "Die Nachricht wurde verschoben.",
+      "markedUnread": "Die Nachricht ist als ungelesen markiert."
+    },
+    "errors": {
+      "mailUnavailable": "Ihr Postfach ist gerade nicht erreichbar. Bitte versuchen Sie es in einer Minute erneut – wenn es sich wiederholt, schreiben Sie uns unter „Nachrichten“.",
+      "generic": "Das hat nicht geklappt. Bitte erneut versuchen."
+    },
+    "empty": {
+      "title": "Noch keine Postfächer",
+      "text": "Sobald wir Ihre geschäftliche E-Mail auf Ihrer Domain eingerichtet haben, lesen und senden Sie sie hier. Sagen Sie uns Bescheid, wenn Sie das möchten."
+    },
+    "status": {
+      "error": "Die Verbindung zu diesem Postfach funktioniert gerade nicht."
+    }
+  }
+}

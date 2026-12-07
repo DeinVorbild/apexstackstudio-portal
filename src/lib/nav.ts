@@ -22,6 +22,8 @@ export interface NavFeatures {
   requests?: boolean;
   /** „Prijava greške“ – fehlt, solange das Control Center den Schalter nicht kennt (= aus) */
   issues?: boolean;
+  /** „E-pošta“ – fehlt bei einem älteren Control Center (= aus) */
+  mail?: boolean;
 }
 
 export type NavId =
@@ -30,6 +32,7 @@ export type NavId =
   | "visitors"
   | "uptime"
   | "messages"
+  | "mail"
   | "files"
   | "addons"
   | "issues"
@@ -55,6 +58,7 @@ export const NAV_SECTIONS: readonly NavSection[] = [
   { id: "visitors", href: "/posjete", enabled: (f) => f.visitors },
   { id: "uptime", href: "/dostupnost", enabled: (f) => f.uptime },
   { id: "messages", href: "/poruke", enabled: (f) => f.chat },
+  { id: "mail", href: "/e-posta", enabled: (f) => f.mail === true },
   { id: "files", href: "/fajlovi", enabled: (f) => f.files },
   { id: "addons", href: "/dodaci", enabled: (f) => f.requests === true },
   { id: "issues", href: "/greske", enabled: (f) => f.issues === true },
@@ -69,6 +73,7 @@ export const NAV_SECTIONS: readonly NavSection[] = [
 const TABBAR_PRIORITY: readonly NavId[] = [
   "overview",
   "messages",
+  "mail",
   "apps",
   "billing",
   "addons",

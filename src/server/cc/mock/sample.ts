@@ -282,6 +282,7 @@ const TEST: MockCustomer = {
     activity: true,
     requests: true,
     issues: true,
+    mail: true,
   },
   projects: [
     {
@@ -811,6 +812,7 @@ const ZWEITER: MockCustomer = {
     activity: false,
     requests: true,
     issues: true,
+    mail: false,
   },
   projects: [
     {
@@ -947,6 +949,7 @@ const DRITTER: MockCustomer = {
     activity: true,
     requests: false,
     issues: false,
+    mail: true,
   },
   projects: [
     {

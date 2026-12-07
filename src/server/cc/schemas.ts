@@ -1,5 +1,10 @@
 import { z } from "zod";
 import type {
+  MailFolders,
+  MailList,
+  MailMessage,
+  MailSent,
+  PortalMailboxes,
   ChatMessage,
   InvitationInfo,
   InvitationRedeemed,
@@ -78,6 +83,8 @@ export const meSchema: z.ZodType<PortalMe> = z.object({
     // ⏳ „Dodaci“ und „Prijava greške“ – das Control Center kennt die Schalter noch nicht: fehlt = aus
     requests: flag,
     issues: flag,
+    // „E-pošta“ (3d) – fehlt bei einem älteren Control Center: aus
+    mail: flag,
   }),
   preferences,
   key: z.object({ name: z.string(), expiresAt: nullableString }).catch({ name: "Kundenpanel", expiresAt: null }),
@@ -456,3 +463,86 @@ const issue = z.object({
 });
 export const issueSchema: z.ZodType<PortalIssue> = issue;
 export const issuesSchema: z.ZodType<PortalIssues> = z.object({ items: z.array(issue) });
+
+// ---- E-pošta (Schnittstelle 3d) ---------------------------------------------------------------
+
+const MAIL_ID = /^[A-Za-z0-9_-]{1,64}$/;
+const mailAddress = z.object({ name: nullableString.catch(null), address: z.string().max(320) });
+const specialUse = z.enum(["inbox", "sent", "drafts", "trash", "junk", "archive", "flagged"]).nullable().catch(null);
+
+export const mailboxesSchema: z.ZodType<PortalMailboxes> = z.object({
+  items: z.array(
+    z.object({
+      id: z.string().regex(MAIL_ID),
+      address: z.string().max(320),
+      displayName: nullableString.catch(null),
+      status: z.enum(["ok", "error", "unknown"]).catch("unknown"),
+    }),
+  ),
+});
+
+export const mailFoldersSchema: z.ZodType<MailFolders> = z.object({
+  items: z.array(
+    z.object({
+      path: z.string().min(1).max(500),
+      name: z.string().max(500),
+      specialUse,
+      total: z.number().int().nonnegative().catch(0),
+      unseen: z.number().int().nonnegative().catch(0),
+    }),
+  ),
+});
+
+export const mailListSchema: z.ZodType<MailList> = z.object({
+  folder: z.string(),
+  total: z.number().int().nonnegative(),
+  page: z.number().int().positive(),
+  pageSize: z.number().int().positive(),
+  items: z.array(
+    z.object({
+      uid: z.number().int().positive(),
+      subject: z.string().catch(""),
+      from: mailAddress.nullable().catch(null),
+      to: z.array(mailAddress).catch([]),
+      date: nullableString.catch(null),
+      seen: z.boolean().catch(true),
+      flagged: z.boolean().catch(false),
+      hasAttachments: z.boolean().catch(false),
+      preview: z.string().catch(""),
+      sizeBytes: z.number().nonnegative().catch(0),
+    }),
+  ),
+});
+
+export const mailMessageSchema: z.ZodType<MailMessage> = z.object({
+  uid: z.number().int().positive(),
+  folder: z.string(),
+  subject: z.string().catch(""),
+  from: mailAddress.nullable().catch(null),
+  to: z.array(mailAddress).catch([]),
+  cc: z.array(mailAddress).catch([]),
+  replyTo: z.array(mailAddress).catch([]),
+  date: nullableString.catch(null),
+  messageId: nullableString.catch(null),
+  seen: z.boolean().catch(true),
+  flagged: z.boolean().catch(false),
+  html: nullableString.catch(null),
+  text: nullableString.catch(null),
+  hasRemoteImages: z.boolean().catch(false),
+  attachments: z
+    .array(
+      z.object({
+        id: z.string().regex(/^\d{1,4}$/),
+        filename: z.string().max(255),
+        contentType: z.string().max(200),
+        sizeBytes: z.number().nonnegative(),
+        inline: z.boolean().catch(false),
+      }),
+    )
+    .catch([]),
+});
+
+export const mailSentSchema: z.ZodType<MailSent> = z.object({
+  sent: z.literal(true),
+  savedToSent: z.boolean().catch(false),
+});

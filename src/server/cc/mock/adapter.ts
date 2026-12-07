@@ -6,6 +6,13 @@ import { isLang } from "@/lib/langs";
 import { CcError } from "../errors";
 import type { Ctx, PanelData } from "../panel-data";
 import type {
+  MailFolders,
+  MailList,
+  MailListQuery,
+  MailMessage,
+  MailSendInput,
+  MailSent,
+  PortalMailboxes,
   BinaryFile,
   ChatMessage,
   InvitationInfo,
@@ -49,6 +56,7 @@ import type {
   TicketMessage,
   UploadInput,
 } from "../types";
+import { MockMail } from "./mail";
 import { samplePdf, sampleSvg } from "./pdf";
 import { sampleReport } from "./report";
 import {
@@ -249,6 +257,47 @@ export class MockAdapter implements PanelData {
     const def = MOCK_CUSTOMERS[user.customerKey];
     const now = Date.now();
     return { def, user, state, now, todayNo: dayNumber(now), cases, empty: cases.has("empty") };
+  }
+
+  // ---- E-pošta (Schnittstelle 3d) ------------------------------------------------------------
+
+  /** Postfächer gibt es nur, wenn der Bereich für diesen Kunden an ist – sonst wie im Control Center: keine. */
+  private mail(ctx: Ctx): MockMail {
+    const s = this.scope(ctx);
+    return new MockMail(s.def.features.mail === true && !s.empty ? s.def.key : "zweiter", s.cases.has("mail_down"));
+  }
+
+  async getMailboxes(ctx: Ctx): Promise<PortalMailboxes> {
+    return this.mail(ctx).mailboxes();
+  }
+
+  async getMailFolders(ctx: Ctx, mailboxId: string): Promise<MailFolders> {
+    return this.mail(ctx).folders(mailboxId);
+  }
+
+  async getMailMessages(ctx: Ctx, mailboxId: string, query: MailListQuery): Promise<MailList> {
+    return this.mail(ctx).list(mailboxId, query);
+  }
+
+  async getMailMessage(ctx: Ctx, mailboxId: string, folder: string, uid: number, remoteImages: boolean): Promise<MailMessage> {
+    return this.mail(ctx).message(mailboxId, folder, uid, remoteImages);
+  }
+
+  async downloadMailAttachment(ctx: Ctx, mailboxId: string, folder: string, uid: number, attachmentId: string): Promise<BinaryFile> {
+    return this.mail(ctx).attachment(mailboxId, folder, uid, attachmentId);
+  }
+
+  async setMailFlags(ctx: Ctx, mailboxId: string, folder: string, uids: number[], flags: { seen?: boolean; flagged?: boolean }): Promise<void> {
+    this.mail(ctx).flags(mailboxId, folder, uids, flags);
+  }
+
+  async moveMail(ctx: Ctx, mailboxId: string, folder: string, uids: number[], to: string): Promise<void> {
+    this.mail(ctx).move(mailboxId, folder, uids, to);
+  }
+
+  async sendMail(ctx: Ctx, mailboxId: string, input: MailSendInput): Promise<MailSent> {
+    if (input.to.length === 0) throw new CcError("invalid", { status: 400, fields: { to: "required" } });
+    return this.mail(ctx).send(mailboxId, input);
   }
 
   // ---- Registrierung ------------------------------------------------------------------------

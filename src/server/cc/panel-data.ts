@@ -1,6 +1,13 @@
 import type { Secret } from "../crypto";
 import type {
   BinaryFile,
+  MailFolders,
+  MailList,
+  MailListQuery,
+  MailMessage,
+  MailSendInput,
+  MailSent,
+  PortalMailboxes,
   ChatMessage,
   InvitationInfo,
   InvitationRedeemed,
@@ -130,6 +137,20 @@ export interface PanelData {
   sendRequestMessage(ctx: Ctx, id: string, text: string, idempotencyKey?: string): Promise<PortalRequest>;
   /** schreibt eine Kunden-Antwort ins Gespräch zur Störung (1–2000 Zeichen); abgeschlossen → conflict, fremd → not_found */
   sendIssueMessage(ctx: Ctx, id: string, text: string, idempotencyKey?: string): Promise<PortalIssue>;
+
+  // E-pošta (Schnittstelle 3d). Nie zwischengespeichert: Postfächer ändern sich laufend.
+  // Fremdes oder verborgenes Postfach → not_found; Mailserver nicht erreichbar → mail_unavailable.
+  getMailboxes(ctx: Ctx): Promise<PortalMailboxes>;
+  getMailFolders(ctx: Ctx, mailboxId: string): Promise<MailFolders>;
+  /** neueste zuerst; page ab 1, pageSize 10–100 (Vorgabe 50) */
+  getMailMessages(ctx: Ctx, mailboxId: string, query: MailListQuery): Promise<MailList>;
+  /** Öffnen markiert die Nachricht im Postfach als gelesen */
+  getMailMessage(ctx: Ctx, mailboxId: string, folder: string, uid: number, remoteImages: boolean): Promise<MailMessage>;
+  downloadMailAttachment(ctx: Ctx, mailboxId: string, folder: string, uid: number, attachmentId: string): Promise<BinaryFile>;
+  setMailFlags(ctx: Ctx, mailboxId: string, folder: string, uids: number[], flags: { seen?: boolean; flagged?: boolean }): Promise<void>;
+  /** `to`: Ordnerpfad oder „trash“ (Papierkorb des Postfachs) */
+  moveMail(ctx: Ctx, mailboxId: string, folder: string, uids: number[], to: string): Promise<void>;
+  sendMail(ctx: Ctx, mailboxId: string, input: MailSendInput, idempotencyKey?: string): Promise<MailSent>;
 }
 
 /** Namen der Funktionen, die eine Sitzung brauchen (alles außer denen mit Dienstschlüssel). */
@@ -178,6 +199,14 @@ export const SESSION_FUNCTIONS: readonly SessionFunction[] = [
   "reopenIssue",
   "sendRequestMessage",
   "sendIssueMessage",
+  "getMailboxes",
+  "getMailFolders",
+  "getMailMessages",
+  "getMailMessage",
+  "downloadMailAttachment",
+  "setMailFlags",
+  "moveMail",
+  "sendMail",
 ];
 
 type DropCtx<F> = F extends (ctx: Ctx, ...args: infer A) => infer R ? (...args: A) => R : never;
