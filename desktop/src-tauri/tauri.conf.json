@@ -1,0 +1,40 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "ApexStackStudio",
+  "mainBinaryName": "ApexStackStudio",
+  "version": "0.1.0",
+  "identifier": "com.apexstackstudio.klijent",
+  "build": {
+    "frontendDist": "../offline"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [],
+    "security": {
+      "capabilities": ["main"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg", "nsis"],
+    "category": "Business",
+    "shortDescription": "ApexStackStudio – Zona za klijente",
+    "longDescription": "Zona za klijente von ApexStackStudio: Projekte, Rechnungen, Nachrichten und E-Mail an einem Ort.",
+    "publisher": "ApexStackStudio",
+    "copyright": "© ApexStackStudio",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "macOS": {
+      "minimumSystemVersion": "11.0",
+      "signingIdentity": "-",
+      "hardenedRuntime": true
+    },
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["English", "German"],
+        "displayLanguageSelector": false
+      }
+    }
+  }
+}

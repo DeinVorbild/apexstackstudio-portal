@@ -9,7 +9,6 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
  */
 const STATIC_HEADERS = [
   { key: "X-Content-Type-Options", value: "nosniff" },
-  { key: "X-Frame-Options", value: "DENY" },
   // same-origin statt no-referrer: Bei no-referrer schicken Browser bei Formular-POSTs „Origin: null“,
   // dann schlüge die Herkunftsprüfung fehl. Nach außen geht trotzdem kein Referrer.
   { key: "Referrer-Policy", value: "same-origin" },
@@ -33,6 +32,9 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: STATIC_HEADERS },
+      // Kein Einbetten – außer dem Inhalt einer Mail in „E-pošta“, und den nur auf eigenen Seiten
+      { source: "/((?!okvir/).*)", headers: [{ key: "X-Frame-Options", value: "DENY" }] },
+      { source: "/okvir/:path*", headers: [{ key: "X-Frame-Options", value: "SAMEORIGIN" }] },
       {
         // API-Antworten sind nie Dokumente: nichts laden, nichts einbetten, nichts zwischenspeichern.
         source: "/api/:path*",

@@ -581,3 +581,37 @@ Leo: „dann können wir den Preis begründen mit einem großen Text“.
 360/390/768/1280 px ohne seitliches Überstehen, ohne Konsolenfehler; Auf- und Zuklappen (Chromium). Bild:
 `.data/screenshots/angebotstext-2026-11-24/`. Nicht geprüft: en/de im Browser, das echte Control Center.
 
+
+## Gebaut am 07.12.2026 abends, NICHT ausgerollt: „E-pošta“ (Kunden-E-Mail im Panel)
+
+Anlass: Leo will, dass Kunden ihre E-Mails (Postfächer auf ihrer Domain bei mc-host24) direkt im Programm lesen und schreiben.
+Gegenstück im Control Center: Schnittstelle Abschnitt 3d (`/api/portal/v1/mail/…`) und `features.mail` in `/me`
+(PR „Kunden-E-Mail im Portal + ApexStackStudio-Design“ im Repo apexstackstudio-control-center). Leo trägt die Postfächer
+samt Passwort im Control Center beim Kunden unter „E-Mail“ ein; das Panel sieht nie Server, Anmeldename oder Passwort.
+
+- Bereich `/e-posta` (Navigation „E-pošta“ / „Email“ / „E-Mail“, nur mit `features.mail`). Ordner, Liste (neueste zuerst,
+  50 je Seite, „Učitaj još“), Suche, Lesen, Antworten / Allen antworten / Weiterleiten, Neue Nachricht mit Anhängen (bis 20,
+  zusammen 25 MB), Markieren, Als ungelesen, In den Papierkorb, Verschieben. Mehrere Postfächer: Auswahl oben.
+  Bildschirm ab 1280 px drei Spalten, ab 1024 px zwei (Ordner als Leiste), Handy eine.
+- Inhalt einer Mail in einem eigenen Rahmen `/okvir/posta/<postfach>/<uid>`: eigene CSP (`default-src 'none'`, keine Skripte,
+  Sandbox ohne `allow-scripts`, nur auf eigenen Seiten einbettbar). Externe Bilder gesperrt bis „Prikaži slike“.
+  Dafür: Seiten-CSP `frame-src 'self'`, `X-Frame-Options` für `/okvir/` SAMEORIGIN (sonst weiter DENY), Middleware lässt
+  `/okvir/` aus.
+- Route-Handler `/api/mail/<postfach>/{folders,messages,messages/<uid>,messages/<uid>/attachments/<nr>,flags,move,send}`.
+  Anhänge immer als Download. Mailserver nicht erreichbar → 502 `mail_unavailable` mit eigener Meldung.
+- Beispieldaten: „test“ zwei Postfächer, „dritter“ eines, „zweiter“ keines (Bereich aus). Fall `APEX_CC_MOCK_CASE=mail_down`.
+  Die Beispiel-Mails liegen nur im Arbeitsspeicher (Neustart = Anfangsstand).
+- `.gitignore`: `logs/`, `outbox/`, `mail/` gelten jetzt nur im Hauptordner (vorher fiel `src/components/panel/mail/` darunter).
+
+**Geprüft:** `npx tsc --noEmit` ohne Fehler · Unit 510 Tests grün (23 neu: `mail-api`, `mail-cc`) · HTTP 18 grün · Build ohne
+Fehler · Chromium gegen den gebauten Server (strenge CSP): Lesen, Bilder-Sperre, Antworten, Senden, 1440/1180 px und iPhone 15,
+keine Konsolenfehler. **Nicht geprüft:** gegen das echte Control Center und einen echten Mailserver; en/de im Browser.
+
+## Gebaut am 07.12.2026 spät, NICHT ausgerollt: Desktop-Programm Windows/macOS (`desktop/`)
+
+Leo will ein Programm für Windows und Mac, das er an Kunden schickt. `desktop/` (Tauri 2) öffnet
+`https://portal.apexstackstudio.com` in einem eigenen Fenster; Bau über GitHub Actions „Desktop-Programm“ (`.exe`, `.dmg`).
+Sicherheit: die Seite hat keine App-Rechte; fremde Adressen und neue Fenster → Standard-Browser; Downloads → „Downloads“.
+**Geprüft:** `cargo check` und `tauri build --no-bundle` unter Linux, Start unter Xvfb gegen den gebauten Server (Anmeldeseite
+erscheint). **Nicht geprüft:** Bau und Start unter Windows/macOS (läuft erst über den Workflow), Signatur fehlt (siehe
+`desktop/README.md`). Voraussetzung: das Panel läuft unter portal.apexstackstudio.com.

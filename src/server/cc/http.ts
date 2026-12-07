@@ -80,7 +80,9 @@ async function errorFrom(res: Response): Promise<CcError> {
       return new CcError("unsupported_type", { status, detail });
     case 502:
       // nur der ausdrückliche Code – jedes andere 502 ist eine gewöhnliche Störung
-      return new CcError(code === "mail_failed" ? "mail_failed" : "unavailable", { status, detail });
+      if (code === "mail_failed") return new CcError("mail_failed", { status, detail });
+      if (code === "mail_unavailable") return new CcError("mail_unavailable", { status, detail });
+      return new CcError("unavailable", { status, detail });
     case 429: {
       const retry = Number(res.headers.get("retry-after"));
       return new CcError("rate_limited", {

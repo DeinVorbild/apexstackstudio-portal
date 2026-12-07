@@ -14,7 +14,7 @@ export function buildCsp(options: { nonce: string; dev: boolean; https: boolean 
     "img-src 'self' data: blob:",
     "font-src 'self'",
     dev ? "connect-src 'self' ws: wss:" : "connect-src 'self'",
-    "frame-src 'none'",
+    "frame-src 'self'", // nur der Rahmen für den Inhalt einer Mail (/okvir/posta)
     "frame-ancestors 'none'",
     "form-action 'self'",
     "base-uri 'self'",

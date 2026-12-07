@@ -53,6 +53,8 @@ export interface PortalFeatures {
   requests?: boolean;
   /** ⏳ „Prijava greške“: Fehler melden mit Stand. Fehlt im Control Center noch → gilt als false. */
   issues?: boolean;
+  /** „E-pošta“: Postfächer auf der Kunden-Domain (Schnittstelle 3d). Fehlt → gilt als false. */
+  mail?: boolean;
 }
 export interface PortalPreferences {
   emailNotifications: boolean;
@@ -602,4 +604,106 @@ export interface UploadInput {
   category?: FileCategory;
   /** für Wiederholungen derselben Aktion (sonst erzeugt der Adapter einen frischen) */
   idempotencyKey?: string;
+}
+
+// ---- E-pošta (Schnittstelle Abschnitt 3d) ---------------------------------------------------
+// Postfächer auf den Domains des Kunden. Das Control Center liest per IMAP und sendet per SMTP; das
+// Panel sieht nie Server, Anmeldenamen oder Passwörter.
+
+export type MailSpecialUse = "inbox" | "sent" | "drafts" | "trash" | "junk" | "archive" | "flagged";
+
+export interface PortalMailbox {
+  id: string;
+  address: string;
+  displayName: string | null;
+  /** letzter Stand der Verbindung (nur Hinweis – Fehlertexte sieht nur Leo) */
+  status: "ok" | "error" | "unknown";
+}
+export interface PortalMailboxes {
+  items: PortalMailbox[];
+}
+
+export interface MailFolder {
+  path: string;
+  name: string;
+  specialUse: MailSpecialUse | null;
+  total: number;
+  unseen: number;
+}
+export interface MailFolders {
+  items: MailFolder[];
+}
+
+export interface MailAddress {
+  name: string | null;
+  address: string;
+}
+
+export interface MailListItem {
+  uid: number;
+  subject: string;
+  from: MailAddress | null;
+  to: MailAddress[];
+  date: Timestamp | null;
+  seen: boolean;
+  flagged: boolean;
+  hasAttachments: boolean;
+  preview: string;
+  sizeBytes: number;
+}
+export interface MailList {
+  folder: string;
+  total: number;
+  page: number;
+  pageSize: number;
+  items: MailListItem[];
+}
+
+export interface MailAttachmentInfo {
+  id: string;
+  filename: string;
+  contentType: string;
+  sizeBytes: number;
+  inline: boolean;
+}
+
+export interface MailMessage {
+  uid: number;
+  folder: string;
+  subject: string;
+  from: MailAddress | null;
+  to: MailAddress[];
+  cc: MailAddress[];
+  replyTo: MailAddress[];
+  date: Timestamp | null;
+  messageId: string | null;
+  seen: boolean;
+  flagged: boolean;
+  /** vom Control Center bereinigtes HTML; externe Bilder nur auf Wunsch */
+  html: string | null;
+  text: string | null;
+  hasRemoteImages: boolean;
+  attachments: MailAttachmentInfo[];
+}
+
+export interface MailListQuery {
+  folder: string;
+  page?: number;
+  pageSize?: number;
+  search?: string;
+}
+
+export interface MailSendInput {
+  to: string[];
+  cc?: string[];
+  bcc?: string[];
+  subject: string;
+  text: string;
+  /** Message-ID der Mail, auf die geantwortet wird */
+  inReplyTo?: string;
+  attachments?: Array<{ filename: string; contentType: string; data: Uint8Array }>;
+}
+export interface MailSent {
+  sent: true;
+  savedToSent: boolean;
 }

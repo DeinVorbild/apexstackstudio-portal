@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Das Fenster zeigt nur die Seite portal.apexstackstudio.com. Diese Seite bekommt bewusst KEINE Rechte an der App (keine Befehle, kein Dateizugriff) – sie läuft wie in einem Browser.",
+  "windows": [],
+  "permissions": []
+}

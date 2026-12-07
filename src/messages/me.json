@@ -134,7 +134,8 @@
     "close": "Zatvori",
     "apps": "Aplikacije",
     "addons": "Dodaci",
-    "issues": "Prijava greške"
+    "issues": "Prijava greške",
+    "mail": "E-pošta"
   },
   "navShort": {
     "overview": "Pregled",
@@ -149,7 +150,8 @@
     "settings": "Podešavanja",
     "apps": "Aplikacije",
     "addons": "Dodaci",
-    "issues": "Greške"
+    "issues": "Greške",
+    "mail": "E-pošta"
   },
   "user": {
     "menu": "Nalog i jezik",

@@ -27,6 +27,7 @@ type ErrorCode =
   | "too_large"
   | "unsupported_type"
   | "rate_limited"
+  | "mail_unavailable"
   | "unavailable";
 
 const NO_STORE = { "Cache-Control": "no-store" } as const;
@@ -57,6 +58,9 @@ function fromCcError(err: CcError) {
       return apiError(415, "unsupported_type");
     case "rate_limited":
       return apiError(429, "rate_limited", { retryAfter: err.retryAfterSeconds ?? 30 });
+    case "mail_unavailable":
+      // Mailserver des Kunden nicht erreichbar – eigener Code, damit die Oberfläche es so sagen kann
+      return apiError(502, "mail_unavailable");
     default:
       return apiError(503, "unavailable");
   }

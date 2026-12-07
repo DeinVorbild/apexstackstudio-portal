@@ -1,0 +1,24 @@
+[package]
+name = "apexstack-klijent"
+version = "0.1.0"
+description = "ApexStackStudio – Zona za klijente als Desktop-Programm (Tauri 2)"
+authors = ["ApexStackStudio"]
+license = "UNLICENSED"
+edition = "2024"
+rust-version = "1.90"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2.8.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.13.0", features = [] }
+# Links aus Mails und fremde Seiten im Standard-Browser öffnen, geladene Dateien im Ordner zeigen
+tauri-plugin-opener = "2.7.3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

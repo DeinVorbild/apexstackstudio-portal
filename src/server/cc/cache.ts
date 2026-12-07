@@ -47,6 +47,8 @@ export const CACHE_TTL_MS: Partial<Record<SessionFunction, number>> = {
   getApprovals: MINUTE,
   getRequests: MINUTE,
   getIssues: MINUTE,
+  // Eine geöffnete Mail lädt die Seite zweimal (Kopf + Inhalt im Rahmen) – das zweite Mal aus dem Speicher
+  getMailMessage: 30 * SECOND,
 };
 
 const WRITES: ReadonlySet<SessionFunction> = new Set<SessionFunction>([
@@ -60,6 +62,9 @@ const WRITES: ReadonlySet<SessionFunction> = new Set<SessionFunction>([
   "withdrawRequest",
   "createIssue",
   "reopenIssue",
+  "setMailFlags",
+  "moveMail",
+  "sendMail",
 ]);
 
 /** Geprüfte Einladung kurz merken: Neuladen und Absenden der Seite kosten dann keinen weiteren Aufruf. */

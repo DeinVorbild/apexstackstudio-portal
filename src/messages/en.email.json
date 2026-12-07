@@ -1,0 +1,112 @@
+{
+  "email": {
+    "title": "Email",
+    "lead": "Your business email on your own domain – read, reply and send right here.",
+    "mailboxes": "Mailboxes",
+    "mailboxLabel": "Mailbox",
+    "compose": "New message",
+    "search": {
+      "label": "Search email",
+      "placeholder": "Search email…",
+      "clear": "Clear search",
+      "results": "Results for “{query}”"
+    },
+    "folders": {
+      "label": "Folders",
+      "inbox": "Inbox",
+      "sent": "Sent",
+      "drafts": "Drafts",
+      "trash": "Trash",
+      "junk": "Spam",
+      "archive": "Archive",
+      "flagged": "Flagged",
+      "unread": "{count} unread"
+    },
+    "list": {
+      "label": "Messages",
+      "empty": "No messages here.",
+      "emptySearch": "No messages match your search.",
+      "more": "Load more",
+      "loading": "Loading…",
+      "noSubject": "(no subject)",
+      "unknownSender": "Unknown sender",
+      "attachment": "Has attachment",
+      "flagged": "Flagged",
+      "unread": "Unread",
+      "to": "To: {names}"
+    },
+    "reader": {
+      "empty": "Choose a message to read it.",
+      "back": "Back to messages",
+      "from": "From",
+      "to": "To",
+      "cc": "Cc",
+      "date": "Date",
+      "reply": "Reply",
+      "replyAll": "Reply all",
+      "forward": "Forward",
+      "delete": "Delete",
+      "deleteForever": "Move to trash",
+      "flag": "Flag",
+      "unflag": "Remove flag",
+      "markUnread": "Mark as unread",
+      "move": "Move to…",
+      "moveLabel": "Move message",
+      "attachments": "Attachments ({count})",
+      "remoteImages": "Images from the internet are blocked to protect your privacy.",
+      "showImages": "Show images",
+      "frameTitle": "Message content",
+      "loadError": "This message can't be opened right now.",
+      "more": "More actions"
+    },
+    "composer": {
+      "title": "New message",
+      "titleReply": "Reply",
+      "titleForward": "Forward",
+      "from": "From",
+      "to": "To",
+      "cc": "Cc",
+      "bcc": "Bcc",
+      "showCc": "Cc / Bcc",
+      "subject": "Subject",
+      "text": "Message",
+      "recipientsHint": "Separate several addresses with commas.",
+      "attach": "Add attachment",
+      "removeAttachment": "Remove {name}",
+      "attachmentsTotal": "Attachments: {size} of max. 25 MB",
+      "send": "Send",
+      "sending": "Sending…",
+      "discard": "Discard",
+      "discardConfirm": "Discard this message? The text won't be saved.",
+      "forwardNote": "Attachments of the original message are not sent automatically – download and add them if needed.",
+      "quoteHeader": "On {date}, {name} wrote:",
+      "forwardHeader": "---------- Forwarded message ----------",
+      "errors": {
+        "toRequired": "Enter at least one recipient.",
+        "toInvalid": "This address is not valid: {address}",
+        "empty": "Write a subject or a message.",
+        "tooLarge": "Attachments add up to more than 25 MB.",
+        "tooMany": "At most 20 attachments.",
+        "tooManyRecipients": "At most 50 recipients per field."
+      }
+    },
+    "notices": {
+      "sent": "Your message was sent.",
+      "sentNoCopy": "Your message was sent, but no copy could be saved to “Sent”.",
+      "deleted": "The message was moved to the trash.",
+      "moved": "The message was moved.",
+      "markedUnread": "The message was marked as unread."
+    },
+    "errors": {
+      "mailUnavailable": "We can't reach your mailbox right now. Please try again in a minute – if it keeps happening, let us know in Messages.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "empty": {
+      "title": "No mailboxes yet",
+      "text": "Once we set up business email on your domain, you'll read and send it here. Let us know if you'd like it."
+    },
+    "status": {
+      "error": "The connection to this mailbox isn't working right now."
+    }
+  }
+}

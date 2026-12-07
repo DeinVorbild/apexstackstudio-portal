@@ -134,7 +134,8 @@
     "close": "Close",
     "apps": "Apps",
     "addons": "Add-ons",
-    "issues": "Report a problem"
+    "issues": "Report a problem",
+    "mail": "Email"
   },
   "navShort": {
     "overview": "Overview",
@@ -149,7 +150,8 @@
     "settings": "Settings",
     "apps": "Apps",
     "addons": "Add-ons",
-    "issues": "Problems"
+    "issues": "Problems",
+    "mail": "Email"
   },
   "user": {
     "menu": "Account and language",

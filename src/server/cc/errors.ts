@@ -20,6 +20,8 @@ export type CcErrorCode =
   | "unsupported_type"
   /** 502 mail_failed: Passwort-Mail konnte nicht gesendet werden */
   | "mail_failed"
+  /** 502 mail_unavailable: Mailserver des Kunden nicht erreichbar oder Anmeldung dort abgelehnt (E-pošta) */
+  | "mail_unavailable"
   /** 429 too_many_requests: Grenze erreicht (`retryAfterSeconds`) */
   | "rate_limited"
   /** 5xx, nicht erreichbar oder Panel falsch eingerichtet */
@@ -65,6 +67,7 @@ export class CcError extends Error {
       this.code === "timeout" ||
       this.code === "bad_response" ||
       this.code === "mail_failed" ||
+      this.code === "mail_unavailable" ||
       this.code === "not_available"
     );
   }
