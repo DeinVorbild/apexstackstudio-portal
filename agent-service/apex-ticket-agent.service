@@ -1,0 +1,32 @@
+[Unit]
+# HINWEIS: heißt bewusst apex-TICKET-agent, NICHT apex-agent.
+# Der Dienstname "apex-agent" gehört dem Server-Agent des Control Centers (läuft bereits).
+Description=ApexStack Ticket-Agent (Auto-Antworten im Kundenportal)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Schlüssel + Einstellungen kommen aus dieser Datei (nur root, chmod 600):
+#   ANTHROPIC_API_KEY=...        (API-Schlüssel, kostet pro Nachricht)
+#   APEX_CC_AGENT_KEY=cag_...    (Ticket-Brücke)
+#   APEX_CC_AGENT_URL=http://127.0.0.1:4100/api/agent/v1
+#   APEX_AGENT_MODE=dry          (erst dry! live erst, wenn alles geprüft ist)
+#   APEX_AGENT_MODEL=claude-sonnet-5-5
+#   APEX_AGENT_POLL=30
+EnvironmentFile=/etc/apex-ticket-agent/env
+WorkingDirectory=/opt/apex-ticket-agent
+ExecStart=/usr/bin/node /opt/apex-ticket-agent/agent.mjs run
+Restart=on-failure
+RestartSec=5
+
+# Absicherung
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+StateDirectory=apex-ticket-agent
+Environment=APEX_AGENT_STATE=/var/lib/apex-ticket-agent/state.json
+
+[Install]
+WantedBy=multi-user.target

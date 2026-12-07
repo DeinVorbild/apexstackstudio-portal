@@ -1,0 +1,647 @@
+{
+  "readCommon": {
+    "unavailable": {
+      "title": "Podaci trenutno nijesu dostupni",
+      "text": "Ne možemo da učitamo ove podatke. Pokušaj ponovo za koji minut.",
+      "retry": "Pokušaj ponovo",
+      "partTitle": "Ovaj dio trenutno nije dostupan",
+      "partText": "Pokušaj ponovo za koji minut."
+    },
+    "steps": {
+      "done": "završeno",
+      "now": "trenutno",
+      "open": "slijedi"
+    },
+    "duration": {
+      "underMinute": "manje od 1 min",
+      "minutes": "{m} min",
+      "hours": "{h} h",
+      "hoursMinutes": "{h} h {m} min",
+      "days": "{d, plural, one {# dan} few {# dana} other {# dana}}",
+      "daysHours": "{d, plural, one {# dan} few {# dana} other {# dana}} {h} h"
+    },
+    "days": {
+      "today": "danas",
+      "in": "{days, plural, one {za # dan} few {za # dana} other {za # dana}}",
+      "ago": "{days, plural, one {prije # dana} few {prije # dana} other {prije # dana}}"
+    },
+    "delta": {
+      "newLabel": "novo",
+      "text": {
+        "up": "{percent} % više nego u prethodnom periodu",
+        "down": "{percent} % manje nego u prethodnom periodu",
+        "flat": "bez promjene u odnosu na prethodni period",
+        "new": "u prethodnom periodu nije bilo ničega",
+        "none": "nema podataka za poređenje"
+      }
+    },
+    "euExcluded": "Bez posjetilaca iz EU: posjete iz Evropske unije se za ovaj sajt ne broje.",
+    "noData": "nema podataka",
+    "newTab": "otvara se u novom prozoru"
+  },
+  "overview": {
+    "status": {
+      "ok": {
+        "title": "Sve radi kako treba.",
+        "sites": "{count, plural, one {Tvoj sajt je dostupan.} few {Sva # sajta su dostupna.} other {Svih # sajtova je dostupno.}}",
+        "none": "Nema otvorenih smetnji."
+      },
+      "warning": {
+        "title": "Jedna stvar traži pažnju.",
+        "domain": "Domen <b>{name}</b> ističe {when} – {date}",
+        "ssl": "SSL sertifikat za <b>{name}</b> ističe {when} – {date}",
+        "generic": "Pogledaj rokove niže na stranici."
+      },
+      "down": {
+        "title": "{count, plural, one {Sajt trenutno nije dostupan.} few {# sajta trenutno nijesu dostupna.} other {# sajtova trenutno nije dostupno.}}",
+        "since": "<b>{name}</b> nije dostupan od {time} ({duration}).",
+        "unknownSince": "<b>{name}</b> trenutno nije dostupan.",
+        "working": "Već radimo na tome.",
+        "systemTitle": "{count, plural, one {Server trenutno ne radi.} few {# servera trenutno ne rade.} other {# servera trenutno ne radi.}}",
+        "systemSince": "<b>{name}</b> ne radi od {time} ({duration}). Aplikacije i sajt zato mogu da rade sporije ili da ne rade.",
+        "systemUnknownSince": "<b>{name}</b> trenutno ne radi."
+      },
+      "asOf": "Stanje u {time}",
+      "link": "Dostupnost"
+    },
+    "waiting": {
+      "title": "Čeka na tebe",
+      "offers": {
+        "text": "{count, plural, one {ponuda čeka tvoj odgovor} few {ponude čekaju tvoj odgovor} other {ponuda čeka tvoj odgovor}}",
+        "hint": "Pogledaj i prihvati"
+      },
+      "approvals": {
+        "text": "{count, plural, one {nacrt čeka tvoje odobrenje} few {nacrta čekaju tvoje odobrenje} other {nacrta čeka tvoje odobrenje}}",
+        "hint": "Odobri ili zatraži izmjene"
+      },
+      "messages": {
+        "text": "{count, plural, one {nepročitana poruka} few {nepročitane poruke} other {nepročitanih poruka}}",
+        "hint": "Otvori poruke"
+      }
+    },
+    "quick": {
+      "label": "Brze radnje",
+      "request": "Nova izmjena",
+      "issue": "Prijavi grešku",
+      "message": "Napiši poruku"
+    },
+    "numbers": {
+      "title": "Brojke",
+      "intro": "Posjete svih tvojih sajtova zajedno i dostupnost u posljednjih 30 dana.",
+      "open": {
+        "visitors": "Otvori Posjete",
+        "uptime": "Otvori Dostupnost"
+      },
+      "today": {
+        "label": "Posjete danas",
+        "hint": "Do sada. Ažurira se svakog sata."
+      },
+      "week": {
+        "label": "Posjete · 7 dana",
+        "versus": "u odnosu na prethodnih 7 dana"
+      },
+      "month": {
+        "label": "Posjete · 30 dana",
+        "hint": "Zbir za sve sajtove."
+      },
+      "off": {
+        "label": "Posjete",
+        "title": "Brojanje posjeta nije uključeno",
+        "text": "Za tvoj sajt još ne brojimo posjete. Zato ovdje nema brojki – to ne znači da posjeta nema."
+      },
+      "uptime": {
+        "label": "Dostupnost",
+        "lost": "30 dana · oko {duration} bez dostupnosti",
+        "full": "30 dana · bez prekida",
+        "none": "Još nema mjerenja dostupnosti."
+      }
+    },
+    "project": {
+      "details": "Detalji",
+      "site": {
+        "up": "Dostupan",
+        "down": "Nije dostupan",
+        "unknown": "Stanje nepoznato",
+        "visits": "Posjete, 7 dana: <b>{n}</b>",
+        "uptime": "Dostupnost: <b>{n}</b>"
+      },
+      "app": {
+        "ios": "iPhone",
+        "android": "Android",
+        "published": "objavljena",
+        "testing": "u testiranju",
+        "ratingSr": "prosječna ocjena"
+      }
+    },
+    "dates": {
+      "title": "Računi i rokovi",
+      "invoices": {
+        "label": "Otvoreni računi",
+        "open": "Otvori Ponude i račune",
+        "none": "Još nema računa",
+        "paid": "Sve je plaćeno",
+        "paidHint": "Nema otvorenih računa.",
+        "count": "{count, plural, one {# otvoren račun} few {# otvorena računa} other {# otvorenih računa}}",
+        "overdue": "{count, plural, one {Rok je prošao za # račun} few {Rok je prošao za # računa} other {Rok je prošao za # računa}}",
+        "onTime": "Rok plaćanja još nije prošao."
+      },
+      "expiry": {
+        "label": "Sljedeći istek",
+        "open": "Otvori Domene i održavanje",
+        "unit": "{days, plural, one {dan} few {dana} other {dana}}",
+        "expired": "Isteklo",
+        "ssl": "SSL sertifikat · {name}",
+        "domain": "Domen · {name}",
+        "on": "Ističe {date}",
+        "soon": "uskoro",
+        "none": "Nema rokova koji ističu"
+      },
+      "maintenance": {
+        "label": "Sljedeće održavanje",
+        "open": "Otvori Domene i održavanje",
+        "at": "u {time}",
+        "untitled": "Održavanje",
+        "none": "Nema zakazanog održavanja"
+      }
+    }
+  },
+  "projectDetail": {
+    "range": {
+      "label": "Period",
+      "days": "{days} dana"
+    },
+    "state": {
+      "label": "Stanje projekta",
+      "pausedTitle": "Projekat je pauziran",
+      "pausedText": "Javićemo ti čim nastavimo."
+    },
+    "next": {
+      "none": "Trenutno nema otvorenog koraka",
+      "noneText": "Čim bude nešto novo, vidjećeš to ovdje."
+    },
+    "site": {
+      "title": "Sajt {domain}",
+      "open": "Otvori sajt",
+      "status": {
+        "label": "Stanje",
+        "more": "Dostupnost",
+        "up": "Dostupan",
+        "down": "Nije dostupan",
+        "unknown": "Stanje nepoznato",
+        "since": "Nedostupan od {time}."
+      },
+      "uptime": "Dostupnost · 30 dana",
+      "latency": "Vrijeme odgovora",
+      "latencyHint": "prosjek, mjereno sa servera",
+      "speed": {
+        "label": "Brzina učitavanja",
+        "performance": "Brzina",
+        "seo": "SEO",
+        "grade": {
+          "ok": "dobro",
+          "warn": "može bolje",
+          "bad": "slabo",
+          "none": "nema podataka"
+        },
+        "hint": "Ocjene Google PageSpeed za telefon (0–100). Mjereno {date}",
+        "none": "Brzina još nije mjerena",
+        "noneText": "Čim obavimo prvo mjerenje, ocjene će stajati ovdje."
+      },
+      "visitors": {
+        "label": "Posjete",
+        "offTitle": "Brojanje posjeta nije uključeno",
+        "offText": "Za ovaj sajt još ne brojimo posjete – zato ovdje nema brojki.",
+        "chartLabel": "Posjete · {host} · {days} dana",
+        "more": "Detalji",
+        "unit": "posjeta",
+        "versus": "u odnosu na prethodnih {days} dana"
+      }
+    },
+    "apps": {
+      "title": "Aplikacija",
+      "intro": "Verzija, ocjene i korišćenje – posebno za svaku prodavnicu.",
+      "platform": {
+        "ios": "iPhone · App Store",
+        "android": "Android · Google Play"
+      },
+      "published": "Objavljena",
+      "testing": "U testiranju",
+      "testingHint": "još nije u prodavnici",
+      "version": "Verzija {version}",
+      "versionNone": "Verzija još nije poznata",
+      "ratingOutOf": "od 5",
+      "ratingStars": "Ocjena {n} od 5",
+      "ratingCount": "{count, plural, one {# ocjena} few {# ocjene} other {# ocjena}} · prosjek posljednjih 12 mjeseci",
+      "ratingNone": "Još nema ocjena",
+      "ratingNoneText": "Čim korisnici ocijene aplikaciju, prosjek će stajati ovdje.",
+      "ratingTestingText": "Ocjene stižu nakon objave u prodavnici.",
+      "downloads": {
+        "label": "Preuzimanja · 30 dana",
+        "total": "ukupno {n}",
+        "totalUnknown": "ukupan broj nije poznat",
+        "none": "još nema brojeva",
+        "testing": "broje se nakon objave"
+      },
+      "devices": {
+        "label": "Aktivni uređaji · 30 dana",
+        "atLeast": "najmanje",
+        "week": "najmanje {n} u posljednjih 7 dana",
+        "none": "još nema brojeva",
+        "hint": "„Najmanje“ zato što se broje samo uređaji na kojima su dozvoljena obavještenja."
+      },
+      "usage": {
+        "label": "Korišćenje · {days} dana"
+      },
+      "store": {
+        "ios": "Otvori u App Store-u",
+        "android": "Otvori na Google Play-u"
+      }
+    },
+    "activity": {
+      "title": "Brojke iz poslovanja",
+      "intro": "Šta se dešavalo u posljednjih {days} dana – zbir po danima, bez ličnih podataka.",
+      "unit": "u {days} dana",
+      "versus": "prethodnih {days} dana: {n}",
+      "metric": {
+        "rides": "Vožnje",
+        "orders": "Narudžbe",
+        "fault_reports": "Prijave kvarova",
+        "requests": "Zahtjevi"
+      }
+    }
+  },
+  "charts": {
+    "today": "danas",
+    "day": "Dan",
+    "visits": "Posjete",
+    "pageViews": "Prikazi stranica",
+    "downloads": "Preuzimanja",
+    "devices": "Aktivni uređaji (najmanje)",
+    "visitsAlt": "Dijagram: posjete sajta {host} po danima, posljednjih {days} dana. Strelicama lijevo i desno čitaš dan po dan.",
+    "visitsCaption": "Posjete sajta {host} po danima, posljednjih {days} dana",
+    "usageAlt": "Dijagram: korišćenje aplikacije {name} ({platform}) po danima, posljednjih {days} dana. Strelicama lijevo i desno čitaš dan po dan.",
+    "usageCaption": "Korišćenje aplikacije {name} ({platform}) po danima, posljednjih {days} dana",
+    "metricAlt": "Dijagram: {name} po danima, posljednjih {days} dana. Strelicama lijevo i desno čitaš dan po dan.",
+    "metricCaption": "{name} po danima, posljednjih {days} dana",
+    "visitorsAlt": "Dijagram: posjete i prikazi stranica sajta {host} po danima, posljednjih {days} dana. Strelicama lijevo i desno čitaš dan po dan.",
+    "visitorsCaption": "Posjete i prikazi stranica sajta {host} po danima, posljednjih {days} dana"
+  },
+  "visitors": {
+    "intro": "Koliko ljudi dolazi na tvoj sajt, odakle dolaze i šta gledaju.",
+    "site": {
+      "label": "Sajt"
+    },
+    "range": {
+      "label": "Period",
+      "days": "{days} dana"
+    },
+    "chart": {
+      "label": "{host} · {days} dana"
+    },
+    "total": {
+      "average": "Prosjek po danu",
+      "averageHint": "posjeta, bez današnjeg dana",
+      "perVisit": "Stranica po posjeti",
+      "perVisitHint": "prikazi podijeljeni posjetama",
+      "versus": "Strelice pokazuju promjenu u odnosu na prethodnih {days} dana."
+    },
+    "today": {
+      "label": "Danas do sada",
+      "labelUntil": "Danas do {until}",
+      "visits": "Posjete",
+      "yesterday": "juče do istog vremena: {n}",
+      "pageViews": "Prikazi stranica",
+      "none": "Za danas još nema podataka",
+      "live": "Brojke uživo – osvježavaju se na 5 minuta.",
+      "stored": "Brojke od posljednjeg punog sata."
+    },
+    "explain": {
+      "title": "Šta znače ove brojke",
+      "visits": "<b>Posjeta</b> je dolazak na sajt spolja – sa pretraživača, sa druge stranice ili direktno. Otprilike: jedna osoba, jedan dolazak.",
+      "pageViews": "<b>Prikaz stranice</b> je svaka stranica koja se učita. Jedna posjeta može imati više prikaza.",
+      "privacy": "Brojimo bez kolačića i bez praćenja pojedinaca. Botovi se ne računaju. Dani se računaju po UTC vremenu."
+    },
+    "details": {
+      "title": "Posljednjih 7 dana",
+      "period": "{from} – {to}",
+      "updated": "ažurirano {time}",
+      "pages": "Najgledanije stranice",
+      "referrers": "Odakle dolaze",
+      "countries": "Države",
+      "devices": "Uređaji",
+      "browsers": "Pregledači",
+      "empty": "Nema podataka za ovaj period",
+      "direct": "Direktno otvoreno",
+      "unknownCountry": "Nepoznato",
+      "device": {
+        "mobile": "Telefon",
+        "desktop": "Računar",
+        "tablet": "Tablet"
+      },
+      "load": {
+        "label": "Brzina učitavanja kod posjetilaca",
+        "p50": "Tipično učitavanje",
+        "p50Hint": "polovina posjeta je brža od ovoga",
+        "p75": "Sporije posjete",
+        "p75Hint": "tri četvrtine posjeta je brže od ovoga",
+        "none": "Još nema mjerenja"
+      }
+    },
+    "off": {
+      "title": "Brojanje posjeta nije uključeno",
+      "text": "Za tvoje sajtove još ne brojimo posjete. Zato ovdje nema brojki – to ne znači da posjeta nema. Ako želiš brojanje, javi nam se porukom."
+    }
+  },
+  "uptime": {
+    "intro": "Tvoj sajt provjeravamo svakog minuta. Ovdje vidiš svaki dan i svaki prekid – kad je počeo i koliko je trajao.",
+    "range": {
+      "label": "Period",
+      "days": "{days} dana"
+    },
+    "ongoing": {
+      "title": "{name} trenutno nije dostupan",
+      "text": "Početak: {start} · traje {duration}. Već radimo na tome.",
+      "textUnknown": "Početak: {start}. Već radimo na tome."
+    },
+    "monitor": {
+      "up": "Dostupan",
+      "down": "Nije dostupan",
+      "uptime": "Dostupnost · {days} dana",
+      "latency": "Vrijeme odgovora",
+      "latencyHint": "prosjek u periodu",
+      "incidents": "Prekidi",
+      "incidentsValue": "{count, plural, =0 {nijedan} one {# prekid} few {# prekida} other {# prekida}}",
+      "incidentsTotal": "ukupno {duration}"
+    },
+    "strip": {
+      "alt": "Dostupnost za {name} po danima, posljednjih {days} dana. Strelicama lijevo i desno čitaš dan po dan.",
+      "caption": "Dostupnost za {name} po danima, posljednjih {days} dana",
+      "day": "Dan",
+      "value": "Dostupnost",
+      "full": "{percent} · bez prekida",
+      "partial": "{percent} · oko {duration} bez dostupnosti"
+    },
+    "legend": {
+      "ok": "bez prekida",
+      "warn": "kratak prekid",
+      "bad": "duži prekid",
+      "none": "nema podataka"
+    },
+    "incidents": {
+      "title": "Prekidi",
+      "empty": "Bez prekida u posljednjih {days} dana",
+      "emptyText": "U ovom periodu nije zabilježen nijedan prekid.",
+      "start": "Početak: {time}",
+      "end": "kraj: {time}",
+      "ongoing": "još traje",
+      "unknown": "trajanje nepoznato"
+    },
+    "explain": {
+      "title": "Šta znači procenat?",
+      "text": "U {days} dana ima {minutes} minuta. Zato i dio procenta znači primjetno vrijeme bez dostupnosti:",
+      "about": "oko {duration}",
+      "none": "bez prekida"
+    },
+    "empty": {
+      "title": "Još nema sajtova pod nadzorom",
+      "text": "Čim počnemo da pratimo tvoj sajt, dostupnost će stajati ovdje."
+    }
+  },
+  "domains": {
+    "intro": "Do kada važe tvoji domeni i sertifikati i kada radimo na tvojim projektima.",
+    "list": {
+      "title": "Domeni i sertifikati",
+      "text": "Domen je adresa tvog sajta. SSL sertifikat je ono što u pregledaču daje katanac i „https“."
+    },
+    "domain": "Domen",
+    "ssl": "SSL sertifikat",
+    "expires": "Ističe {date}",
+    "validTo": "Važi do {date}",
+    "unknown": "Datum nije poznat",
+    "left": "{days, plural, one {još # dan} few {još # dana} other {još # dana}}",
+    "today": "ističe danas",
+    "expired": "{days, plural, one {isteklo prije # dana} few {isteklo prije # dana} other {isteklo prije # dana}}",
+    "empty": {
+      "title": "Još nema domena",
+      "text": "Čim povežemo tvoj domen, rokovi će stajati ovdje."
+    },
+    "maintenance": {
+      "title": "Održavanje",
+      "text": "Planirani radovi na tvojim projektima. Tokom održavanja sajt može kratko biti nedostupan.",
+      "upcoming": "Zakazano",
+      "past": "Proteklih 90 dana",
+      "untitled": "Održavanje",
+      "upcomingEmpty": "Nema zakazanog održavanja",
+      "pastEmpty": "U posljednjih 90 dana nije bilo održavanja",
+      "range": "{from}–{to}",
+      "status": {
+        "scheduled": "zakazano",
+        "active": "u toku",
+        "completed": "završeno",
+        "failed": "nije završeno"
+      }
+    }
+  },
+  "reports": {
+    "intro": "Mjesečni pregled: dostupnost, prekidi, saobraćaj, brzina i održavanje – ovdje za čitanje ili kao PDF.",
+    "months": {
+      "label": "Izaberi mjesec",
+      "year": "Godina {year}"
+    },
+    "pdf": {
+      "hint": "Isti izvještaj možeš da preuzmeš kao PDF.",
+      "download": "Preuzmi PDF",
+      "loading": "Pripremamo PDF …",
+      "other": "PDF na drugom jeziku:",
+      "notFound": "Izvještaj za ovaj mjesec nije pronađen.",
+      "later": "PDF trenutno nije dostupan. Pokušaj ponovo za koji minut."
+    },
+    "summary": {
+      "uptime": "Dostupnost",
+      "uptimeHint": "svi sajtovi, cio mjesec",
+      "incidents": "Prekidi",
+      "incidentsNone": "Bez prekida u ovom mjesecu.",
+      "incidentsTotal": "Ukupno {duration} bez dostupnosti.",
+      "incidentsUnknown": "Trajanje nije poznato.",
+      "pageViews": "Prikazi stranica",
+      "pageViewsHint": "sve učitane stranice",
+      "blocked": "Zaustavljeni napadi",
+      "blockedHint": "sumnjivi zahtjevi koje je zaštita odbila"
+    },
+    "uptime": {
+      "title": "Dostupnost po sajtu",
+      "site": "Sajt",
+      "percent": "Dostupnost",
+      "latency": "Odgovor",
+      "incidents": "Prekidi",
+      "downtime": "Bez dostupnosti",
+      "none": "bez prekida"
+    },
+    "incidents": {
+      "title": "Prekidi",
+      "empty": "Bez prekida u ovom mjesecu",
+      "start": "Početak: {time}",
+      "end": "kraj: {time}",
+      "open": "još je trajao na kraju mjeseca",
+      "unknown": "trajanje nepoznato"
+    },
+    "maintenance": {
+      "title": "Održavanje",
+      "untitled": "Održavanje",
+      "status": {
+        "scheduled": "zakazano",
+        "active": "u toku",
+        "completed": "završeno",
+        "failed": "nije završeno"
+      }
+    },
+    "traffic": {
+      "title": "Saobraćaj i zaštita",
+      "domain": "Domen",
+      "pageViews": "Prikazi",
+      "uniques": "Posjetioci",
+      "requests": "Zahtjevi",
+      "blocked": "Zaustavljeno",
+      "cached": "Iz keša",
+      "hint": "Brojke sa mreže koja štiti i ubrzava sajt. „Posjetioci“ su različite adrese po danu, sabrane za mjesec; „zahtjevi“ uključuju slike i ostale fajlove."
+    },
+    "speed": {
+      "title": "Brzina i kvalitet (Google PageSpeed, telefon)",
+      "performance": "Brzina",
+      "seo": "SEO",
+      "accessibility": "Pristupačnost",
+      "bestPractices": "Dobra praksa",
+      "lcp": "Glavni sadržaj vidljiv za {time}",
+      "measured": "mjereno {date}"
+    },
+    "apps": {
+      "title": "Aplikacije",
+      "ios": "iPhone",
+      "android": "Android",
+      "version": "Verzija {version}",
+      "versionNone": "Verzija nije poznata",
+      "reviews": "{count, plural, =0 {bez novih ocjena} one {# nova ocjena} few {# nove ocjene} other {# novih ocjena}}"
+    },
+    "domains": {
+      "title": "Domeni",
+      "expires": "Domen ističe {date}",
+      "unknown": "Istek domena nije poznat",
+      "ssl": "SSL važi do {date}",
+      "sslUnknown": "SSL nije poznat"
+    },
+    "projects": "Projekti u izvještaju",
+    "period": "Period: {from} – {to}",
+    "thin": {
+      "title": "Pojedinosti su u PDF-u",
+      "text": "Za ovaj mjesec ovdje nema pojedinačnih brojki. Cio izvještaj možeš da preuzmeš kao PDF."
+    },
+    "empty": {
+      "title": "Još nema izvještaja",
+      "text": "Prvi mjesečni izvještaj se pojavljuje ovdje čim prođe prvi mjesec."
+    }
+  },
+  "sorted": {
+    "sections": {
+      "sites": "Sajtovi",
+      "apps": "Aplikacije",
+      "system": "Sistem u pozadini",
+      "systemIntro": "Tehnika u pozadini na kojoj rade tvoje aplikacije i sajt. Ovdje samo vidiš da li sve radi – ne moraš ništa da radiš.",
+      "internal": "Interne aplikacije",
+      "internalIntro": "Aplikacije samo za tebe i tvoj tim – ne objavljuju se u App Store-u ni na Google Play-u."
+    },
+    "systemKind": {
+      "api": "Server za tvoje aplikacije",
+      "database": "Baza podataka",
+      "software": "Softver"
+    },
+    "systemStatus": {
+      "up": "Radi",
+      "down": "Ne radi",
+      "unknown": "Bez provjere"
+    },
+    "systemUptime": "Dostupnost 30 dana: <b>{n}</b>",
+    "systemProject": "Ovo je tehnika u pozadini – server na kojem rade tvoje aplikacije i sajt. Ne moraš ništa da radiš: mi pazimo da radi, a ovdje vidiš da li je dostupna.",
+    "appCard": {
+      "platform": {
+        "ios": "iPhone",
+        "android": "Android"
+      },
+      "details": "Detalji",
+      "downloads": "<b>{n}</b> preuzimanja · 30 dana",
+      "rating": "<b>{n}</b> ocjena",
+      "noPlatforms": "Prodavnice još nijesu povezane – pratimo napredak projekta.",
+      "ratingSr": "prosječna ocjena"
+    },
+    "store": {
+      "stepsLabel": "Put do prodavnice",
+      "steps": {
+        "development": "U izradi",
+        "testing": "Testiranje",
+        "in_review": "Provjera",
+        "approved": "Odobreno",
+        "live": "U prodavnici",
+        "rollout": "Objava"
+      },
+      "state": {
+        "development": "U izradi",
+        "testing": "Testiranje",
+        "in_review": "Na provjeri",
+        "approved": "Odobreno",
+        "rejected": "Traže se izmjene",
+        "live": "U prodavnici",
+        "removed": "Nije u prodavnici",
+        "rollout": "Objava u toku"
+      },
+      "storeName": {
+        "ios": "App Store",
+        "android": "Google Play"
+      },
+      "sentence": {
+        "development": "Aplikaciju još pravimo. Kad krene testiranje, vidjećeš to ovdje.",
+        "testing": "Testiramo {v, select, none {aplikaciju} other {verziju {v}}} prije slanja Apple-u na provjeru.",
+        "in_review": "{platform, select, ios {Apple} other {Google}} provjerava {v, select, none {aplikaciju} other {verziju {v}}}{since, select, none {} other { od {since}}}. To obično traje 1–3 dana.",
+        "approved": "Apple je odobrio {v, select, none {aplikaciju} other {verziju {v}}}. Objava: {date}.",
+        "approvedSoon": "Apple je odobrio {v, select, none {aplikaciju} other {verziju {v}}}. Objavljujemo je čim bude spremno.",
+        "rejected": "{platform, select, ios {Apple} other {Google}} je tražio izmjene – mi ih rješavamo i šaljemo ponovo na provjeru.",
+        "live": "U {platform, select, ios {App Store-u} other {Google Play-u}}{since, select, none {} other { od {since}}}{v, select, none {} other {, verzija {v}}}.",
+        "removed": "Aplikacija trenutno nije u prodavnici. Javićemo ti šta je sljedeće.",
+        "testingAndroid": "Testiramo {v, select, none {aplikaciju} other {verziju {v}}} prije objave na Google Play-u.",
+        "rolloutAndroid": "Objava na Google Play-u je u toku – {v, select, none {aplikaciju} other {verziju {v}}} stiže korisnicima postepeno."
+      },
+      "updateLive": "Korisnici do tada imaju verziju {live}.",
+      "reviews": {
+        "title": "Najnovije ocjene",
+        "stars": "{n} od 5 zvjezdica",
+        "version": "verzija {v}"
+      }
+    },
+    "appsPage": {
+      "intro": "Gdje je svaka aplikacija na putu do prodavnice, kakve su ocjene i koliko je preuzimanja – za iPhone i Android posebno.",
+      "emptyTitle": "Još nema aplikacija",
+      "emptyText": "Čim aplikacija bude dio tvog projekta, vidjećeš je ovdje.",
+      "project": "Projekat"
+    },
+    "uptimeGroups": {
+      "sites": "Sajtovi",
+      "system": "Sistem u pozadini",
+      "systemIntro": "Server i ostala tehnika na kojoj rade tvoje aplikacije. Ne moraš ništa da radiš – ovdje vidiš da li je sve bilo dostupno."
+    },
+    "systemSentence": {
+      "api": "Server za tvoje aplikacije i sajt – radi u pozadini, ne moraš ništa da radiš.",
+      "database": "Baza podataka tvojih aplikacija – radi u pozadini, ne moraš ništa da radiš.",
+      "software": "Softver koji radi u pozadini – ne moraš ništa da radiš."
+    },
+    "serverDown": "Ne radi od {since}. Radimo na tome.",
+    "serverLast": "Posljednji prekid: {date} · {duration}",
+    "serverClean": "Bez prekida u posljednjih 30 dana.",
+    "serverNoMonitor": "Ovaj dio još ne provjeravamo automatski.",
+    "internal": {
+      "section": "Interne aplikacije",
+      "intro": "Aplikacije samo za tebe i tvoj tim – ne objavljuju se u App Store-u ni na Google Play-u.",
+      "label": "Interna aplikacija",
+      "text": "Samo za tebe i tvoj tim. Ne objavljuje se u prodavnicama, zato ovdje nema ocjena ni preuzimanja.",
+      "version": "verzija {v}",
+      "details": "Detalji"
+    }
+  }
+}

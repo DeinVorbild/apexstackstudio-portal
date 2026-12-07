@@ -1,0 +1,186 @@
+{
+  "addons": {
+    "title": "Dodaci i izmjene",
+    "lead": "Izaberi šta želiš da dodamo ili promijenimo i pošalji nam zahtjev. Poslaćemo ti ponudu sa cijenom; kad je prihvatiš, račun ti stiže u profil.",
+    "offerWaiting": "{count, plural, one {# ponuda čeka na tebe} few {# ponude čekaju na tebe} other {# ponuda čeka na tebe}}",
+    "offerWaitingLink": "Pogledaj",
+    "project": {
+      "label": "Za koji projekat?",
+      "hint": "Lista ispod se mijenja prema projektu: sajt ili aplikacija."
+    },
+    "catalog": {
+      "title": "Šta želiš?",
+      "lead": "Izaberi jednu ili više stvari. Cijenu vidiš u ponudi, prije nego što išta prihvatiš.",
+      "groupLabel": "Dodaci i izmjene za izbor",
+      "selected": "izabrano",
+      "count": "{count, plural, =0 {Ništa nije izabrano} one {Izabrana # stvar} few {Izabrane # stvari} other {Izabrano # stvari}}",
+      "extra-language": {
+        "title": "Dodatni jezik",
+        "text": "Tvoj sajt na još jednom jeziku."
+      },
+      "extra-page": {
+        "title": "Dodatna podstranica",
+        "text": "Nova podstranica na svim jezicima sajta. Tekst nam šalješ ti."
+      },
+      "contact-form": {
+        "title": "Kontakt forma",
+        "text": "Kontakt forma na tvom sajtu, kao dodatak uz plan START."
+      },
+      "qr-menu": {
+        "title": "QR jelovnik",
+        "text": "Višejezični jelovnik sa alergenima i QR stalak, do 60 stavki."
+      },
+      "editor": {
+        "title": "Uređivač",
+        "text": "Sam mijenjaš cijene i fotografije u jednom dijelu sajta."
+      },
+      "copywriting": {
+        "title": "Pisanje tekstova",
+        "text": "Tekstove za sajt pišemo umjesto tebe."
+      },
+      "google-profile": {
+        "title": "Podešavanje Google profila firme",
+        "text": "Podešavamo Google profil tvoje firme."
+      },
+      "logo-pack": {
+        "title": "Logo u vektoru i ikonice sajta",
+        "text": "Logo u vektoru (SVG), ikonice sajta i kvadratni logo za Google."
+      },
+      "qr-poster": {
+        "title": "QR plakat ili stalak za sto",
+        "text": "Dobijaš ga spremnog za štampu."
+      },
+      "social-start": {
+        "title": "Start na društvenim mrežama",
+        "text": "Instagram Business i Facebook stranica, sa profilnom i naslovnom slikom."
+      },
+      "booking-embed": {
+        "title": "Ugradnja sistema za rezervacije",
+        "text": "U sajt ugrađujemo sistem za rezervacije ili najam koji već koristiš."
+      },
+      "site-change": {
+        "title": "Izmjena na sajtu",
+        "text": "Tekst, fotografije ili dizajn – napiši šta da promijenimo."
+      },
+      "app-feature": {
+        "title": "Nova funkcija u aplikaciji",
+        "text": "Napiši šta aplikacija treba novo da radi."
+      },
+      "app-change": {
+        "title": "Izmjena u aplikaciji",
+        "text": "Napiši šta da promijenimo u onome što već postoji."
+      },
+      "app-language": {
+        "title": "Dodatni jezik u aplikaciji",
+        "text": "Tvoja aplikacija na još jednom jeziku."
+      },
+      "other": {
+        "title": "Nešto drugo",
+        "text": "Nema na listi? Opiši nam šta ti treba."
+      }
+    },
+    "hint": {
+      "plus": "uz plan PLUS"
+    },
+    "form": {
+      "title": "Tvoj zahtjev",
+      "selectedLabel": "Izabrano",
+      "noteLabel": "Opiši šta tačno želiš",
+      "optional": "nije obavezno",
+      "required": "obavezno",
+      "noteHint": "Što više detalja napišeš, to će ponuda biti tačnija.",
+      "counter": "{count} / {max}",
+      "filesLabel": "Tvoje slike i fajlovi",
+      "filesAdd": "Dodaj slike ili fajlove",
+      "filesHint": "Do {max} fajlova · JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT ili ZIP · najviše 25 MB po fajlu",
+      "filesListLabel": "Fajlovi uz zahtjev",
+      "for": "Zahtjev za projekat: {project}",
+      "submit": "Pošalji zahtjev",
+      "sending": "Slanje …",
+      "sent": "Zahtjev je poslat. Kad ponuda bude spremna, naći ćeš je ovdje.",
+      "errors": {
+        "items": "Izaberi bar jednu stvar sa liste.",
+        "tooManyItems": "U jednom zahtjevu može najviše {max} stvari.",
+        "noteRequired": "Opiši šta želiš – bez opisa ne možemo da pripremimo ponudu.",
+        "noteTooLong": "Opis je predug. Najviše {max} znakova.",
+        "tooManyFiles": "Uz jedan zahtjev ide najviše {max} fajlova.",
+        "waitUploads": "Sačekaj da se fajlovi pošalju.",
+        "fixUploads": "Ukloni fajlove sa greškom ili ih pošalji ponovo.",
+        "gone": "Projekat ili fajl više nije dostupan. Osvježi stranicu i pokušaj ponovo."
+      }
+    },
+    "list": {
+      "title": "Tvoji zahtjevi",
+      "count": "{count, plural, one {# zahtjev} few {# zahtjeva} other {# zahtjeva}}",
+      "empty": {
+        "title": "Još nema zahtjeva",
+        "text": "Kad pošalješ prvi zahtjev, ovdje pratiš šta se s njim dešava."
+      },
+      "sentBy": "Poslato {date} · {name}",
+      "note": "Tvoj opis",
+      "files": "Prilozi",
+      "reply": "Odgovor ApexStack-a",
+      "stepsLabel": "Stanje zahtjeva",
+      "step": {
+        "sent": "Poslato",
+        "offer": "Ponuda",
+        "gift": "Poklon",
+        "accepted": "Prihvaćeno",
+        "invoice": "Račun",
+        "working": "U radu",
+        "done": "Završeno"
+      },
+      "status": {
+        "sent": "Poslato",
+        "offered": "Ponuda čeka na tebe",
+        "accepted": "Prihvaćeno",
+        "declined": "Odbijeno",
+        "closed": "Povučeno"
+      },
+      "work": {
+        "in_progress": {
+          "chip": "U radu",
+          "title": "Radimo na ovome",
+          "text": "Tvoj zahtjev je u radu. Stanje pratiš ovdje."
+        },
+        "done": {
+          "chip": "Završeno",
+          "title": "Završeno",
+          "text": "Posao po ovom zahtjevu je gotov."
+        }
+      },
+      "gift": "Poklon",
+      "free": "Besplatno",
+      "state": {
+        "sent": "Zahtjev je kod nas. Odgovor ćeš naći ovdje.",
+        "offered": "Ponuda je spremna. Pogledaj je i prihvati ako ti odgovara.",
+        "offeredGift": "Ovo ti poklanjamo. Prihvati poklon i krećemo s radom.",
+        "acceptedInvoice": "Ponuda je prihvaćena. Račun {number} je u tvom profilu, pod <link>Ponude i računi</link>.",
+        "accepted": "Ponuda je prihvaćena. Račun stiže čim ga potvrdimo; naći ćeš ga pod <link>Ponude i računi</link>.",
+        "acceptedGift": "Poklon je prihvaćen. Ovo radimo bez naknade – račun ne stiže.",
+        "acceptedFree": "Zahtjev je prihvaćen. Ovo radimo bez naknade – nema ponude ni računa.",
+        "declined": "Ovaj zahtjev je odbijen ili je ponuda istekla.",
+        "closed": "Ovaj zahtjev je povučen."
+      },
+      "offer": {
+        "label": "Ponuda {number}",
+        "giftLabel": "Poklon · ponuda {number}",
+        "free": "Besplatno",
+        "regularValue": "Redovna cijena {amount}",
+        "validUntil": "Važi do {date}",
+        "pdf": "Ponuda (PDF)",
+        "elsewhere": "Ponudu {number} naći ćeš pod <link>Ponude i računi</link>."
+      },
+      "invoicePdf": "Račun (PDF)"
+    },
+    "withdraw": {
+      "button": "Povuci zahtjev",
+      "title": "Povlačiš zahtjev?",
+      "text": "Zahtjev „{title}“ više nećemo obrađivati. Novi možeš poslati kad god želiš.",
+      "yes": "Da, povlačim",
+      "sending": "Povlačenje …",
+      "done": "Zahtjev „{title}“ je povučen.",
+      "conflict": "Ovaj zahtjev je u međuvremenu već obrađen. Lista je osvježena."
+    }
+  }
+}

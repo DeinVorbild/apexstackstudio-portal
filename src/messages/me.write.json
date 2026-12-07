@@ -1,0 +1,338 @@
+{
+  "writeCommon": {
+    "download": "Preuzmi",
+    "downloadNamed": "Preuzmi {name}",
+    "cancel": "Otkaži",
+    "close": "Zatvori",
+    "retry": "Pokušaj ponovo",
+    "you": "Ti",
+    "apexstack": "ApexStack",
+    "conversation": {
+      "title": "Razgovor",
+      "label": "Odgovori",
+      "placeholder": "Napiši poruku…",
+      "send": "Pošalji",
+      "sending": "Šalje se…",
+      "sent": "Poruka je poslata.",
+      "closed": "Ovaj razgovor je zatvoren.",
+      "required": "Napiši poruku prije slanja.",
+      "tooLong": "Poruka je predugačka (najviše {max}).",
+      "counter": "{count} / {max}",
+      "autoNote": "ApexStack asistent može odgovoriti automatski."
+    },
+    "noProject": "Bez projekta",
+    "today": "Danas",
+    "yesterday": "Juče",
+    "dateShort": "{day}. {month}",
+    "dateLong": "{day}. {month} {year}.",
+    "months": {
+      "m1": "jan",
+      "m2": "feb",
+      "m3": "mar",
+      "m4": "apr",
+      "m5": "maj",
+      "m6": "jun",
+      "m7": "jul",
+      "m8": "avg",
+      "m9": "sep",
+      "m10": "okt",
+      "m11": "nov",
+      "m12": "dec"
+    },
+    "errors": {
+      "network": "Nema veze sa serverom. Provjeri internet i pokušaj ponovo.",
+      "unavailable": "Trenutno ne možemo da završimo zahtjev. Pokušaj ponovo za koji minut.",
+      "rateLimited": "Previše zahtjeva odjednom. Sačekaj malo i pokušaj ponovo.",
+      "forbidden": "Zahtjev nije stigao sa ove stranice. Osvježi stranicu i pokušaj ponovo.",
+      "invalid": "Unos nije ispravan. Provjeri ga i pokušaj ponovo.",
+      "notFound": "Ovo više ne postoji. Osvježi stranicu."
+    },
+    "unavailable": {
+      "title": "Podaci trenutno nijesu dostupni",
+      "text": "Ne možemo da učitamo ovaj dio zone. Pokušaj ponovo za koji minut.",
+      "retry": "Pokušaj ponovo"
+    }
+  },
+  "chat": {
+    "title": "Poruke",
+    "lead": "Ovdje pišeš direktno nama. Jedan razgovor za sve tvoje projekte.",
+    "partner": "ApexStack",
+    "partnerHint": "Jedan razgovor za sve tvoje projekte",
+    "logLabel": "Razgovor sa ApexStack-om",
+    "unreadBadge": "{count, plural, one {# nepročitana poruka} few {# nepročitane poruke} other {# nepročitanih poruka}}",
+    "empty": {
+      "title": "Napiši nam prvu poruku",
+      "text": "Pitanje, ideja ili materijal za projekat – sve može ovdje. Odgovor stiže u ovaj razgovor."
+    },
+    "beginning": "Početak razgovora",
+    "loadOlder": "Učitaj starije poruke",
+    "loadingOlder": "Učitavanje …",
+    "olderFailed": "Starije poruke se nijesu učitale. Pokušaj ponovo.",
+    "newMarker": "Novo",
+    "jumpToNew": "Nove poruke",
+    "announceNew": "Nova poruka: {name}",
+    "offline": "Veza je prekinuta. Pokušavamo ponovo …",
+    "input": {
+      "label": "Poruka",
+      "placeholder": "Napiši poruku …",
+      "send": "Pošalji",
+      "hint": "Enter šalje · Shift + Enter novi red",
+      "counter": "{count} / {max}",
+      "tooLong": "Poruka je preduga. Najviše {max} znakova.",
+      "waitUploads": "Sačekaj da se fajlovi pošalju.",
+      "fixUploads": "Ukloni fajlove sa greškom ili ih pošalji ponovo."
+    },
+    "attach": {
+      "button": "Dodaj fajl",
+      "drop": "Pusti fajlove ovdje",
+      "listLabel": "Fajlovi uz poruku",
+      "waiting": "Čeka na red",
+      "uploading": "Šalje se {percent} %",
+      "done": "Spremno",
+      "remove": "Ukloni {name}",
+      "retry": "Pošalji {name} ponovo",
+      "tooMany": "Uz jednu poruku ide najviše {max} fajlova.",
+      "tooLarge": "Veći je od 25 MB.",
+      "type": "Ova vrsta fajla nije dozvoljena.",
+      "empty": "Fajl je prazan.",
+      "failed": "Slanje nije uspjelo."
+    },
+    "status": {
+      "sending": "Šalje se …",
+      "sent": "Poslato",
+      "read": "Pročitano",
+      "failed": "Nije poslato"
+    },
+    "failed": {
+      "network": "Nema veze sa serverom.",
+      "rateLimited": "Previše poruka odjednom. Sačekaj malo.",
+      "invalid": "Poruka nije prihvaćena.",
+      "unavailable": "Trenutno ne možemo da pošaljemo poruku.",
+      "retry": "Pošalji ponovo",
+      "discard": "Obriši"
+    },
+    "file": {
+      "download": "Preuzmi {name} ({size})"
+    }
+  },
+  "files": {
+    "title": "Fajlovi",
+    "lead": "Pošalji nam logo, tekstove i fotografije – i preuzmi ono što smo mi poslali tebi.",
+    "upload": {
+      "title": "Pošalji fajlove",
+      "drop": "Prevuci fajlove ovdje",
+      "dropActive": "Pusti fajlove da ih pošalješ",
+      "or": "ili",
+      "choose": "Izaberi fajlove",
+      "hint": "JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT ili ZIP · najviše 25 MB po fajlu",
+      "project": "Projekat",
+      "category": "Vrsta",
+      "queueLabel": "Fajlovi koji se šalju",
+      "waiting": "Čeka na red",
+      "uploading": "Šalje se {percent} %",
+      "done": "Poslato",
+      "remove": "Ukloni {name} sa liste",
+      "retry": "Pošalji {name} ponovo",
+      "clear": "Očisti listu",
+      "summary": "{done} od {total} poslato",
+      "allDone": "{count, plural, one {# fajl je poslat.} few {# fajla su poslata.} other {# fajlova je poslato.}}",
+      "errors": {
+        "tooLarge": "Veći je od 25 MB. Smanji fajl ili ga pošalji u više dijelova.",
+        "type": "Ova vrsta fajla nije dozvoljena. Može JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT i ZIP.",
+        "mismatch": "Sadržaj fajla ne odgovara nastavku ili vrsta nije dozvoljena.",
+        "empty": "Fajl je prazan.",
+        "project": "Izabrani projekat više nije dostupan. Osvježi stranicu.",
+        "failed": "Slanje nije uspjelo."
+      }
+    },
+    "category": {
+      "material": "Materijal",
+      "design": "Dizajn",
+      "document": "Dokument",
+      "other": "Ostalo"
+    },
+    "filter": {
+      "label": "Prikaži fajlove",
+      "all": "Svi fajlovi"
+    },
+    "list": {
+      "title": "Poslati i primljeni fajlovi",
+      "count": "{count, plural, one {# fajl} few {# fajla} other {# fajlova}}",
+      "name": "Naziv",
+      "project": "Projekat",
+      "category": "Vrsta",
+      "size": "Veličina",
+      "date": "Datum",
+      "from": "Poslao",
+      "fromApexstack": "ApexStack · {name}"
+    },
+    "empty": {
+      "title": "Još nema fajlova",
+      "text": "Čim nam pošalješ fajl ili mi tebi, pojaviće se ovdje.",
+      "filtered": "Za ovaj projekat još nema fajlova."
+    }
+  },
+  "billing": {
+    "title": "Ponude i računi",
+    "lead": "Pogledaj ponude, prihvati ih ovdje i preuzmi račune kao PDF.",
+    "pdf": "Preuzmi PDF",
+    "pdfNamed": "Preuzmi PDF: {name}",
+    "project": "Projekat",
+    "offers": {
+      "title": "Ponude",
+      "empty": "Trenutno nema ponuda."
+    },
+    "offer": {
+      "label": "Ponuda {number}",
+      "untitled": "Ponuda",
+      "sentOn": "Poslata {date}",
+      "validUntil": "Važi do {date}",
+      "textLabel": "Šta radimo",
+      "textMore": "Prikaži sve",
+      "textLess": "Prikaži manje",
+      "accept": "Prihvati ponudu",
+      "acceptGift": "Prihvati poklon",
+      "gift": "Poklon",
+      "free": "Besplatno",
+      "regularValue": "Redovna cijena {amount}",
+      "giftNote": "Poklon – bez naknade i bez računa.",
+      "acceptedBy": "Prihvaćeno: {name}, {date}",
+      "question": "Imaš pitanje ili želiš izmjenu? <link>Piši nam u porukama.</link>",
+      "status": {
+        "sent": "Čeka tvoj odgovor",
+        "accepted": "Prihvaćena",
+        "declined": "Odbijena",
+        "expired": "Istekla"
+      },
+      "confirm": {
+        "title": "Prihvataš ponudu?",
+        "text": "Prihvataš ponudu {number} na iznos od {amount}. Prihvatanje se u zoni ne može poništiti.",
+        "yes": "Da, prihvatam",
+        "sending": "Prihvatanje …"
+      },
+      "confirmGift": {
+        "title": "Prihvataš poklon?",
+        "text": "Prihvataš poklon iz ponude {number}. Ne plaćaš ništa i račun ne stiže."
+      },
+      "done": "Ponuda {number} je prihvaćena. Račun stiže u tvoj profil čim ga potvrdimo. Hvala!",
+      "doneInvoice": "Ponuda {number} je prihvaćena. Račun {invoice} je sada pod „Računi“. Hvala!",
+      "doneGift": "Poklon iz ponude {number} je prihvaćen. Krećemo s radom.",
+      "conflict": "Ova ponuda je u međuvremenu već obrađena. Lista je osvježena."
+    },
+    "invoices": {
+      "title": "Računi",
+      "empty": "Još nema računa.",
+      "open": "Za plaćanje",
+      "allPaid": "Nema otvorenih računa.",
+      "openCount": "{count, plural, one {# otvoren račun} few {# otvorena računa} other {# otvorenih računa}}",
+      "overdueCount": "{count, plural, one {# sa prošlim rokom} few {# sa prošlim rokom} other {# sa prošlim rokom}}"
+    },
+    "invoice": {
+      "label": "Račun {number}",
+      "number": "Broj",
+      "issued": "Datum",
+      "due": "Rok plaćanja",
+      "total": "Iznos",
+      "paid": "Plaćeno",
+      "state": "Stanje",
+      "issuedOn": "Izdat {date}",
+      "dueOn": "Rok {date}",
+      "paidOf": "Plaćeno {paid} od {total}",
+      "status": {
+        "open": "Otvoren",
+        "partially_paid": "Djelimično plaćen",
+        "paid": "Plaćen",
+        "overdue": "Rok je prošao",
+        "cancelled": "Storniran"
+      }
+    }
+  },
+  "approvals": {
+    "title": "Odobrenja",
+    "lead": "Pogledaj nacrt i odobri ga – ili napiši šta da promijenimo.",
+    "pending": "Čeka na tebe",
+    "done": "Odgovoreno",
+    "empty": {
+      "title": "Trenutno nema ničega za odobrenje",
+      "text": "Kad pripremimo nacrt, naći ćeš ga ovdje."
+    },
+    "nonePending": "Trenutno ništa ne čeka na tebe.",
+    "requested": "Poslato {date}",
+    "preview": "Otvori pregled",
+    "files": "Fajlovi uz nacrt",
+    "approve": "Odobri",
+    "changes": "Zatraži izmjene",
+    "comment": "Komentar",
+    "responded": "{name} · {date}",
+    "status": {
+      "pending": "Čeka odgovor",
+      "approved": "Odobreno",
+      "changes_requested": "Tražene izmjene"
+    },
+    "dialog": {
+      "approveTitle": "Odobravaš nacrt?",
+      "approveText": "Odobravaš „{title}“. Odgovor se poslije u zoni ne može promijeniti.",
+      "approveComment": "Komentar (nije obavezan)",
+      "approveSubmit": "Da, odobravam",
+      "changesTitle": "Šta da promijenimo?",
+      "changesText": "Opiši šta treba promijeniti kod „{title}“.",
+      "changesComment": "Tvoj komentar",
+      "changesSubmit": "Pošalji komentar",
+      "sending": "Slanje …",
+      "counter": "{count} / {max}",
+      "required": "Napiši šta treba promijeniti.",
+      "tooLong": "Komentar je predug. Najviše {max} znakova."
+    },
+    "result": {
+      "approved": "„{title}“ je odobren. Hvala!",
+      "changes": "Komentar za „{title}“ je poslat.",
+      "conflict": "Na ovaj nacrt je već odgovoreno. Lista je osvježena."
+    }
+  },
+  "settings": {
+    "title": "Podešavanja",
+    "lead": "Tvoj nalog, jezik, obavještenja i lozinka.",
+    "account": {
+      "title": "Nalog",
+      "name": "Ime i prezime",
+      "email": "E-mail adresa",
+      "customer": "Klijent",
+      "note": "Ime i e-mail adresu mijenjamo mi. Javi nam se u porukama."
+    },
+    "language": {
+      "title": "Jezik",
+      "text": "Jezik zone i e-mailova koje ti šaljemo.",
+      "selected": "izabrano"
+    },
+    "notifications": {
+      "title": "Obavještenja e-mailom",
+      "text": "Ako ti odgovorimo, a poruku ne pročitaš u roku od 10 minuta, šaljemo ti e-mail sa linkom ka zoni. Teksta poruke u e-mailu nema.",
+      "label": "E-mail kad stigne odgovor",
+      "on": "Uključeno",
+      "off": "Isključeno",
+      "savedOn": "Obavještenja su uključena.",
+      "savedOff": "Obavještenja su isključena.",
+      "failed": "Podešavanje nije sačuvano. Pokušaj ponovo za koji minut.",
+      "unavailable": "Ovo podešavanje trenutno nije dostupno. Pokušaj ponovo za koji minut."
+    },
+    "password": {
+      "title": "Lozinka",
+      "text": "Poslije promjene odjavljujemo sve druge uređaje. Ovaj uređaj ostaje prijavljen.",
+      "current": "Trenutna lozinka",
+      "next": "Nova lozinka",
+      "hint": "Najmanje {min} znakova.",
+      "repeat": "Ponovi novu lozinku",
+      "submit": "Promijeni lozinku",
+      "submitting": "Čuvanje …",
+      "success": "Lozinka je promijenjena. Drugi uređaji su odjavljeni.",
+      "wrongCurrent": "Trenutna lozinka nije tačna."
+    },
+    "sessions": {
+      "title": "Odjava",
+      "text": "Odjavi se sa ovog uređaja – ili sa svih uređaja odjednom.",
+      "logout": "Odjavi se",
+      "everywhere": "Odjavi se svuda",
+      "everywhereHint": "„Odjavi se svuda“ završava sve sesije, i na ovom uređaju."
+    }
+  }
+}

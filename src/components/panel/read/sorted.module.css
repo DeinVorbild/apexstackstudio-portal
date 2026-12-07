@@ -1,0 +1,255 @@
+/* Sortierte Ansicht für Kunden ohne Technik-Wissen: App-Gruppen, Store-Weg, Technik im Hintergrund.
+   Farbvariablen (--tone-…) kommen von .page in read.module.css. */
+
+/* ---- Store-Block -------------------------------------------------------------------------- */
+.store {
+  min-width: 0;
+}
+.sentence {
+  margin-top: 18px;
+  color: var(--color-site-fg-1);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+/* kleiner Fortschritt: fünf Striche */
+.mini {
+  display: inline-grid;
+  grid-template-columns: repeat(5, 14px);
+  gap: 3px;
+  flex: none;
+}
+.mini[data-steps="4"] {
+  grid-template-columns: repeat(4, 14px);
+}
+.miniStep {
+  height: 5px;
+  border-radius: 9999px;
+  background: var(--tone-none-solid);
+}
+.miniStep[data-state="done"] {
+  background: var(--color-site-fg-1);
+}
+.miniStep[data-state="now"] {
+  background: var(--color-site-accent);
+}
+.miniStep[data-state="warn"] {
+  background: var(--tone-warn-solid);
+}
+
+/* ---- App-Gruppe auf der Startseite ---------------------------------------------------------- */
+.platforms {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+.platform {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--color-site-ink-3);
+}
+.platformHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+.platformName {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-site-fg-1);
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+.platformName svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.platformState {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-site-fg-2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.platformText {
+  color: var(--color-site-fg-2);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+.platformFacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  color: var(--color-site-fg-2);
+  font-size: 0.8125rem;
+}
+.platformFacts b {
+  color: var(--color-site-fg-1);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.platformFacts span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.platformFacts svg {
+  width: 13px;
+  height: 13px;
+  flex: none;
+}
+
+/* ---- Technik im Hintergrund ----------------------------------------------------------------- */
+.systemList {
+  display: grid;
+  gap: 10px;
+}
+.systemRow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 4px 14px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: var(--color-site-ink-2);
+  box-shadow: inset 0 0 0 1px var(--color-site-line);
+}
+.systemIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--color-site-ink-3);
+  color: var(--color-site-fg-1);
+}
+.systemIcon svg {
+  width: 19px;
+  height: 19px;
+}
+.systemMain {
+  min-width: 0;
+}
+.systemName {
+  color: var(--color-site-fg-1);
+  font-weight: 650;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.systemName a {
+  color: inherit;
+  text-decoration: none;
+}
+.systemName a:hover {
+  text-decoration: underline;
+}
+.systemKind {
+  margin-top: 2px;
+  color: var(--color-site-fg-2);
+  font-size: 0.875rem;
+}
+.systemFacts {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+@container page (min-width: 620px) {
+  .systemRow {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+  .systemFacts {
+    grid-column: auto;
+    justify-content: flex-end;
+  }
+}
+
+/* ---- Bewertungen ------------------------------------------------------------------------------- */
+.reviews {
+  display: grid;
+  gap: 12px;
+}
+.review {
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--color-site-ink-3);
+}
+.reviewStars {
+  display: inline-flex;
+  gap: 2px;
+}
+.reviewStars svg {
+  width: 15px;
+  height: 15px;
+  fill: var(--tone-none-solid);
+}
+.reviewStars svg[data-on] {
+  fill: var(--color-site-accent);
+}
+.reviewTitle {
+  margin-top: 6px;
+  color: var(--color-site-fg-1);
+  font-weight: 650;
+}
+.reviewText {
+  margin-top: 4px;
+  color: var(--color-site-fg-1);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+/* ---- Seite „Aplikacije“ ------------------------------------------------------------------------ */
+.groupHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.anchor {
+  scroll-margin-top: 90px;
+}
+
+/* ---- Server-Karte ------------------------------------------------------------------------------ */
+.server {
+  min-width: 0;
+}
+.serverGrid {
+  display: grid;
+  gap: 18px;
+}
+.serverText {
+  min-width: 0;
+}
+.serverNote {
+  margin-top: 12px;
+  color: var(--color-site-fg-2);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.serverNote[data-tone="bad"] {
+  color: var(--tone-bad);
+  font-weight: 600;
+}
+@container page (min-width: 720px) {
+  .serverGrid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 26px;
+  }
+  /* mehrere Karten nebeneinander: Szene oben, Text darunter */
+  .serverGrid[data-compact] {
+    grid-template-columns: 1fr;
+  }
+}

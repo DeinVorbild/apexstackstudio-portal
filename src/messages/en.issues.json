@@ -1,0 +1,102 @@
+{
+  "issues": {
+    "title": "Report a problem",
+    "lead": "Something not working as it should? Tell us what is happening. Here you can follow how far we are with every report.",
+    "form": {
+      "title": "New report",
+      "project": "Which project?",
+      "titleLabel": "Short title",
+      "descriptionLabel": "Description",
+      "descriptionHint": "What happens, and what did you expect?",
+      "whereLabel": "Where does it happen?",
+      "whereHint": "The address of the page or the screen in the app.",
+      "optional": "optional",
+      "counter": "{count} / {max}",
+      "severityLabel": "How much does it bother you?",
+      "severity": {
+        "blocking": {
+          "title": "Blocks my work",
+          "text": "I cannot use the website or the app."
+        },
+        "annoying": {
+          "title": "Annoying",
+          "text": "It works, but it gets in the way."
+        },
+        "minor": {
+          "title": "Minor",
+          "text": "Not urgent, but it should be fixed."
+        }
+      },
+      "filesLabel": "Screenshots",
+      "filesAdd": "Add screenshots",
+      "filesHint": "Up to {max} files · JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT or ZIP · 25 MB per file at most",
+      "filesListLabel": "Files with the report",
+      "for": "Report for project: {project}",
+      "submit": "Send report",
+      "sending": "Sending …",
+      "sent": "Your report has been sent. Here you can follow how far we are.",
+      "errors": {
+        "titleShort": "Write a short title.",
+        "titleLong": "The title is too long. {max} characters at most.",
+        "descriptionShort": "Describe what happens – in at least one sentence.",
+        "descriptionLong": "The description is too long. {max} characters at most.",
+        "whereLong": "This field is too long. {max} characters at most.",
+        "severity": "Choose how much the problem bothers you.",
+        "tooManyFiles": "One report can have {max} files at most.",
+        "waitUploads": "Wait until the files have been sent.",
+        "fixUploads": "Remove the files with an error or send them again.",
+        "gone": "The project or a file is no longer available. Reload the page and try again."
+      }
+    },
+    "list": {
+      "title": "Your reports",
+      "count": "{count, plural, one {# report} other {# reports}}",
+      "empty": {
+        "title": "No reports yet",
+        "text": "If something is not working as it should, report it above. Here you can follow how far we are."
+      },
+      "sentBy": "Reported {date} · {name}",
+      "updated": "Last change: {date}",
+      "description": "Description",
+      "where": "Where it happens",
+      "files": "Attachments",
+      "reply": "Reply from ApexStack",
+      "stepsLabel": "Status of the report",
+      "step": {
+        "reported": "Reported",
+        "in_progress": "In progress",
+        "resolved": "Resolved"
+      },
+      "status": {
+        "reported": "Reported",
+        "in_progress": "In progress",
+        "resolved": "Resolved",
+        "rejected": "Not an error"
+      },
+      "severity": {
+        "blocking": "Blocks my work",
+        "annoying": "Annoying",
+        "minor": "Minor"
+      },
+      "state": {
+        "reported": "We have your report. Here you will see when we start working on it.",
+        "in_progress": "We are working on this.",
+        "resolved": "This is resolved. If it still does not work, let us know.",
+        "rejected": "We did not find an error here. If it still happens, let us know."
+      }
+    },
+    "reopen": {
+      "button": "Still not working",
+      "title": "Still not working?",
+      "text": "Tell us what still happens with “{title}”. We will open the report again.",
+      "label": "Your comment",
+      "counter": "{count} / {max}",
+      "submit": "Send",
+      "sending": "Sending …",
+      "required": "Tell us what still does not work.",
+      "tooLong": "The comment is too long. {max} characters at most.",
+      "done": "The report “{title}” is open again.",
+      "conflict": "This report has already been changed in the meantime. The list is up to date now."
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Kundenbereich",
+    "description": "Kundenbereich von ApexStackStudio: Ihre Projekte an einem Ort."
+  },
+  "common": {
+    "zone": "Kundenbereich",
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache",
+    "languageCurrent": "Sprache: {name}",
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort verbergen",
+    "backToLogin": "Zurück zur Anmeldung",
+    "backToSite": "Zurück zur Website",
+    "newTab": "öffnet in einem neuen Fenster"
+  },
+  "errors": {
+    "field": {
+      "required": "Dieses Feld ist erforderlich.",
+      "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "tooShort": "Das Passwort braucht mindestens {min} Zeichen.",
+      "tooLong": "Die Eingabe ist zu lang.",
+      "mismatch": "Die Passwörter stimmen nicht überein.",
+      "sameAsOld": "Das neue Passwort muss sich vom alten unterscheiden."
+    },
+    "form": {
+      "check": "Bitte prüfen Sie die markierten Felder.",
+      "origin": "Die Anfrage kam nicht von dieser Seite. Bitte laden Sie die Seite neu und versuchen Sie es noch einmal.",
+      "credentials": "E-Mail-Adresse oder Passwort stimmen nicht.",
+      "locked": "Zu viele Fehlversuche. Bitte versuchen Sie es in {minutes, plural, one {# Minute} other {# Minuten}} noch einmal.",
+      "refused": "Der Zugang für dieses Konto ist abgeschaltet. Bitte wenden Sie sich an ApexStack.",
+      "unavailable": "Das geht im Moment nicht. Bitte versuchen Sie es in einer Minute noch einmal.",
+      "rateLimited": "Zu viele Versuche. Bitte warten Sie kurz und versuchen Sie es noch einmal.",
+      "invitationInvalid": "Die Einladung gilt nicht mehr. Bitte wenden Sie sich an ApexStack, wir senden Ihnen eine neue.",
+      "emailTaken": "Für diese E-Mail-Adresse gibt es schon ein Konto. Bitte melden Sie sich an.",
+      "tokenInvalid": "Der Link gilt nicht mehr. Bitte fordern Sie einen neuen an."
+    }
+  },
+  "login": {
+    "title": "Anmelden",
+    "lead": "Melden Sie sich an, um Ihre Projekte zu sehen.",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "forgot": "Passwort vergessen?",
+    "submit": "Anmelden",
+    "submitting": "Anmeldung läuft …",
+    "invited": "Ein Konto entsteht über eine Einladung. Den Link erhalten Sie von uns per E-Mail.",
+    "notice": {
+      "loggedOut": "Sie sind abgemeldet.",
+      "passwordChanged": "Ihr Passwort wurde geändert. Bitte melden Sie sich mit dem neuen Passwort an.",
+      "accessOff": "Der Zugang für dieses Konto ist abgeschaltet. Bitte wenden Sie sich an ApexStack.",
+      "sessionEnded": "Ihre Sitzung ist beendet. Bitte melden Sie sich erneut an."
+    }
+  },
+  "register": {
+    "title": "Konto eröffnen",
+    "lead": "Einladung für <b>{customer}</b> – wählen Sie ein Passwort, dann sind Sie drin.",
+    "email": "E-Mail-Adresse",
+    "emailHint": "Die Adresse gehört zur Einladung und lässt sich nicht ändern.",
+    "name": "Vor- und Nachname",
+    "password": "Passwort",
+    "passwordHint": "Mindestens {min} Zeichen.",
+    "repeat": "Passwort wiederholen",
+    "submit": "Konto eröffnen",
+    "submitting": "Konto wird eröffnet …",
+    "expires": "Die Einladung gilt bis {date}",
+    "invalid": {
+      "title": "Diese Einladung gilt nicht",
+      "text": "Der Link ist abgelaufen, wurde schon benutzt oder ist unvollständig. Bitte prüfen Sie, ob Sie den ganzen Link aus der E-Mail geöffnet haben.",
+      "contact": "Wenn es nicht klappt, wenden Sie sich bitte an ApexStack. Wir senden Ihnen eine neue Einladung.",
+      "hasAccount": "Sie haben schon ein Konto?",
+      "login": "Anmelden"
+    },
+    "unavailable": {
+      "title": "Die Einladung lässt sich gerade nicht prüfen",
+      "text": "Bitte versuchen Sie es in einer Minute noch einmal. Ihre Einladung bleibt gültig.",
+      "retry": "Noch einmal versuchen"
+    },
+    "rateLimited": {
+      "title": "Zu viele Versuche",
+      "text": "Bitte warten Sie eine Minute und öffnen Sie den Link noch einmal. Ihre Einladung bleibt gültig.",
+      "retry": "Noch einmal versuchen"
+    },
+    "used": {
+      "title": "Dieser Link hat seinen Job schon erledigt",
+      "text": "Die Einladung wurde bereits eingelöst und Ihr Konto gibt es schon. Eine neue Registrierung ist nicht nötig – melden Sie sich einfach an.",
+      "login": "Anmelden",
+      "forgot": "Passwort vergessen?",
+      "stamp": "EINGELÖST",
+      "ticket": "EINLADUNG",
+      "contact": "Glauben Sie, das ist ein Fehler? Melden Sie sich bei ApexStack."
+    }
+  },
+  "forgot": {
+    "title": "Passwort vergessen",
+    "lead": "Geben Sie die E-Mail-Adresse Ihres Kontos ein. Wir senden Ihnen einen Link für ein neues Passwort.",
+    "email": "E-Mail-Adresse",
+    "submit": "Link senden",
+    "submitting": "Wird gesendet …",
+    "sent": {
+      "title": "Bitte sehen Sie in Ihr Postfach",
+      "text": "Wenn es zu dieser Adresse ein Konto gibt, haben wir gerade einen Link für ein neues Passwort gesendet. Er gilt {minutes} Minuten.",
+      "spam": "Keine Nachricht? Bitte sehen Sie auch im Spam-Ordner nach."
+    }
+  },
+  "reset": {
+    "title": "Neues Passwort",
+    "lead": "Wählen Sie ein neues Passwort für Ihr Konto.",
+    "password": "Neues Passwort",
+    "passwordHint": "Mindestens {min} Zeichen.",
+    "repeat": "Neues Passwort wiederholen",
+    "submit": "Passwort speichern",
+    "submitting": "Wird gespeichert …",
+    "invalid": {
+      "title": "Dieser Link gilt nicht",
+      "text": "Der Link für ein neues Passwort gilt 60 Minuten und lässt sich einmal benutzen.",
+      "again": "Neuen Link anfordern"
+    }
+  },
+  "nav": {
+    "label": "Bereiche",
+    "overview": "Überblick",
+    "visitors": "Besuche",
+    "uptime": "Erreichbarkeit",
+    "messages": "Nachrichten",
+    "files": "Dateien",
+    "billing": "Angebote und Rechnungen",
+    "approvals": "Freigaben",
+    "reports": "Berichte",
+    "domains": "Domains und Wartung",
+    "settings": "Einstellungen",
+    "more": "Mehr",
+    "moreTitle": "Alle Bereiche",
+    "close": "Schließen",
+    "apps": "Apps",
+    "addons": "Zusätze",
+    "issues": "Fehler melden"
+  },
+  "navShort": {
+    "overview": "Überblick",
+    "visitors": "Besuche",
+    "uptime": "Status",
+    "messages": "Nachrichten",
+    "files": "Dateien",
+    "billing": "Finanzen",
+    "approvals": "Freigaben",
+    "reports": "Berichte",
+    "domains": "Domains",
+    "settings": "Konto",
+    "apps": "Apps",
+    "addons": "Zusätze",
+    "issues": "Fehler"
+  },
+  "user": {
+    "menu": "Konto und Sprache",
+    "account": "Konto",
+    "logout": "Abmelden"
+  },
+  "home": {
+    "greeting": "Guten Tag, {name}.",
+    "lead": "Hier sehen Sie, wie weit Ihre Projekte sind und was als Nächstes kommt.",
+    "projects": "Ihre Projekte",
+    "empty": {
+      "title": "Noch keine Projekte",
+      "text": "Sobald wir Ihnen ein Projekt zuordnen, sehen Sie es hier."
+    },
+    "unavailable": {
+      "title": "Die Daten sind gerade nicht verfügbar",
+      "text": "Wir können Ihre Projekte nicht laden. Bitte versuchen Sie es in einer Minute noch einmal.",
+      "retry": "Noch einmal versuchen"
+    }
+  },
+  "project": {
+    "type": {
+      "website": "Website",
+      "app": "App",
+      "webApp": "Web-App",
+      "system": "Technik im Hintergrund",
+      "other": "Projekt"
+    },
+    "stage": {
+      "planning": "Planung",
+      "development": "Entwicklung",
+      "live": "Online",
+      "paused": "Pausiert"
+    },
+    "stageLabel": "Stand des Projekts",
+    "step": "Schritt {current} von {total}",
+    "progress": "{percent} % fertig",
+    "next": "Nächster Schritt",
+    "waiting": {
+      "customer": "Wartet auf Sie",
+      "apexstack": "Wir arbeiten daran"
+    },
+    "due": "bis {date}",
+    "updated": "Aktualisiert {date}",
+    "details": "Details zum Projekt",
+    "detailsFor": "Details zum Projekt {name}",
+    "visit": "{domain} öffnen"
+  },
+  "soon": {
+    "badge": "In Vorbereitung",
+    "title": "Kommt in der nächsten Etappe",
+    "text": "Diesen Bereich bauen wir noch. Sobald er fertig ist, finden Sie ihn hier.",
+    "back": "Zurück zum Überblick"
+  },
+  "notFound": {
+    "title": "Diese Seite gibt es nicht",
+    "text": "Die Adresse stimmt nicht oder die Seite wurde entfernt.",
+    "back": "Zurück zum Überblick"
+  },
+  "error": {
+    "title": "Etwas hat nicht geklappt",
+    "text": "Die Seite wurde nicht geladen. Bitte versuchen Sie es noch einmal.",
+    "retry": "Noch einmal versuchen"
+  },
+  "mail": {
+    "reset": {
+      "subject": "Neues Passwort für den Kundenbereich",
+      "greeting": "Guten Tag {name},",
+      "intro": "für den Kundenbereich wurde ein neues Passwort angefordert. Klicken Sie auf den Knopf und wählen Sie es.",
+      "action": "Neues Passwort wählen",
+      "validity": "Der Link gilt {minutes} Minuten und lässt sich einmal benutzen.",
+      "ignore": "Wenn die Anfrage nicht von Ihnen stammt, ignorieren Sie diese Nachricht. Ihr Passwort bleibt, wie es ist.",
+      "closing": "Viele Grüße",
+      "signature": "Leo"
+    }
+  }
+}

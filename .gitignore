@@ -1,0 +1,29 @@
+# Abhängigkeiten und Build
+node_modules/
+.next/
+.next-test/
+.next-test-prod/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Geheimnisse: alles außer der Vorlage
+.env*
+!.env.example
+
+# Laufzeitdaten (Datenbank, Beispieldaten, Postausgang, Bildschirmfotos)
+.data/
+
+# System
+.DS_Store
+npm-debug.log*
+
+# Ergänzt 07.12.2026: alle Next-Build-Ordner, Datenbanken, Logs, Postausgang
+.next*/
+*.db
+*.db-*
+*.sqlite*
+*.log
+logs/
+outbox/
+mail/

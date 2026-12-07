@@ -1,0 +1,315 @@
+/* Ablauf (s): 0–0,8 Stempel fällt · 0,85 Aufprall · 0,9–1,3 Abdruck + Funken + Wackeln ·
+   1,3 Lächeln · ab 1,8 schweben und zwinkern. */
+
+.scene {
+  border-radius: 1.25rem;
+  background: var(--color-site-ink-3);
+  overflow: hidden;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ticket,
+.float,
+.eyes,
+.mouthO,
+.mouthSmile,
+.imprint,
+.stamp,
+.shadow {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Funken wachsen vom Aufprallpunkt nach außen (Ursprung = Mitte der Funkengruppe) */
+.spark {
+  transform-box: view-box;
+  transform-origin: 0 0;
+}
+
+.shadow {
+  fill: rgb(21 18 15 / 0.08);
+  animation: shadow 0.5s 0.85s ease-out both;
+}
+
+.paper {
+  fill: var(--color-site-ink-2);
+  stroke: var(--color-site-line-strong);
+  stroke-width: 1.2;
+}
+
+.perforation {
+  stroke: var(--color-site-line-strong);
+  stroke-width: 1.4;
+  stroke-dasharray: 4 5;
+  stroke-linecap: round;
+}
+
+.ink {
+  fill: var(--color-site-fg-1);
+}
+
+.blush {
+  fill: var(--color-site-accent);
+  opacity: 0;
+  animation: fadeIn 0.4s 1.3s ease-out forwards;
+}
+
+.label {
+  font-family: var(--font-site);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  fill: var(--color-site-fg-2);
+}
+
+.bar {
+  fill: var(--color-site-ink-3);
+}
+
+/* Ticket: wackelt beim Aufprall, danach schwebt es */
+.ticket {
+  animation: squash 0.45s 0.85s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+
+.float {
+  animation: float 3.2s 1.8s ease-in-out infinite;
+}
+
+/* Gesicht: erst große Augen und „o“, nach dem Stempel ein Grinsen, dann ab und zu zwinkern */
+.eyes {
+  animation:
+    wide 0.8s ease-out both,
+    blink 4.2s 2.4s ease-in-out infinite;
+}
+
+.mouthO {
+  animation: mouthOut 0.25s 1.25s ease-in forwards;
+}
+
+.mouthSmile {
+  fill: none;
+  stroke: var(--color-site-fg-1);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  opacity: 0;
+  animation: smile 0.35s 1.35s cubic-bezier(0.3, 1.6, 0.5, 1) forwards;
+}
+
+/* Abdruck */
+.imprintPos {
+  transform: translate(184px, 117px) rotate(-10deg);
+}
+
+.imprint {
+  opacity: 0;
+  animation: imprint 0.4s 0.86s cubic-bezier(0.2, 1.4, 0.4, 1) forwards;
+}
+
+.imprintBox {
+  fill: rgb(255 90 31 / 0.06);
+  stroke: var(--color-site-accent-text);
+  stroke-width: 2.6;
+  stroke-dasharray: 1 0;
+}
+
+.imprintText {
+  font-family: var(--font-site-display);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-anchor: middle;
+  fill: var(--color-site-accent-text);
+}
+
+/* Funken */
+.burstPos {
+  transform: translate(184px, 117px);
+}
+
+.spark {
+  stroke: var(--color-site-accent);
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: 0;
+  animation: spark 0.55s 0.86s ease-out forwards;
+}
+
+/* Stempel: fällt, knallt, hebt ab */
+.stampPos {
+  transform: translate(184px, 115px);
+}
+
+.stamp {
+  animation: stamp 1.6s cubic-bezier(0.55, 0, 0.6, 1) both;
+}
+
+.handle {
+  fill: var(--color-site-fg-1);
+}
+
+.rubber {
+  fill: var(--color-site-accent);
+}
+
+@keyframes stamp {
+  0% {
+    transform: translateY(-150px) rotate(-14deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  38% {
+    transform: translateY(-70px) rotate(-6deg);
+  }
+  53% {
+    transform: translateY(0) rotate(-10deg) scaleY(0.92);
+  }
+  62% {
+    transform: translateY(0) rotate(-10deg) scaleY(1);
+  }
+  100% {
+    transform: translateY(-190px) rotate(8deg);
+    opacity: 0;
+  }
+}
+
+@keyframes imprint {
+  0% {
+    opacity: 0;
+    transform: scale(1.45);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes spark {
+  0% {
+    opacity: 1;
+    transform: scale(0.4);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.35);
+  }
+}
+
+@keyframes squash {
+  0% {
+    transform: none;
+  }
+  25% {
+    transform: scale(1.04, 0.93) translateY(3px);
+  }
+  50% {
+    transform: rotate(-2.5deg);
+  }
+  75% {
+    transform: rotate(1.5deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes shadow {
+  0% {
+    transform: scaleX(1);
+  }
+  30% {
+    transform: scaleX(1.12);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(-1deg);
+  }
+}
+
+@keyframes wide {
+  0% {
+    transform: scale(1);
+  }
+  60%,
+  100% {
+    transform: scale(1.25);
+  }
+}
+
+@keyframes blink {
+  0%,
+  92%,
+  100% {
+    transform: scale(1.25, 1.25);
+  }
+  95% {
+    transform: scale(1.25, 0.1);
+  }
+}
+
+@keyframes mouthOut {
+  to {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+
+@keyframes smile {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 0.35;
+  }
+}
+
+/* Bewegung reduzieren: gleich das Endbild */
+@media (prefers-reduced-motion: reduce) {
+  .ticket,
+  .float,
+  .eyes,
+  .stamp,
+  .imprint,
+  .spark,
+  .shadow,
+  .mouthO,
+  .mouthSmile,
+  .blush {
+    animation: none !important;
+  }
+  .stamp,
+  .spark,
+  .mouthO {
+    opacity: 0;
+  }
+  .imprint,
+  .mouthSmile {
+    opacity: 1;
+  }
+  .blush {
+    opacity: 0.35;
+  }
+}

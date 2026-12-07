@@ -1,0 +1,647 @@
+{
+  "readCommon": {
+    "unavailable": {
+      "title": "Die Daten sind gerade nicht erreichbar",
+      "text": "Wir können diese Daten im Moment nicht laden. Bitte versuchen Sie es in ein paar Minuten erneut.",
+      "retry": "Erneut versuchen",
+      "partTitle": "Dieser Teil ist gerade nicht erreichbar",
+      "partText": "Bitte versuchen Sie es in ein paar Minuten erneut."
+    },
+    "steps": {
+      "done": "erledigt",
+      "now": "aktuell",
+      "open": "folgt"
+    },
+    "duration": {
+      "underMinute": "weniger als 1 Min.",
+      "minutes": "{m} Min.",
+      "hours": "{h} Std.",
+      "hoursMinutes": "{h} Std. {m} Min.",
+      "days": "{d, plural, one {# Tag} other {# Tage}}",
+      "daysHours": "{d, plural, one {# Tag} other {# Tage}} {h} Std."
+    },
+    "days": {
+      "today": "heute",
+      "in": "{days, plural, one {in # Tag} other {in # Tagen}}",
+      "ago": "{days, plural, one {vor # Tag} other {vor # Tagen}}"
+    },
+    "delta": {
+      "newLabel": "neu",
+      "text": {
+        "up": "{percent} % mehr als im Zeitraum davor",
+        "down": "{percent} % weniger als im Zeitraum davor",
+        "flat": "unverändert gegenüber dem Zeitraum davor",
+        "new": "im Zeitraum davor gab es nichts",
+        "none": "kein Vergleich möglich"
+      }
+    },
+    "euExcluded": "Ohne Besucher aus der EU: Besuche aus der Europäischen Union werden für diese Website nicht gezählt.",
+    "noData": "keine Daten",
+    "newTab": "öffnet in einem neuen Fenster"
+  },
+  "overview": {
+    "status": {
+      "ok": {
+        "title": "Alles läuft, wie es soll.",
+        "sites": "{count, plural, one {Ihre Website ist erreichbar.} other {Alle # Websites sind erreichbar.}}",
+        "none": "Es gibt keine offenen Störungen."
+      },
+      "warning": {
+        "title": "Eine Sache braucht Aufmerksamkeit.",
+        "domain": "Die Domain <b>{name}</b> läuft {when} ab ({date}).",
+        "ssl": "Das SSL-Zertifikat für <b>{name}</b> läuft {when} ab ({date}).",
+        "generic": "Sehen Sie sich die Termine weiter unten an."
+      },
+      "down": {
+        "title": "{count, plural, one {Eine Website ist gerade nicht erreichbar.} other {# Websites sind gerade nicht erreichbar.}}",
+        "since": "<b>{name}</b> ist seit {time} nicht erreichbar ({duration}).",
+        "unknownSince": "<b>{name}</b> ist gerade nicht erreichbar.",
+        "working": "Wir arbeiten bereits daran.",
+        "systemTitle": "{count, plural, one {Ein Server ist gerade gestört.} other {# Server sind gerade gestört.}}",
+        "systemSince": "<b>{name}</b> ist seit {time} gestört ({duration}). Apps und Website können deshalb langsam oder nicht erreichbar sein.",
+        "systemUnknownSince": "<b>{name}</b> ist gerade gestört."
+      },
+      "asOf": "Stand {time} Uhr",
+      "link": "Erreichbarkeit"
+    },
+    "waiting": {
+      "title": "Wartet auf Sie",
+      "offers": {
+        "text": "{count, plural, one {Angebot wartet auf Ihre Antwort} other {Angebote warten auf Ihre Antwort}}",
+        "hint": "Ansehen und annehmen"
+      },
+      "approvals": {
+        "text": "{count, plural, one {Entwurf wartet auf Ihre Freigabe} other {Entwürfe warten auf Ihre Freigabe}}",
+        "hint": "Freigeben oder Änderungen wünschen"
+      },
+      "messages": {
+        "text": "{count, plural, one {ungelesene Nachricht} other {ungelesene Nachrichten}}",
+        "hint": "Nachrichten öffnen"
+      }
+    },
+    "quick": {
+      "label": "Schnellzugriff",
+      "request": "Neue Änderung",
+      "issue": "Fehler melden",
+      "message": "Nachricht schreiben"
+    },
+    "numbers": {
+      "title": "Zahlen",
+      "intro": "Besuche aller Ihrer Websites zusammen und die Erreichbarkeit der letzten 30 Tage.",
+      "open": {
+        "visitors": "Besuche öffnen",
+        "uptime": "Erreichbarkeit öffnen"
+      },
+      "today": {
+        "label": "Besuche heute",
+        "hint": "Bis jetzt. Wird stündlich aktualisiert."
+      },
+      "week": {
+        "label": "Besuche · 7 Tage",
+        "versus": "gegenüber den 7 Tagen davor"
+      },
+      "month": {
+        "label": "Besuche · 30 Tage",
+        "hint": "Summe aller Websites."
+      },
+      "off": {
+        "label": "Besuche",
+        "title": "Die Besucherzählung ist nicht eingerichtet",
+        "text": "Für Ihre Website zählen wir noch keine Besuche. Deshalb stehen hier keine Zahlen – das heißt nicht, dass niemand kommt."
+      },
+      "uptime": {
+        "label": "Erreichbarkeit",
+        "lost": "30 Tage · etwa {duration} nicht erreichbar",
+        "full": "30 Tage · ohne Ausfall",
+        "none": "Die Erreichbarkeit wird noch nicht gemessen."
+      }
+    },
+    "project": {
+      "details": "Details",
+      "site": {
+        "up": "Erreichbar",
+        "down": "Nicht erreichbar",
+        "unknown": "Zustand unbekannt",
+        "visits": "Besuche, 7 Tage: <b>{n}</b>",
+        "uptime": "Erreichbarkeit: <b>{n}</b>"
+      },
+      "app": {
+        "ios": "iPhone",
+        "android": "Android",
+        "published": "veröffentlicht",
+        "testing": "in der Testphase",
+        "ratingSr": "durchschnittliche Bewertung"
+      }
+    },
+    "dates": {
+      "title": "Rechnungen und Termine",
+      "invoices": {
+        "label": "Offene Rechnungen",
+        "open": "Angebote und Rechnungen öffnen",
+        "none": "Noch keine Rechnung",
+        "paid": "Alles bezahlt",
+        "paidHint": "Es gibt keine offenen Rechnungen.",
+        "count": "{count, plural, one {# offene Rechnung} other {# offene Rechnungen}}",
+        "overdue": "{count, plural, one {# Rechnung ist überfällig} other {# Rechnungen sind überfällig}}",
+        "onTime": "Das Zahlungsziel ist noch nicht erreicht."
+      },
+      "expiry": {
+        "label": "Nächster Ablauf",
+        "open": "Domains und Wartung öffnen",
+        "unit": "{days, plural, one {Tag} other {Tage}}",
+        "expired": "Abgelaufen",
+        "ssl": "SSL-Zertifikat · {name}",
+        "domain": "Domain · {name}",
+        "on": "Läuft ab am {date}",
+        "soon": "bald",
+        "none": "Es läuft nichts ab"
+      },
+      "maintenance": {
+        "label": "Nächste Wartung",
+        "open": "Domains und Wartung öffnen",
+        "at": "um {time} Uhr",
+        "untitled": "Wartung",
+        "none": "Keine Wartung geplant"
+      }
+    }
+  },
+  "projectDetail": {
+    "range": {
+      "label": "Zeitraum",
+      "days": "{days} Tage"
+    },
+    "state": {
+      "label": "Stand des Projekts",
+      "pausedTitle": "Das Projekt ist pausiert",
+      "pausedText": "Wir melden uns, sobald es weitergeht."
+    },
+    "next": {
+      "none": "Im Moment gibt es keinen offenen Schritt",
+      "noneText": "Sobald es etwas Neues gibt, sehen Sie es hier."
+    },
+    "site": {
+      "title": "Website {domain}",
+      "open": "Website öffnen",
+      "status": {
+        "label": "Zustand",
+        "more": "Erreichbarkeit",
+        "up": "Erreichbar",
+        "down": "Nicht erreichbar",
+        "unknown": "Zustand unbekannt",
+        "since": "Nicht erreichbar seit {time}."
+      },
+      "uptime": "Erreichbarkeit · 30 Tage",
+      "latency": "Antwortzeit",
+      "latencyHint": "Durchschnitt, vom Server aus gemessen",
+      "speed": {
+        "label": "Ladezeit",
+        "performance": "Tempo",
+        "seo": "SEO",
+        "grade": {
+          "ok": "gut",
+          "warn": "ausbaufähig",
+          "bad": "schwach",
+          "none": "keine Daten"
+        },
+        "hint": "Noten von Google PageSpeed für das Handy (0–100). Gemessen am {date}",
+        "none": "Die Ladezeit wurde noch nicht gemessen",
+        "noneText": "Sobald die erste Messung gelaufen ist, stehen die Noten hier."
+      },
+      "visitors": {
+        "label": "Besuche",
+        "offTitle": "Die Besucherzählung ist nicht eingerichtet",
+        "offText": "Für diese Website zählen wir noch keine Besuche – deshalb stehen hier keine Zahlen.",
+        "chartLabel": "Besuche · {host} · {days} Tage",
+        "more": "Details",
+        "unit": "Besuche",
+        "versus": "gegenüber den {days} Tagen davor"
+      }
+    },
+    "apps": {
+      "title": "App",
+      "intro": "Version, Bewertungen und Nutzung – getrennt nach Store.",
+      "platform": {
+        "ios": "iPhone · App Store",
+        "android": "Android · Google Play"
+      },
+      "published": "Veröffentlicht",
+      "testing": "In der Testphase",
+      "testingHint": "noch nicht im Store",
+      "version": "Version {version}",
+      "versionNone": "Version noch nicht bekannt",
+      "ratingOutOf": "von 5",
+      "ratingStars": "Bewertung {n} von 5",
+      "ratingCount": "{count, plural, one {# Bewertung} other {# Bewertungen}} · Durchschnitt der letzten 12 Monate",
+      "ratingNone": "Noch keine Bewertungen",
+      "ratingNoneText": "Sobald Nutzer die App bewerten, steht der Durchschnitt hier.",
+      "ratingTestingText": "Bewertungen kommen nach der Veröffentlichung im Store.",
+      "downloads": {
+        "label": "Downloads · 30 Tage",
+        "total": "insgesamt {n}",
+        "totalUnknown": "Gesamtzahl nicht bekannt",
+        "none": "noch keine Zahlen",
+        "testing": "werden ab der Veröffentlichung gezählt"
+      },
+      "devices": {
+        "label": "Aktive Geräte · 30 Tage",
+        "atLeast": "mindestens",
+        "week": "mindestens {n} in den letzten 7 Tagen",
+        "none": "noch keine Zahlen",
+        "hint": "„Mindestens“, weil nur Geräte zählen, auf denen Mitteilungen erlaubt sind."
+      },
+      "usage": {
+        "label": "Nutzung · {days} Tage"
+      },
+      "store": {
+        "ios": "Im App Store öffnen",
+        "android": "Bei Google Play öffnen"
+      }
+    },
+    "activity": {
+      "title": "Zahlen aus Ihrem Geschäft",
+      "intro": "Was in den letzten {days} Tagen passiert ist – Tagessummen, ohne persönliche Daten.",
+      "unit": "in {days} Tagen",
+      "versus": "{days} Tage davor: {n}",
+      "metric": {
+        "rides": "Fahrten",
+        "orders": "Bestellungen",
+        "fault_reports": "Störungsmeldungen",
+        "requests": "Anfragen"
+      }
+    }
+  },
+  "charts": {
+    "today": "heute",
+    "day": "Tag",
+    "visits": "Besuche",
+    "pageViews": "Seitenaufrufe",
+    "downloads": "Downloads",
+    "devices": "Aktive Geräte (mindestens)",
+    "visitsAlt": "Diagramm: Besuche von {host} je Tag, letzte {days} Tage. Mit den Pfeiltasten links und rechts lesen Sie Tag für Tag ab.",
+    "visitsCaption": "Besuche von {host} je Tag, letzte {days} Tage",
+    "usageAlt": "Diagramm: Nutzung der App {name} ({platform}) je Tag, letzte {days} Tage. Mit den Pfeiltasten links und rechts lesen Sie Tag für Tag ab.",
+    "usageCaption": "Nutzung der App {name} ({platform}) je Tag, letzte {days} Tage",
+    "metricAlt": "Diagramm: {name} je Tag, letzte {days} Tage. Mit den Pfeiltasten links und rechts lesen Sie Tag für Tag ab.",
+    "metricCaption": "{name} je Tag, letzte {days} Tage",
+    "visitorsAlt": "Diagramm: Besuche und Seitenaufrufe von {host} je Tag, letzte {days} Tage. Mit den Pfeiltasten links und rechts lesen Sie Tag für Tag ab.",
+    "visitorsCaption": "Besuche und Seitenaufrufe von {host} je Tag, letzte {days} Tage"
+  },
+  "visitors": {
+    "intro": "Wie viele Menschen auf Ihre Website kommen, woher sie kommen und was sie sich ansehen.",
+    "site": {
+      "label": "Website"
+    },
+    "range": {
+      "label": "Zeitraum",
+      "days": "{days} Tage"
+    },
+    "chart": {
+      "label": "{host} · {days} Tage"
+    },
+    "total": {
+      "average": "Durchschnitt je Tag",
+      "averageHint": "Besuche, ohne den heutigen Tag",
+      "perVisit": "Seiten je Besuch",
+      "perVisitHint": "Seitenaufrufe geteilt durch Besuche",
+      "versus": "Die Pfeile zeigen die Veränderung gegenüber den {days} Tagen davor."
+    },
+    "today": {
+      "label": "Heute bis jetzt",
+      "labelUntil": "Heute bis {until} Uhr",
+      "visits": "Besuche",
+      "yesterday": "gestern bis zur gleichen Zeit: {n}",
+      "pageViews": "Seitenaufrufe",
+      "none": "Für heute gibt es noch keine Daten",
+      "live": "Zahlen in Echtzeit – alle 5 Minuten aufgefrischt.",
+      "stored": "Zahlen der letzten vollen Stunde."
+    },
+    "explain": {
+      "title": "Was diese Zahlen bedeuten",
+      "visits": "Ein <b>Besuch</b> ist ein Aufruf Ihrer Website von außen – über eine Suchmaschine, von einer anderen Seite oder direkt. Ungefähr: ein Mensch, ein Kommen.",
+      "pageViews": "Ein <b>Seitenaufruf</b> ist jede Seite, die geladen wird. Ein Besuch kann mehrere Seitenaufrufe haben.",
+      "privacy": "Gezählt wird ohne Cookies und ohne einzelne Personen zu verfolgen. Bots zählen nicht mit. Die Tage richten sich nach UTC."
+    },
+    "details": {
+      "title": "Letzte 7 Tage",
+      "period": "{from} – {to}",
+      "updated": "aktualisiert {time}",
+      "pages": "Meistbesuchte Seiten",
+      "referrers": "Woher die Besucher kommen",
+      "countries": "Länder",
+      "devices": "Geräte",
+      "browsers": "Browser",
+      "empty": "Keine Daten für diesen Zeitraum",
+      "direct": "Direkt aufgerufen",
+      "unknownCountry": "Unbekannt",
+      "device": {
+        "mobile": "Handy",
+        "desktop": "Computer",
+        "tablet": "Tablet"
+      },
+      "load": {
+        "label": "Ladezeit bei den Besuchern",
+        "p50": "Typische Ladezeit",
+        "p50Hint": "die Hälfte der Besuche ist schneller",
+        "p75": "Langsamere Besuche",
+        "p75Hint": "drei Viertel der Besuche sind schneller",
+        "none": "Noch nicht gemessen"
+      }
+    },
+    "off": {
+      "title": "Die Besucherzählung ist nicht eingerichtet",
+      "text": "Für Ihre Websites zählen wir noch keine Besuche. Deshalb stehen hier keine Zahlen – das heißt nicht, dass niemand kommt. Wenn Sie die Zählung möchten, schreiben Sie uns eine Nachricht."
+    }
+  },
+  "uptime": {
+    "intro": "Wir prüfen Ihre Website jede Minute. Hier sehen Sie jeden Tag und jeden Ausfall – wann er begann und wie lange er dauerte.",
+    "range": {
+      "label": "Zeitraum",
+      "days": "{days} Tage"
+    },
+    "ongoing": {
+      "title": "{name} ist gerade nicht erreichbar",
+      "text": "Beginn: {start} · dauert bisher {duration}. Wir arbeiten bereits daran.",
+      "textUnknown": "Beginn: {start}. Wir arbeiten bereits daran."
+    },
+    "monitor": {
+      "up": "Erreichbar",
+      "down": "Nicht erreichbar",
+      "uptime": "Erreichbarkeit · {days} Tage",
+      "latency": "Antwortzeit",
+      "latencyHint": "Durchschnitt im Zeitraum",
+      "incidents": "Ausfälle",
+      "incidentsValue": "{count, plural, =0 {keiner} one {# Ausfall} other {# Ausfälle}}",
+      "incidentsTotal": "zusammen {duration}"
+    },
+    "strip": {
+      "alt": "Erreichbarkeit von {name} je Tag, letzte {days} Tage. Mit den Pfeiltasten links und rechts lesen Sie Tag für Tag ab.",
+      "caption": "Erreichbarkeit von {name} je Tag, letzte {days} Tage",
+      "day": "Tag",
+      "value": "Erreichbarkeit",
+      "full": "{percent} · ohne Ausfall",
+      "partial": "{percent} · etwa {duration} nicht erreichbar"
+    },
+    "legend": {
+      "ok": "ohne Ausfall",
+      "warn": "kurzer Ausfall",
+      "bad": "längerer Ausfall",
+      "none": "keine Daten"
+    },
+    "incidents": {
+      "title": "Ausfälle",
+      "empty": "Kein Ausfall in den letzten {days} Tagen",
+      "emptyText": "In diesem Zeitraum wurde kein Ausfall aufgezeichnet.",
+      "start": "Beginn: {time}",
+      "end": "Ende: {time}",
+      "ongoing": "läuft noch",
+      "unknown": "Dauer unbekannt"
+    },
+    "explain": {
+      "title": "Was bedeutet die Prozentzahl?",
+      "text": "{days} Tage haben {minutes} Minuten. Deshalb ist schon ein Bruchteil eines Prozents eine spürbare Zeit ohne Erreichbarkeit:",
+      "about": "etwa {duration}",
+      "none": "ohne Ausfall"
+    },
+    "empty": {
+      "title": "Noch wird keine Website überwacht",
+      "text": "Sobald wir Ihre Website überwachen, steht die Erreichbarkeit hier."
+    }
+  },
+  "domains": {
+    "intro": "Wie lange Ihre Domains und Zertifikate gelten und wann wir an Ihren Projekten arbeiten.",
+    "list": {
+      "title": "Domains und Zertifikate",
+      "text": "Die Domain ist die Adresse Ihrer Website. Das SSL-Zertifikat sorgt im Browser für das Schloss und „https“."
+    },
+    "domain": "Domain",
+    "ssl": "SSL-Zertifikat",
+    "expires": "Läuft ab am {date}",
+    "validTo": "Gültig bis {date}",
+    "unknown": "Datum nicht bekannt",
+    "left": "{days, plural, one {noch # Tag} other {noch # Tage}}",
+    "today": "läuft heute ab",
+    "expired": "{days, plural, one {vor # Tag abgelaufen} other {vor # Tagen abgelaufen}}",
+    "empty": {
+      "title": "Noch keine Domains",
+      "text": "Sobald wir Ihre Domain verbunden haben, stehen die Termine hier."
+    },
+    "maintenance": {
+      "title": "Wartung",
+      "text": "Geplante Arbeiten an Ihren Projekten. Während einer Wartung kann eine Website kurz nicht erreichbar sein.",
+      "upcoming": "Geplant",
+      "past": "Letzte 90 Tage",
+      "untitled": "Wartung",
+      "upcomingEmpty": "Keine Wartung geplant",
+      "pastEmpty": "In den letzten 90 Tagen gab es keine Wartung",
+      "range": "{from}–{to} Uhr",
+      "status": {
+        "scheduled": "geplant",
+        "active": "läuft",
+        "completed": "abgeschlossen",
+        "failed": "nicht abgeschlossen"
+      }
+    }
+  },
+  "reports": {
+    "intro": "Der Monatsüberblick: Erreichbarkeit, Ausfälle, Zugriffe, Ladezeit und Wartung – hier zum Lesen oder als PDF.",
+    "months": {
+      "label": "Monat wählen",
+      "year": "Jahr {year}"
+    },
+    "pdf": {
+      "hint": "Denselben Bericht können Sie als PDF herunterladen.",
+      "download": "PDF herunterladen",
+      "loading": "PDF wird vorbereitet …",
+      "other": "PDF in einer anderen Sprache:",
+      "notFound": "Der Bericht für diesen Monat wurde nicht gefunden.",
+      "later": "Das PDF ist gerade nicht verfügbar. Bitte versuchen Sie es in ein paar Minuten erneut."
+    },
+    "summary": {
+      "uptime": "Erreichbarkeit",
+      "uptimeHint": "alle Websites, ganzer Monat",
+      "incidents": "Ausfälle",
+      "incidentsNone": "Kein Ausfall in diesem Monat.",
+      "incidentsTotal": "Zusammen {duration} nicht erreichbar.",
+      "incidentsUnknown": "Dauer nicht bekannt.",
+      "pageViews": "Seitenaufrufe",
+      "pageViewsHint": "alle geladenen Seiten",
+      "blocked": "Abgewehrte Angriffe",
+      "blockedHint": "verdächtige Anfragen, die der Schutz abgewiesen hat"
+    },
+    "uptime": {
+      "title": "Erreichbarkeit je Website",
+      "site": "Website",
+      "percent": "Erreichbarkeit",
+      "latency": "Antwort",
+      "incidents": "Ausfälle",
+      "downtime": "Nicht erreichbar",
+      "none": "ohne Ausfall"
+    },
+    "incidents": {
+      "title": "Ausfälle",
+      "empty": "Kein Ausfall in diesem Monat",
+      "start": "Beginn: {time}",
+      "end": "Ende: {time}",
+      "open": "lief am Monatsende noch",
+      "unknown": "Dauer unbekannt"
+    },
+    "maintenance": {
+      "title": "Wartung",
+      "untitled": "Wartung",
+      "status": {
+        "scheduled": "geplant",
+        "active": "läuft",
+        "completed": "abgeschlossen",
+        "failed": "nicht abgeschlossen"
+      }
+    },
+    "traffic": {
+      "title": "Zugriffe und Schutz",
+      "domain": "Domain",
+      "pageViews": "Seitenaufrufe",
+      "uniques": "Besucher",
+      "requests": "Anfragen",
+      "blocked": "Abgewehrt",
+      "cached": "Aus dem Cache",
+      "hint": "Zahlen des Netzes, das die Website schützt und beschleunigt. „Besucher“ sind verschiedene Adressen je Tag, für den Monat addiert; „Anfragen“ enthalten auch Bilder und andere Dateien."
+    },
+    "speed": {
+      "title": "Ladezeit und Qualität (Google PageSpeed, Handy)",
+      "performance": "Tempo",
+      "seo": "SEO",
+      "accessibility": "Barrierefreiheit",
+      "bestPractices": "Gute Praxis",
+      "lcp": "Hauptinhalt sichtbar nach {time}",
+      "measured": "gemessen am {date}"
+    },
+    "apps": {
+      "title": "Apps",
+      "ios": "iPhone",
+      "android": "Android",
+      "version": "Version {version}",
+      "versionNone": "Version nicht bekannt",
+      "reviews": "{count, plural, =0 {keine neuen Bewertungen} one {# neue Bewertung} other {# neue Bewertungen}}"
+    },
+    "domains": {
+      "title": "Domains",
+      "expires": "Domain läuft ab am {date}",
+      "unknown": "Ablauf der Domain nicht bekannt",
+      "ssl": "SSL gültig bis {date}",
+      "sslUnknown": "SSL nicht bekannt"
+    },
+    "projects": "Projekte in diesem Bericht",
+    "period": "Zeitraum: {from} – {to}",
+    "thin": {
+      "title": "Die Einzelheiten stehen im PDF",
+      "text": "Für diesen Monat gibt es hier keine einzelnen Zahlen. Den ganzen Bericht können Sie als PDF herunterladen."
+    },
+    "empty": {
+      "title": "Noch keine Berichte",
+      "text": "Der erste Monatsbericht erscheint hier, sobald der erste Monat vorbei ist."
+    }
+  },
+  "sorted": {
+    "sections": {
+      "sites": "Websites",
+      "apps": "Apps",
+      "system": "Technik im Hintergrund",
+      "systemIntro": "Die Technik, auf der Ihre Apps und Ihre Website laufen. Hier sehen Sie nur, ob alles funktioniert – Sie müssen nichts tun.",
+      "internal": "Interne Apps",
+      "internalIntro": "Apps nur für Sie und Ihr Team – sie werden nicht im App Store oder bei Google Play veröffentlicht."
+    },
+    "systemKind": {
+      "api": "Server für Ihre Apps",
+      "database": "Datenbank",
+      "software": "Software"
+    },
+    "systemStatus": {
+      "up": "Läuft",
+      "down": "Gestört",
+      "unknown": "Ohne Prüfung"
+    },
+    "systemUptime": "Erreichbarkeit 30 Tage: <b>{n}</b>",
+    "systemProject": "Das ist die Technik im Hintergrund – der Server, auf dem Ihre Apps und Ihre Website laufen. Sie müssen nichts tun: Wir sorgen dafür, dass er läuft, und hier sehen Sie, ob er erreichbar ist.",
+    "appCard": {
+      "platform": {
+        "ios": "iPhone",
+        "android": "Android"
+      },
+      "details": "Details",
+      "downloads": "<b>{n}</b> Downloads · 30 Tage",
+      "rating": "<b>{n}</b> Bewertung",
+      "noPlatforms": "Die Stores sind noch nicht verbunden – wir verfolgen den Fortschritt des Projekts.",
+      "ratingSr": "Durchschnittsbewertung"
+    },
+    "store": {
+      "stepsLabel": "Weg in den Store",
+      "steps": {
+        "development": "In Arbeit",
+        "testing": "Test",
+        "in_review": "Prüfung",
+        "approved": "Freigegeben",
+        "live": "Im Store",
+        "rollout": "Veröffentlichung"
+      },
+      "state": {
+        "development": "In Arbeit",
+        "testing": "Im Test",
+        "in_review": "In Prüfung",
+        "approved": "Freigegeben",
+        "rejected": "Änderungen gewünscht",
+        "live": "Im Store",
+        "removed": "Nicht im Store",
+        "rollout": "Wird veröffentlicht"
+      },
+      "storeName": {
+        "ios": "App Store",
+        "android": "Google Play"
+      },
+      "sentence": {
+        "development": "Wir bauen die App noch. Sobald der Test beginnt, sehen Sie es hier.",
+        "testing": "Wir testen {v, select, none {die App} other {Version {v}}}, bevor wir sie Apple zur Prüfung schicken.",
+        "in_review": "{platform, select, ios {Apple} other {Google}} prüft {v, select, none {die App} other {Version {v}}}{since, select, none {} other { seit {since}}}. Das dauert meist 1–3 Tage.",
+        "approved": "Apple hat {v, select, none {die App} other {Version {v}}} freigegeben. Veröffentlichung: {date}.",
+        "approvedSoon": "Apple hat {v, select, none {die App} other {Version {v}}} freigegeben. Wir veröffentlichen sie, sobald alles bereit ist.",
+        "rejected": "{platform, select, ios {Apple} other {Google}} wünscht Änderungen – wir kümmern uns darum und reichen neu ein.",
+        "live": "Im {platform, select, ios {App Store} other {Google Play Store}}{since, select, none {} other { seit {since}}}{v, select, none {} other {, Version {v}}}.",
+        "removed": "Die App ist derzeit nicht im Store. Wir sagen Ihnen, wie es weitergeht.",
+        "testingAndroid": "Wir testen {v, select, none {die App} other {Version {v}}}, bevor wir sie bei Google Play veröffentlichen.",
+        "rolloutAndroid": "Die Veröffentlichung bei Google Play läuft – {v, select, none {die App} other {Version {v}}} erreicht die Nutzer nach und nach."
+      },
+      "updateLive": "Bis dahin haben Nutzer Version {live}.",
+      "reviews": {
+        "title": "Neueste Bewertungen",
+        "stars": "{n} von 5 Sternen",
+        "version": "Version {v}"
+      }
+    },
+    "appsPage": {
+      "intro": "Wo jede App auf dem Weg in den Store steht, wie sie bewertet wird und wie oft sie geladen wurde – für iPhone und Android getrennt.",
+      "emptyTitle": "Noch keine Apps",
+      "emptyText": "Sobald eine App zu Ihrem Projekt gehört, sehen Sie sie hier.",
+      "project": "Projekt"
+    },
+    "uptimeGroups": {
+      "sites": "Websites",
+      "system": "Technik im Hintergrund",
+      "systemIntro": "Der Server und weitere Technik, auf der Ihre Apps laufen. Sie müssen nichts tun – hier sehen Sie, ob alles erreichbar war."
+    },
+    "systemSentence": {
+      "api": "Server für Ihre Apps und Ihre Website – er läuft im Hintergrund, Sie müssen nichts tun.",
+      "database": "Datenbank Ihrer Apps – sie läuft im Hintergrund, Sie müssen nichts tun.",
+      "software": "Software im Hintergrund – Sie müssen nichts tun."
+    },
+    "serverDown": "Gestört seit {since}. Wir kümmern uns darum.",
+    "serverLast": "Letzte Unterbrechung: {date} · {duration}",
+    "serverClean": "Keine Unterbrechung in den letzten 30 Tagen.",
+    "serverNoMonitor": "Dieser Teil wird noch nicht automatisch geprüft.",
+    "internal": {
+      "section": "Interne Apps",
+      "intro": "Apps nur für Sie und Ihr Team – sie werden nicht im App Store oder bei Google Play veröffentlicht.",
+      "label": "Interne App",
+      "text": "Nur für Sie und Ihr Team. Sie wird nicht in den Stores veröffentlicht, deshalb gibt es hier keine Bewertungen und Downloads.",
+      "version": "Version {v}",
+      "details": "Details"
+    }
+  }
+}

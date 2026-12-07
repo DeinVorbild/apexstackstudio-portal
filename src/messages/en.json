@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Client zone",
+    "description": "ApexStackStudio client zone: your projects in one place."
+  },
+  "common": {
+    "zone": "Client zone",
+    "skip": "Skip to content",
+    "language": "Language",
+    "languageCurrent": "Language: {name}",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "backToLogin": "Back to sign in",
+    "backToSite": "Back to the website",
+    "newTab": "opens in a new window"
+  },
+  "errors": {
+    "field": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address.",
+      "tooShort": "The password needs at least {min} characters.",
+      "tooLong": "This entry is too long.",
+      "mismatch": "The passwords do not match.",
+      "sameAsOld": "The new password must differ from the old one."
+    },
+    "form": {
+      "check": "Check the marked fields.",
+      "origin": "This request did not come from this page. Reload the page and try again.",
+      "credentials": "Email or password is not correct.",
+      "locked": "Too many failed attempts. Try again in {minutes, plural, one {# minute} other {# minutes}}.",
+      "refused": "Access for this account is switched off. Contact ApexStack.",
+      "unavailable": "We cannot complete the request right now. Try again in a minute.",
+      "rateLimited": "Too many attempts. Wait a moment and try again.",
+      "invitationInvalid": "This invitation is no longer valid. Contact ApexStack and we will send you a new one.",
+      "emailTaken": "An account already exists for this email address. Sign in.",
+      "tokenInvalid": "This link is no longer valid. Request a new one."
+    }
+  },
+  "login": {
+    "title": "Sign in",
+    "lead": "Sign in to see your projects.",
+    "email": "Email address",
+    "password": "Password",
+    "forgot": "Forgot your password?",
+    "submit": "Sign in",
+    "submitting": "Signing in …",
+    "invited": "Accounts are opened by invitation. You get the link from us by email.",
+    "notice": {
+      "loggedOut": "You are signed out.",
+      "passwordChanged": "Your password was changed. Sign in with the new password.",
+      "accessOff": "Access for this account is switched off. Contact ApexStack.",
+      "sessionEnded": "Your session has ended. Sign in again."
+    }
+  },
+  "register": {
+    "title": "Open your account",
+    "lead": "Invitation for <b>{customer}</b> – choose a password and you are in.",
+    "email": "Email address",
+    "emailHint": "The address belongs to the invitation and cannot be changed.",
+    "name": "Full name",
+    "password": "Password",
+    "passwordHint": "At least {min} characters.",
+    "repeat": "Repeat password",
+    "submit": "Open account",
+    "submitting": "Opening account …",
+    "expires": "The invitation is valid until {date}",
+    "invalid": {
+      "title": "This invitation is not valid",
+      "text": "The link has expired, was already used or is incomplete. Check that you opened the whole link from the email.",
+      "contact": "If it still fails, contact ApexStack and we will send you a new invitation.",
+      "hasAccount": "Already have an account?",
+      "login": "Sign in"
+    },
+    "unavailable": {
+      "title": "We cannot check the invitation right now",
+      "text": "Try again in a minute. Your invitation stays valid.",
+      "retry": "Try again"
+    },
+    "rateLimited": {
+      "title": "Too many attempts",
+      "text": "Wait a minute and open the link again. Your invitation stays valid.",
+      "retry": "Try again"
+    },
+    "used": {
+      "title": "This link has already done its job",
+      "text": "The invitation has been used and your account already exists. No need to sign up again – just sign in.",
+      "login": "Sign in",
+      "forgot": "Forgot your password?",
+      "stamp": "USED",
+      "ticket": "INVITATION",
+      "contact": "Think this is a mistake? Get in touch with ApexStack."
+    }
+  },
+  "forgot": {
+    "title": "Forgot your password",
+    "lead": "Enter the email address of your account. We will send you a link for a new password.",
+    "email": "Email address",
+    "submit": "Send link",
+    "submitting": "Sending …",
+    "sent": {
+      "title": "Check your email",
+      "text": "If an account exists for that address, we have just sent a link for a new password. It is valid for {minutes} minutes.",
+      "spam": "No message? Look in your spam folder too."
+    }
+  },
+  "reset": {
+    "title": "New password",
+    "lead": "Choose a new password for your account.",
+    "password": "New password",
+    "passwordHint": "At least {min} characters.",
+    "repeat": "Repeat new password",
+    "submit": "Save password",
+    "submitting": "Saving …",
+    "invalid": {
+      "title": "This link is not valid",
+      "text": "The link for a new password is valid for 60 minutes and can be used once.",
+      "again": "Request a new link"
+    }
+  },
+  "nav": {
+    "label": "Parts of the zone",
+    "overview": "Overview",
+    "visitors": "Visits",
+    "uptime": "Availability",
+    "messages": "Messages",
+    "files": "Files",
+    "billing": "Offers and invoices",
+    "approvals": "Approvals",
+    "reports": "Reports",
+    "domains": "Domains and maintenance",
+    "settings": "Settings",
+    "more": "More",
+    "moreTitle": "All parts of the zone",
+    "close": "Close",
+    "apps": "Apps",
+    "addons": "Add-ons",
+    "issues": "Report a problem"
+  },
+  "navShort": {
+    "overview": "Overview",
+    "visitors": "Visits",
+    "uptime": "Uptime",
+    "messages": "Messages",
+    "files": "Files",
+    "billing": "Billing",
+    "approvals": "Approvals",
+    "reports": "Reports",
+    "domains": "Domains",
+    "settings": "Settings",
+    "apps": "Apps",
+    "addons": "Add-ons",
+    "issues": "Problems"
+  },
+  "user": {
+    "menu": "Account and language",
+    "account": "Account",
+    "logout": "Sign out"
+  },
+  "home": {
+    "greeting": "Hello, {name}.",
+    "lead": "Here you see how far your projects are and what comes next.",
+    "projects": "Your projects",
+    "empty": {
+      "title": "No projects yet",
+      "text": "As soon as we assign a project to you, you will see it here."
+    },
+    "unavailable": {
+      "title": "Data is not available right now",
+      "text": "We cannot load your projects. Try again in a minute.",
+      "retry": "Try again"
+    }
+  },
+  "project": {
+    "type": {
+      "website": "Website",
+      "app": "App",
+      "webApp": "Web app",
+      "system": "Behind the scenes",
+      "other": "Project"
+    },
+    "stage": {
+      "planning": "Planning",
+      "development": "Development",
+      "live": "Live",
+      "paused": "Paused"
+    },
+    "stageLabel": "Project status",
+    "step": "Step {current} of {total}",
+    "progress": "{percent} % done",
+    "next": "Next step",
+    "waiting": {
+      "customer": "Waiting for you",
+      "apexstack": "We are on it"
+    },
+    "due": "by {date}",
+    "updated": "Updated {date}",
+    "details": "Project details",
+    "detailsFor": "Project details for {name}",
+    "visit": "Open {domain}"
+  },
+  "soon": {
+    "badge": "In preparation",
+    "title": "Coming in the next stage",
+    "text": "We are still building this part of the zone. As soon as it is ready, you will find it here.",
+    "back": "Back to overview"
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "text": "The address is not correct or the page was removed.",
+    "back": "Back to overview"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "The page did not load. Try again.",
+    "retry": "Try again"
+  },
+  "mail": {
+    "reset": {
+      "subject": "New password for the client zone",
+      "greeting": "Hello {name},",
+      "intro": "we received a request for a new password for the client zone. Click the button and choose one.",
+      "action": "Choose a new password",
+      "validity": "The link is valid for {minutes} minutes and can be used once.",
+      "ignore": "If the request was not yours, ignore this message. Your password stays the same.",
+      "closing": "Best regards,",
+      "signature": "Leo"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "addons": {
+    "title": "Zusätze und Änderungen",
+    "lead": "Wählen Sie aus, was wir ergänzen oder ändern sollen, und schicken Sie uns eine Anfrage. Wir schicken Ihnen ein Angebot mit Preis; sobald Sie es annehmen, kommt die Rechnung in Ihr Profil.",
+    "offerWaiting": "{count, plural, one {# Angebot wartet auf Sie} other {# Angebote warten auf Sie}}",
+    "offerWaitingLink": "Ansehen",
+    "project": {
+      "label": "Für welches Projekt?",
+      "hint": "Die Liste darunter richtet sich nach dem Projekt: Website oder App."
+    },
+    "catalog": {
+      "title": "Was möchten Sie?",
+      "lead": "Wählen Sie eines oder mehrere aus. Den Preis sehen Sie im Angebot, bevor Sie etwas annehmen.",
+      "groupLabel": "Zusätze und Änderungen zur Auswahl",
+      "selected": "ausgewählt",
+      "count": "{count, plural, =0 {Nichts ausgewählt} one {# Eintrag ausgewählt} other {# Einträge ausgewählt}}",
+      "extra-language": {
+        "title": "Zusätzliche Sprache",
+        "text": "Ihre Website in einer weiteren Sprache."
+      },
+      "extra-page": {
+        "title": "Zusätzliche Unterseite",
+        "text": "Eine neue Unterseite in allen Sprachen Ihrer Website. Den Text schicken Sie uns."
+      },
+      "contact-form": {
+        "title": "Kontaktformular",
+        "text": "Ein Kontaktformular auf Ihrer Website, als Zusatz zum Plan START."
+      },
+      "qr-menu": {
+        "title": "QR-Speisekarte",
+        "text": "Mehrsprachige Speisekarte mit Allergenen und QR-Aufsteller, bis zu 60 Einträge."
+      },
+      "editor": {
+        "title": "Editor",
+        "text": "Sie ändern Preise und Fotos in einem Teil der Website selbst."
+      },
+      "copywriting": {
+        "title": "Texte schreiben",
+        "text": "Wir schreiben die Texte für Ihre Website."
+      },
+      "google-profile": {
+        "title": "Google-Unternehmensprofil einrichten",
+        "text": "Wir richten das Google-Profil Ihrer Firma ein."
+      },
+      "logo-pack": {
+        "title": "Logo als Vektor und Website-Icons",
+        "text": "Logo als Vektor (SVG), Icons der Website und ein quadratisches Logo für Google."
+      },
+      "qr-poster": {
+        "title": "QR-Plakat oder Tischaufsteller",
+        "text": "Sie bekommen es druckfertig."
+      },
+      "social-start": {
+        "title": "Start in den sozialen Netzwerken",
+        "text": "Instagram Business und Facebook-Seite, mit Profil- und Titelbild."
+      },
+      "booking-embed": {
+        "title": "Buchungssystem einbauen",
+        "text": "Wir bauen das Buchungs- oder Mietsystem, das Sie schon nutzen, in Ihre Website ein."
+      },
+      "site-change": {
+        "title": "Änderung an der Website",
+        "text": "Text, Fotos oder Design – schreiben Sie uns, was wir ändern sollen."
+      },
+      "app-feature": {
+        "title": "Neue Funktion in der App",
+        "text": "Schreiben Sie uns, was die App neu können soll."
+      },
+      "app-change": {
+        "title": "Änderung in der App",
+        "text": "Schreiben Sie uns, was wir am Bestehenden ändern sollen."
+      },
+      "app-language": {
+        "title": "Zusätzliche Sprache in der App",
+        "text": "Ihre App in einer weiteren Sprache."
+      },
+      "other": {
+        "title": "Etwas anderes",
+        "text": "Nicht in der Liste? Beschreiben Sie, was Sie brauchen."
+      }
+    },
+    "hint": {
+      "plus": "mit dem Plan PLUS"
+    },
+    "form": {
+      "title": "Ihre Anfrage",
+      "selectedLabel": "Ausgewählt",
+      "noteLabel": "Beschreiben Sie, was genau Sie möchten",
+      "optional": "freiwillig",
+      "required": "Pflicht",
+      "noteHint": "Je genauer Sie beschreiben, desto genauer wird unser Angebot.",
+      "counter": "{count} / {max}",
+      "filesLabel": "Ihre Bilder und Dateien",
+      "filesAdd": "Bilder oder Dateien hinzufügen",
+      "filesHint": "Bis zu {max} Dateien · JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT oder ZIP · höchstens 25 MB je Datei",
+      "filesListLabel": "Dateien zur Anfrage",
+      "for": "Anfrage für das Projekt: {project}",
+      "submit": "Anfrage senden",
+      "sending": "Wird gesendet …",
+      "sent": "Ihre Anfrage ist gesendet. Sobald das Angebot fertig ist, finden Sie es hier.",
+      "errors": {
+        "items": "Wählen Sie mindestens einen Eintrag aus der Liste.",
+        "tooManyItems": "Eine Anfrage kann höchstens {max} Einträge enthalten.",
+        "noteRequired": "Beschreiben Sie, was Sie möchten – ohne Beschreibung können wir kein Angebot vorbereiten.",
+        "noteTooLong": "Die Beschreibung ist zu lang. Höchstens {max} Zeichen.",
+        "tooManyFiles": "Zu einer Anfrage gehören höchstens {max} Dateien.",
+        "waitUploads": "Warten Sie, bis die Dateien gesendet sind.",
+        "fixUploads": "Entfernen Sie die Dateien mit Fehler oder senden Sie sie noch einmal.",
+        "gone": "Das Projekt oder eine Datei ist nicht mehr verfügbar. Laden Sie die Seite neu und versuchen Sie es noch einmal."
+      }
+    },
+    "list": {
+      "title": "Ihre Anfragen",
+      "count": "{count, plural, one {# Anfrage} other {# Anfragen}}",
+      "empty": {
+        "title": "Noch keine Anfragen",
+        "text": "Sobald Sie die erste Anfrage senden, verfolgen Sie hier, was damit geschieht."
+      },
+      "sentBy": "Gesendet {date} · {name}",
+      "note": "Ihre Beschreibung",
+      "files": "Anhänge",
+      "reply": "Antwort von ApexStack",
+      "stepsLabel": "Stand der Anfrage",
+      "step": {
+        "sent": "Gesendet",
+        "offer": "Angebot",
+        "gift": "Geschenk",
+        "accepted": "Annahme",
+        "invoice": "Rechnung",
+        "working": "In Arbeit",
+        "done": "Fertig"
+      },
+      "status": {
+        "sent": "Gesendet",
+        "offered": "Angebot wartet auf Sie",
+        "accepted": "Angenommen",
+        "declined": "Abgelehnt",
+        "closed": "Zurückgezogen"
+      },
+      "work": {
+        "in_progress": {
+          "chip": "In Arbeit",
+          "title": "Wir arbeiten daran",
+          "text": "Ihre Anfrage ist in Arbeit. Den Stand sehen Sie hier."
+        },
+        "done": {
+          "chip": "Fertig",
+          "title": "Fertig",
+          "text": "Die Arbeit an dieser Anfrage ist abgeschlossen."
+        }
+      },
+      "gift": "Geschenk",
+      "free": "Kostenlos",
+      "state": {
+        "sent": "Ihre Anfrage liegt bei uns. Unsere Antwort finden Sie hier.",
+        "offered": "Das Angebot ist fertig. Sehen Sie es an und nehmen Sie es an, wenn es passt.",
+        "offeredGift": "Das schenken wir Ihnen. Nehmen Sie das Geschenk an, dann legen wir los.",
+        "acceptedInvoice": "Das Angebot ist angenommen. Die Rechnung {number} liegt in Ihrem Profil, unter <link>Angebote und Rechnungen</link>.",
+        "accepted": "Das Angebot ist angenommen. Die Rechnung folgt, sobald wir sie bestätigt haben; Sie finden sie unter <link>Angebote und Rechnungen</link>.",
+        "acceptedGift": "Geschenk angenommen. Das machen wir kostenlos – es kommt keine Rechnung.",
+        "acceptedFree": "Anfrage angenommen. Das machen wir kostenlos – ohne Angebot und ohne Rechnung.",
+        "declined": "Diese Anfrage wurde abgelehnt, oder das Angebot ist abgelaufen.",
+        "closed": "Diese Anfrage wurde zurückgezogen."
+      },
+      "offer": {
+        "label": "Angebot {number}",
+        "giftLabel": "Geschenk · Angebot {number}",
+        "free": "Kostenlos",
+        "regularValue": "Regulärer Preis {amount}",
+        "validUntil": "Gültig bis {date}",
+        "pdf": "Angebot (PDF)",
+        "elsewhere": "Das Angebot {number} finden Sie unter <link>Angebote und Rechnungen</link>."
+      },
+      "invoicePdf": "Rechnung (PDF)"
+    },
+    "withdraw": {
+      "button": "Anfrage zurückziehen",
+      "title": "Anfrage zurückziehen?",
+      "text": "Die Anfrage „{title}“ bearbeiten wir dann nicht weiter. Eine neue können Sie jederzeit senden.",
+      "yes": "Ja, zurückziehen",
+      "sending": "Wird zurückgezogen …",
+      "done": "Die Anfrage „{title}“ ist zurückgezogen.",
+      "conflict": "Diese Anfrage wurde inzwischen schon bearbeitet. Die Liste ist jetzt aktuell."
+    }
+  }
+}

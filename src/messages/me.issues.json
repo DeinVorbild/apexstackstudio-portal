@@ -1,0 +1,102 @@
+{
+  "issues": {
+    "title": "Prijava greške",
+    "lead": "Nešto ne radi kako treba? Opiši nam šta se dešava. Ovdje pratiš dokle smo stigli sa svakom prijavom.",
+    "form": {
+      "title": "Nova prijava",
+      "project": "Na kom projektu?",
+      "titleLabel": "Kratak naslov",
+      "descriptionLabel": "Opis",
+      "descriptionHint": "Šta se dešava, a šta si očekivao?",
+      "whereLabel": "Gdje se dešava?",
+      "whereHint": "Adresa stranice ili ekran u aplikaciji.",
+      "optional": "nije obavezno",
+      "counter": "{count} / {max}",
+      "severityLabel": "Koliko ti smeta?",
+      "severity": {
+        "blocking": {
+          "title": "Blokira rad",
+          "text": "Ne mogu da koristim sajt ili aplikaciju."
+        },
+        "annoying": {
+          "title": "Smeta",
+          "text": "Radi, ali otežava korišćenje."
+        },
+        "minor": {
+          "title": "Sitnica",
+          "text": "Nije hitno, ali treba popraviti."
+        }
+      },
+      "filesLabel": "Snimci ekrana",
+      "filesAdd": "Dodaj snimke ekrana",
+      "filesHint": "Do {max} fajlova · JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT ili ZIP · najviše 25 MB po fajlu",
+      "filesListLabel": "Fajlovi uz prijavu",
+      "for": "Prijava za projekat: {project}",
+      "submit": "Pošalji prijavu",
+      "sending": "Slanje …",
+      "sent": "Prijava je poslata. Ovdje pratiš dokle smo stigli.",
+      "errors": {
+        "titleShort": "Napiši kratak naslov.",
+        "titleLong": "Naslov je predug. Najviše {max} znakova.",
+        "descriptionShort": "Opiši šta se dešava – bar jednom rečenicom.",
+        "descriptionLong": "Opis je predug. Najviše {max} znakova.",
+        "whereLong": "Ovo polje je predugo. Najviše {max} znakova.",
+        "severity": "Izaberi koliko ti greška smeta.",
+        "tooManyFiles": "Uz jednu prijavu ide najviše {max} fajlova.",
+        "waitUploads": "Sačekaj da se fajlovi pošalju.",
+        "fixUploads": "Ukloni fajlove sa greškom ili ih pošalji ponovo.",
+        "gone": "Projekat ili fajl više nije dostupan. Osvježi stranicu i pokušaj ponovo."
+      }
+    },
+    "list": {
+      "title": "Tvoje prijave",
+      "count": "{count, plural, one {# prijava} few {# prijave} other {# prijava}}",
+      "empty": {
+        "title": "Još nema prijava",
+        "text": "Ako nešto ne radi kako treba, prijavi nam to gore. Ovdje pratiš dokle smo stigli."
+      },
+      "sentBy": "Prijavljeno {date} · {name}",
+      "updated": "Posljednja izmjena: {date}",
+      "description": "Opis",
+      "where": "Gdje se dešava",
+      "files": "Prilozi",
+      "reply": "Odgovor ApexStack-a",
+      "stepsLabel": "Stanje prijave",
+      "step": {
+        "reported": "Prijavljeno",
+        "in_progress": "U radu",
+        "resolved": "Riješeno"
+      },
+      "status": {
+        "reported": "Prijavljeno",
+        "in_progress": "U radu",
+        "resolved": "Riješeno",
+        "rejected": "Nije greška"
+      },
+      "severity": {
+        "blocking": "Blokira rad",
+        "annoying": "Smeta",
+        "minor": "Sitnica"
+      },
+      "state": {
+        "reported": "Prijava je kod nas. Ovdje vidiš kad počnemo da radimo na njoj.",
+        "in_progress": "Radimo na ovome.",
+        "resolved": "Ovo je riješeno. Ako i dalje ne radi, javi nam.",
+        "rejected": "Ovo nijesmo prepoznali kao grešku. Ako se i dalje dešava, javi nam."
+      }
+    },
+    "reopen": {
+      "button": "Još ne radi",
+      "title": "Još ne radi?",
+      "text": "Napiši šta se i dalje dešava kod „{title}“. Prijavu ponovo otvaramo.",
+      "label": "Tvoj komentar",
+      "counter": "{count} / {max}",
+      "submit": "Pošalji",
+      "sending": "Slanje …",
+      "required": "Napiši šta i dalje ne radi.",
+      "tooLong": "Komentar je predug. Najviše {max} znakova.",
+      "done": "Prijava „{title}“ je ponovo otvorena.",
+      "conflict": "Ova prijava je u međuvremenu već promijenjena. Lista je osvježena."
+    }
+  }
+}

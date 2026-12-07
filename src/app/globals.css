@@ -1,0 +1,592 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Zona za klijente – Design
+   Farben, Schriftgrade, Radien und Schatten stammen 1:1 aus der Website
+   (Webseite /SEO/src/app/globals.css, Design „Schaufenster“). Die Namen mit
+   Präfix site- bleiben gleich, damit Bausteine zwischen beiden wandern können.
+
+   Regeln:
+   - heller, warmer Grund; Orange nur als Akzent
+   - Orange nie als Schriftfarbe → dafür accent-text
+   - Text auf oranger Fläche immer dunkel → on-accent
+   ========================================================================== */
+
+@theme static {
+  /* Grund und Flächen (warmes Weiß): ink-0 Grund, ink-1 abgesetzt, ink-2 Karten, ink-3 Innenflächen/Hover */
+  --color-site-ink-0: #faf8f4;
+  --color-site-ink-1: #f3efe8;
+  --color-site-ink-2: #ffffff;
+  --color-site-ink-3: #f6f1ea;
+  /* Text (Kontrast auf allen vier Flächen ≥ 4,5 : 1) */
+  --color-site-fg-1: #15120f;
+  --color-site-fg-2: #57514a;
+  --color-site-fg-3: #6b635b;
+  --color-site-deco: #b9b0a6; /* nur Deko, nie Text */
+  /* Akzent */
+  --color-site-accent: #ff5a1f;
+  --color-site-accent-hover: #ff7038;
+  --color-site-accent-text: #b93a08; /* Orange als Text auf Hell (≥ 4,8 : 1, auch auf Pfirsich) */
+  --color-site-accent-deep: #a63409;
+  --color-site-ember: #ff3d00;
+  --color-site-danger: #b42318;
+  --color-site-on-accent: #15120f; /* Text auf oranger Fläche (6,6 : 1) */
+  --color-site-peach: #ffe7db; /* helle Akzentfläche (Schilder) */
+  /* Linien und Glas */
+  --color-site-line: rgb(21 18 15 / 0.1);
+  --color-site-line-strong: rgb(21 18 15 / 0.26);
+  --color-site-glass: rgb(255 255 255 / 0.72);
+  --color-site-navbar: rgb(250 248 244 / 0.82);
+  --color-site-navbar-solid: #faf8f4;
+}
+
+@theme static {
+  --font-site: var(--font-instrument), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-site-display: var(--font-bricolage), var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+
+  --text-site-hero: clamp(2.5rem, 1.4rem + 4.4vw, 5rem);
+  --text-site-hero--line-height: 1;
+  --text-site-hero--letter-spacing: -0.03em;
+  --text-site-hero--font-weight: 700;
+  --text-site-headline: clamp(2rem, 1.35rem + 2.2vw, 3rem);
+  --text-site-headline--line-height: 1.06;
+  --text-site-headline--letter-spacing: -0.025em;
+  --text-site-headline--font-weight: 700;
+  --text-site-stat: clamp(2.5rem, 1.9rem + 2vw, 3.5rem);
+  --text-site-stat--line-height: 1;
+  --text-site-stat--letter-spacing: -0.03em;
+  --text-site-stat--font-weight: 700;
+  --text-site-tile: clamp(1.3125rem, 1.1rem + 0.7vw, 1.75rem);
+  --text-site-tile--line-height: 1.14;
+  --text-site-tile--letter-spacing: -0.02em;
+  --text-site-tile--font-weight: 650;
+  --text-site-eyebrow: clamp(1.0625rem, 1rem + 0.3vw, 1.3125rem);
+  --text-site-eyebrow--line-height: 1.2;
+  --text-site-eyebrow--letter-spacing: -0.005em;
+  --text-site-eyebrow--font-weight: 600;
+  --text-site-intro: clamp(1.1875rem, 1.1rem + 0.25vw, 1.3125rem);
+  --text-site-intro--line-height: 1.4;
+  --text-site-intro--letter-spacing: -0.005em;
+  --text-site-intro--font-weight: 400;
+  --text-site-body: 1.0625rem;
+  --text-site-body--line-height: 1.5;
+  --text-site-body--letter-spacing: 0;
+  --text-site-small: 0.875rem;
+  --text-site-small--line-height: 1.45;
+  --text-site-small--letter-spacing: 0;
+  --text-site-caption: 0.75rem;
+  --text-site-caption--line-height: 1.35;
+  --text-site-nav: 0.8125rem;
+  --text-site-nav--line-height: 1;
+  --text-site-nav--letter-spacing: 0;
+}
+
+@theme static {
+  --radius-site-card: 28px;
+  --radius-site-tile: 18px;
+  --radius-site-frame: 18px;
+  --radius-site-input: 14px;
+  --shadow-site-frame: 0 0 0 1px rgb(21 18 15 / 0.07), 0 44px 90px -44px rgb(21 18 15 / 0.38), 0 30px 70px -44px rgb(255 90 31 / 0.3);
+  --shadow-site-cta: 0 14px 30px -14px rgb(255 90 31 / 0.65);
+  --shadow-site-inset: inset 0 1px 0 rgb(255 255 255 / 0.8);
+  --shadow-site-card: 0 0 0 1px rgb(21 18 15 / 0.07), 0 22px 46px -32px rgb(21 18 15 / 0.22);
+  --ease-site-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-site-ui: cubic-bezier(0.28, 0.11, 0.32, 1);
+  --ease-site-hover: cubic-bezier(0, 0, 0.5, 1);
+}
+
+/* --------------------------------------------------------------------------
+   1. Basis
+   -------------------------------------------------------------------------- */
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background: var(--color-site-ink-0);
+    scroll-padding-top: 72px; /* Sprungziele nicht unter der klebenden Leiste */
+  }
+  body {
+    --panel-header-h: 56px;
+    min-height: 100svh;
+    background: var(--color-site-ink-0);
+    color: var(--color-site-fg-1);
+    font-family: var(--font-site);
+    font-size: 1.0625rem;
+    line-height: 1.5;
+    letter-spacing: 0;
+    font-optical-sizing: auto; /* Bricolage: große Überschriften in der Display-Zeichnung */
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-wrap: break-word;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-site-display);
+  }
+  ::selection {
+    background: rgb(255 90 31 / 0.24);
+    color: var(--color-site-fg-1);
+  }
+  :lang(de) :is(h1, h2, h3) {
+    hyphens: auto;
+    hyphenate-limit-chars: 12 5 5;
+  }
+}
+
+/* dieselbe Schrift für große Schriftgrade, die keine Überschrift sind */
+:is(.text-site-hero, .text-site-headline, .text-site-stat, .text-site-tile) {
+  font-family: var(--font-site-display);
+}
+
+/* Fokusring: ungelayert, damit keine Utility ihn entfernen kann */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-site-accent-text);
+  outline-offset: 3px;
+}
+/* tabindex="-1" = nur programmatisches Sprungziel (main, Meldung) → kein Ring */
+[tabindex="-1"]:focus {
+  outline: none;
+}
+
+/* --------------------------------------------------------------------------
+   2. Bausteine
+   -------------------------------------------------------------------------- */
+@layer components {
+  :where(:is(a, button, summary):focus-visible) {
+    border-radius: 8px;
+  }
+
+  /* ---- Sprunglink -------------------------------------------------------- */
+  .site-skip {
+    position: fixed;
+    left: 12px;
+    top: 8px;
+    z-index: 110;
+    padding: 10px 18px;
+    border-radius: 9999px;
+    background: var(--color-site-accent);
+    color: var(--color-site-on-accent);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.2;
+    transform: translateY(-160%);
+    transition: transform 0.24s var(--ease-site-ui);
+  }
+  .site-skip:focus,
+  .site-skip:focus-visible {
+    transform: none;
+  }
+
+  /* ---- Licht: statischer Verlauf, keine Unschärfe ------------------------ */
+  .site-glow {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(clamp(180px, 30vw, 420px) clamp(150px, 20vw, 260px) at 50% 0%, rgb(255 198 160 / 0.3), transparent 70%),
+      radial-gradient(clamp(280px, 52vw, 760px) clamp(220px, 30vw, 440px) at 50% 0%, rgb(255 150 100 / 0.16), rgb(255 190 150 / 0.08) 45%, transparent 72%);
+  }
+
+  /* ---- Karten ------------------------------------------------------------ */
+  .site-card {
+    position: relative;
+    border-radius: var(--radius-site-card);
+    background: var(--color-site-ink-2);
+    box-shadow: var(--shadow-site-card);
+    transition: background-color 0.34s var(--ease-site-hover);
+  }
+  /* ganze Karte klickbar: der Titel-Link spannt sich über die Karte */
+  .site-card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+  }
+  .site-card-link:focus-visible {
+    outline: none;
+  }
+  .site-card:has(.site-card-link:focus-visible) {
+    outline: 2px solid var(--color-site-accent-text);
+    outline-offset: 3px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .site-card:has(.site-card-link):hover {
+      background-color: var(--color-site-ink-3);
+    }
+  }
+  /* was in einer klickbaren Karte selbst bedienbar ist, liegt über dem Titel-Link */
+  .site-card-raise {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* ---- Schilder ---------------------------------------------------------- */
+  .site-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 12px;
+    border-radius: 9999px;
+    background: var(--color-site-ink-3);
+    box-shadow: inset 0 0 0 1px var(--color-site-line);
+    color: var(--color-site-fg-2);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.25;
+    white-space: nowrap;
+  }
+  .site-chip[data-tone="accent"] {
+    background: var(--color-site-peach);
+    box-shadow: none;
+    color: var(--color-site-accent-text);
+  }
+  .site-chip[data-tone="dark"] {
+    background: var(--color-site-fg-1);
+    box-shadow: none;
+    color: var(--color-site-ink-0);
+  }
+  .site-dot {
+    flex: none;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--color-site-accent);
+    box-shadow: 0 0 0 3px rgb(255 90 31 / 0.2);
+  }
+  .site-dot[data-tone="quiet"] {
+    background: var(--color-site-deco);
+    box-shadow: 0 0 0 3px rgb(21 18 15 / 0.06);
+  }
+  .site-label {
+    color: var(--color-site-fg-2);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  /* ---- Formular ---------------------------------------------------------- */
+  .site-input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 16px;
+    border-radius: var(--radius-site-input);
+    border: 1px solid var(--color-site-line-strong);
+    background: var(--color-site-ink-2);
+    color: var(--color-site-fg-1);
+    font: inherit;
+    font-size: 1.0625rem; /* ≥ 16 px: iOS zoomt beim Antippen nicht hinein */
+    line-height: 1.4;
+    transition:
+      border-color 0.2s var(--ease-site-ui),
+      background-color 0.2s var(--ease-site-ui);
+  }
+  .site-input::placeholder {
+    color: var(--color-site-fg-3);
+    opacity: 1;
+  }
+  .site-input:focus-visible {
+    border-color: var(--color-site-accent-text);
+    outline-offset: 2px;
+  }
+  .site-input[aria-invalid="true"] {
+    border-color: var(--color-site-danger);
+  }
+  .site-input[readonly] {
+    background: var(--color-site-ink-3);
+    border-color: var(--color-site-line);
+    color: var(--color-site-fg-2);
+  }
+
+  /* ---- Meldungen über einem Formular -------------------------------------- */
+  .site-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: var(--radius-site-input);
+    background: color-mix(in srgb, var(--color-site-danger) 9%, var(--color-site-ink-2));
+    color: var(--color-site-danger);
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.45;
+  }
+  .site-alert[data-tone="info"] {
+    background: var(--color-site-ink-3);
+    box-shadow: inset 0 0 0 1px var(--color-site-line);
+    color: var(--color-site-fg-1);
+  }
+  .site-alert svg {
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+  }
+  .site-alert[data-tone="info"] svg {
+    color: var(--color-site-accent-text);
+  }
+
+  /* ---- Fortschritt (natives <progress>, ohne Inline-Style) ---------------- */
+  .site-progress {
+    display: block;
+    width: 100%;
+    height: 6px;
+    border: 0;
+    border-radius: 9999px;
+    overflow: hidden;
+    appearance: none;
+    -webkit-appearance: none;
+    background: var(--color-site-ink-1);
+    color: var(--color-site-fg-1);
+  }
+  .site-progress::-webkit-progress-bar {
+    background: var(--color-site-ink-1);
+  }
+  .site-progress::-webkit-progress-value {
+    border-radius: 9999px;
+    background: var(--color-site-fg-1);
+  }
+  .site-progress::-moz-progress-bar {
+    border-radius: 9999px;
+    background: var(--color-site-fg-1);
+  }
+
+  /* ---- Leiste oben ------------------------------------------------------- */
+  .panel-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: var(--panel-header-h);
+    isolation: isolate;
+  }
+  .panel-header__glass {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: var(--color-site-navbar-solid);
+    box-shadow: inset 0 -1px 0 var(--color-site-line);
+  }
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    /* etwas deckender als auf der Website (0,82): Unter der Leiste läuft dichter Inhalt durch */
+    .panel-header__glass {
+      background: rgb(250 248 244 / 0.92);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+    }
+  }
+
+  /* ---- Navigation -------------------------------------------------------- */
+  .panel-nav__link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    padding: 9px 14px;
+    border-radius: 14px;
+    color: var(--color-site-fg-2);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.25;
+    transition:
+      background-color 0.2s var(--ease-site-ui),
+      color 0.2s var(--ease-site-ui);
+  }
+  .panel-nav__link svg {
+    flex: none;
+    width: 19px;
+    height: 19px;
+  }
+  .panel-nav__link[aria-current="page"] {
+    background: var(--color-site-fg-1);
+    color: var(--color-site-ink-0);
+    font-weight: 600;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .panel-nav__link:not([aria-current="page"]):hover {
+      background: var(--color-site-ink-1);
+      color: var(--color-site-fg-1);
+    }
+  }
+
+  /* untere Leiste am Handy – deckend, damit die kleinen Namen über jedem Inhalt lesbar bleiben */
+  .panel-tabbar {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 40;
+    padding: 6px max(8px, env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+    background: var(--color-site-navbar-solid);
+    box-shadow: inset 0 1px 0 var(--color-site-line);
+  }
+  .panel-tabbar__item {
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 52px;
+    padding: 6px 2px;
+    border-radius: 14px;
+    color: var(--color-site-fg-2);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .panel-tabbar__item svg {
+    flex: none;
+    width: 22px;
+    height: 22px;
+  }
+  .panel-tabbar__item > span {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .panel-tabbar__item[aria-current="page"] {
+    color: var(--color-site-fg-1);
+    background: var(--color-site-ink-1);
+  }
+
+  /* ---- Aufklapp-Fläche (Sprache, Konto) ----------------------------------- */
+  .site-popover {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    z-index: 60;
+    width: max-content;
+    min-width: 232px;
+    max-width: min(320px, calc(100vw - 24px));
+    padding: 6px;
+    border-radius: 18px;
+    background: var(--color-site-ink-2);
+    box-shadow:
+      0 0 0 1px var(--color-site-line),
+      0 24px 60px -24px rgb(21 18 15 / 0.35);
+    transform-origin: top right;
+    animation: site-pop 0.24s var(--ease-site-ui);
+  }
+  @keyframes site-pop {
+    from {
+      opacity: 0;
+      transform: translateY(-4px) scale(0.98);
+    }
+  }
+  .site-popover__item {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 9px 12px;
+    border-radius: 12px;
+    color: var(--color-site-fg-1);
+    font-size: 0.9375rem;
+    line-height: 1.25;
+    text-align: left;
+    cursor: pointer;
+  }
+  .site-popover__item svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    color: var(--color-site-fg-2);
+  }
+  .site-popover__item[aria-current="true"] {
+    font-weight: 600;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .site-popover__item:hover {
+      background: var(--color-site-ink-3);
+    }
+  }
+
+  /* ---- Blatt von unten (Handy: „Više“) ------------------------------------ */
+  .panel-sheet {
+    position: fixed;
+    inset: auto 0 0 0;
+    width: 100%;
+    max-width: 100%;
+    max-height: min(86svh, 640px);
+    margin: 0;
+    padding: 10px 12px calc(14px + env(safe-area-inset-bottom));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 0;
+    border-radius: 24px 24px 0 0;
+    background: var(--color-site-ink-0);
+    color: var(--color-site-fg-1);
+    box-shadow: 0 -24px 60px -24px rgb(21 18 15 / 0.35);
+  }
+  .panel-sheet::backdrop {
+    background: rgb(21 18 15 / 0.38);
+  }
+  .panel-sheet[open] {
+    animation: panel-sheet-in 0.32s var(--ease-site-out);
+  }
+  @keyframes panel-sheet-in {
+    from {
+      transform: translateY(24px);
+      opacity: 0;
+    }
+  }
+
+  /* ---- Fließtext-Links ---------------------------------------------------- */
+  .site-prose-link {
+    color: var(--color-site-accent-text);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .site-prose-link:hover {
+      color: var(--color-site-fg-1);
+    }
+  }
+
+  /* ---- Wartekreis im Knopf ------------------------------------------------ */
+  .site-spin {
+    animation: site-spin 0.8s linear infinite;
+  }
+  @keyframes site-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Reduzierte Bewegung und Transparenz
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  /* der Wartekreis steht still – der Text daneben sagt, was passiert */
+  .site-spin {
+    animation: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .panel-header__glass {
+    background: var(--color-site-navbar-solid) !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}

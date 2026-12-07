@@ -1,0 +1,338 @@
+{
+  "writeCommon": {
+    "download": "Download",
+    "downloadNamed": "Download {name}",
+    "cancel": "Cancel",
+    "close": "Close",
+    "retry": "Try again",
+    "you": "You",
+    "apexstack": "ApexStack",
+    "conversation": {
+      "title": "Conversation",
+      "label": "Reply",
+      "placeholder": "Write a message…",
+      "send": "Send",
+      "sending": "Sending…",
+      "sent": "Message sent.",
+      "closed": "This conversation is closed.",
+      "required": "Write a message before sending.",
+      "tooLong": "The message is too long (at most {max}).",
+      "counter": "{count} / {max}",
+      "autoNote": "The ApexStack assistant may reply automatically."
+    },
+    "noProject": "No project",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "dateShort": "{day} {month}",
+    "dateLong": "{day} {month} {year}",
+    "months": {
+      "m1": "Jan",
+      "m2": "Feb",
+      "m3": "Mar",
+      "m4": "Apr",
+      "m5": "May",
+      "m6": "Jun",
+      "m7": "Jul",
+      "m8": "Aug",
+      "m9": "Sep",
+      "m10": "Oct",
+      "m11": "Nov",
+      "m12": "Dec"
+    },
+    "errors": {
+      "network": "No connection to the server. Check your internet and try again.",
+      "unavailable": "We can't complete the request right now. Try again in a minute.",
+      "rateLimited": "Too many requests at once. Wait a moment and try again.",
+      "forbidden": "The request didn't come from this page. Reload the page and try again.",
+      "invalid": "The input isn't valid. Check it and try again.",
+      "notFound": "This no longer exists. Reload the page."
+    },
+    "unavailable": {
+      "title": "Data is not available right now",
+      "text": "We can't load this part of the zone. Try again in a minute.",
+      "retry": "Try again"
+    }
+  },
+  "chat": {
+    "title": "Messages",
+    "lead": "Write to us directly here. One conversation for all your projects.",
+    "partner": "ApexStack",
+    "partnerHint": "One conversation for all your projects",
+    "logLabel": "Conversation with ApexStack",
+    "unreadBadge": "{count, plural, one {# unread message} other {# unread messages}}",
+    "empty": {
+      "title": "Send us your first message",
+      "text": "A question, an idea or material for your project – it all fits here. The reply arrives in this conversation."
+    },
+    "beginning": "Start of the conversation",
+    "loadOlder": "Load older messages",
+    "loadingOlder": "Loading …",
+    "olderFailed": "Older messages didn't load. Try again.",
+    "newMarker": "New",
+    "jumpToNew": "New messages",
+    "announceNew": "New message: {name}",
+    "offline": "Connection lost. Trying again …",
+    "input": {
+      "label": "Message",
+      "placeholder": "Write a message …",
+      "send": "Send",
+      "hint": "Enter sends · Shift + Enter adds a line",
+      "counter": "{count} / {max}",
+      "tooLong": "The message is too long. {max} characters at most.",
+      "waitUploads": "Wait until the files are uploaded.",
+      "fixUploads": "Remove the files with an error or upload them again."
+    },
+    "attach": {
+      "button": "Add a file",
+      "drop": "Drop files here",
+      "listLabel": "Files with this message",
+      "waiting": "Waiting",
+      "uploading": "Uploading {percent} %",
+      "done": "Ready",
+      "remove": "Remove {name}",
+      "retry": "Upload {name} again",
+      "tooMany": "A message can carry up to {max} files.",
+      "tooLarge": "Larger than 25 MB.",
+      "type": "This file type isn't allowed.",
+      "empty": "The file is empty.",
+      "failed": "The upload failed."
+    },
+    "status": {
+      "sending": "Sending …",
+      "sent": "Sent",
+      "read": "Read",
+      "failed": "Not sent"
+    },
+    "failed": {
+      "network": "No connection to the server.",
+      "rateLimited": "Too many messages at once. Wait a moment.",
+      "invalid": "The message wasn't accepted.",
+      "unavailable": "We can't send the message right now.",
+      "retry": "Send again",
+      "discard": "Delete"
+    },
+    "file": {
+      "download": "Download {name} ({size})"
+    }
+  },
+  "files": {
+    "title": "Files",
+    "lead": "Send us your logo, texts and photos – and download what we've sent you.",
+    "upload": {
+      "title": "Send files",
+      "drop": "Drag files here",
+      "dropActive": "Drop the files to send them",
+      "or": "or",
+      "choose": "Choose files",
+      "hint": "JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT or ZIP · up to 25 MB per file",
+      "project": "Project",
+      "category": "Type",
+      "queueLabel": "Files being sent",
+      "waiting": "Waiting",
+      "uploading": "Uploading {percent} %",
+      "done": "Sent",
+      "remove": "Remove {name} from the list",
+      "retry": "Upload {name} again",
+      "clear": "Clear the list",
+      "summary": "{done} of {total} sent",
+      "allDone": "{count, plural, one {# file sent.} other {# files sent.}}",
+      "errors": {
+        "tooLarge": "Larger than 25 MB. Make the file smaller or send it in several parts.",
+        "type": "This file type isn't allowed. You can send JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT and ZIP.",
+        "mismatch": "The content doesn't match the file extension, or the type isn't allowed.",
+        "empty": "The file is empty.",
+        "project": "The selected project is no longer available. Reload the page.",
+        "failed": "The upload failed."
+      }
+    },
+    "category": {
+      "material": "Material",
+      "design": "Design",
+      "document": "Document",
+      "other": "Other"
+    },
+    "filter": {
+      "label": "Show files",
+      "all": "All files"
+    },
+    "list": {
+      "title": "Sent and received files",
+      "count": "{count, plural, one {# file} other {# files}}",
+      "name": "Name",
+      "project": "Project",
+      "category": "Type",
+      "size": "Size",
+      "date": "Date",
+      "from": "Sent by",
+      "fromApexstack": "ApexStack · {name}"
+    },
+    "empty": {
+      "title": "No files yet",
+      "text": "As soon as you send us a file, or we send one to you, it shows up here.",
+      "filtered": "There are no files for this project yet."
+    }
+  },
+  "billing": {
+    "title": "Offers and invoices",
+    "lead": "Review offers, accept them here and download invoices as PDF.",
+    "pdf": "Download PDF",
+    "pdfNamed": "Download PDF: {name}",
+    "project": "Project",
+    "offers": {
+      "title": "Offers",
+      "empty": "There are no offers right now."
+    },
+    "offer": {
+      "label": "Offer {number}",
+      "untitled": "Offer",
+      "sentOn": "Sent {date}",
+      "validUntil": "Valid until {date}",
+      "textLabel": "What we'll do",
+      "textMore": "Show all",
+      "textLess": "Show less",
+      "accept": "Accept offer",
+      "acceptGift": "Accept gift",
+      "gift": "Gift",
+      "free": "Free",
+      "regularValue": "Regular price {amount}",
+      "giftNote": "A gift – free of charge and without an invoice.",
+      "acceptedBy": "Accepted: {name}, {date}",
+      "question": "Have a question or want a change? <link>Write to us in Messages.</link>",
+      "status": {
+        "sent": "Waiting for your answer",
+        "accepted": "Accepted",
+        "declined": "Declined",
+        "expired": "Expired"
+      },
+      "confirm": {
+        "title": "Accept this offer?",
+        "text": "You are accepting offer {number} for {amount}. Acceptance can't be undone in the zone.",
+        "yes": "Yes, I accept",
+        "sending": "Accepting …"
+      },
+      "confirmGift": {
+        "title": "Accept this gift?",
+        "text": "You are accepting the gift from offer {number}. You pay nothing and there will be no invoice."
+      },
+      "done": "Offer {number} is accepted. The invoice comes to your profile as soon as we confirm it. Thank you!",
+      "doneInvoice": "Offer {number} is accepted. Invoice {invoice} is now under “Invoices”. Thank you!",
+      "doneGift": "The gift from offer {number} is accepted. We're getting started.",
+      "conflict": "This offer has already been handled in the meantime. The list is up to date now."
+    },
+    "invoices": {
+      "title": "Invoices",
+      "empty": "No invoices yet.",
+      "open": "To pay",
+      "allPaid": "No open invoices.",
+      "openCount": "{count, plural, one {# open invoice} other {# open invoices}}",
+      "overdueCount": "{count, plural, one {# overdue} other {# overdue}}"
+    },
+    "invoice": {
+      "label": "Invoice {number}",
+      "number": "Number",
+      "issued": "Date",
+      "due": "Due date",
+      "total": "Amount",
+      "paid": "Paid",
+      "state": "Status",
+      "issuedOn": "Issued {date}",
+      "dueOn": "Due {date}",
+      "paidOf": "Paid {paid} of {total}",
+      "status": {
+        "open": "Open",
+        "partially_paid": "Partially paid",
+        "paid": "Paid",
+        "overdue": "Overdue",
+        "cancelled": "Cancelled"
+      }
+    }
+  },
+  "approvals": {
+    "title": "Approvals",
+    "lead": "Look at the draft and approve it – or tell us what to change.",
+    "pending": "Waiting for you",
+    "done": "Answered",
+    "empty": {
+      "title": "Nothing to approve right now",
+      "text": "When we have a draft ready, you'll find it here."
+    },
+    "nonePending": "Nothing is waiting for you right now.",
+    "requested": "Sent {date}",
+    "preview": "Open preview",
+    "files": "Files for this draft",
+    "approve": "Approve",
+    "changes": "Request changes",
+    "comment": "Comment",
+    "responded": "{name} · {date}",
+    "status": {
+      "pending": "Waiting for an answer",
+      "approved": "Approved",
+      "changes_requested": "Changes requested"
+    },
+    "dialog": {
+      "approveTitle": "Approve this draft?",
+      "approveText": "You are approving “{title}”. The answer can't be changed in the zone afterwards.",
+      "approveComment": "Comment (optional)",
+      "approveSubmit": "Yes, I approve",
+      "changesTitle": "What should we change?",
+      "changesText": "Describe what needs to change in “{title}”.",
+      "changesComment": "Your comment",
+      "changesSubmit": "Send comment",
+      "sending": "Sending …",
+      "counter": "{count} / {max}",
+      "required": "Tell us what needs to change.",
+      "tooLong": "The comment is too long. {max} characters at most."
+    },
+    "result": {
+      "approved": "“{title}” is approved. Thank you!",
+      "changes": "Your comment on “{title}” has been sent.",
+      "conflict": "This draft has already been answered. The list is up to date now."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "lead": "Your account, language, notifications and password.",
+    "account": {
+      "title": "Account",
+      "name": "Full name",
+      "email": "Email address",
+      "customer": "Client",
+      "note": "We change the name and email address for you. Write to us in Messages."
+    },
+    "language": {
+      "title": "Language",
+      "text": "The language of the zone and of the emails we send you.",
+      "selected": "selected"
+    },
+    "notifications": {
+      "title": "Email notifications",
+      "text": "If we reply and you haven't read the message within 10 minutes, we send you an email with a link to the zone. The email doesn't contain the message text.",
+      "label": "Email when a reply arrives",
+      "on": "On",
+      "off": "Off",
+      "savedOn": "Notifications are on.",
+      "savedOff": "Notifications are off.",
+      "failed": "The setting wasn't saved. Try again in a minute.",
+      "unavailable": "This setting isn't available right now. Try again in a minute."
+    },
+    "password": {
+      "title": "Password",
+      "text": "After the change we sign out all other devices. This device stays signed in.",
+      "current": "Current password",
+      "next": "New password",
+      "hint": "At least {min} characters.",
+      "repeat": "Repeat the new password",
+      "submit": "Change password",
+      "submitting": "Saving …",
+      "success": "The password has been changed. Other devices are signed out.",
+      "wrongCurrent": "The current password isn't correct."
+    },
+    "sessions": {
+      "title": "Sign out",
+      "text": "Sign out on this device – or on all devices at once.",
+      "logout": "Sign out",
+      "everywhere": "Sign out everywhere",
+      "everywhereHint": "“Sign out everywhere” ends all sessions, on this device too."
+    }
+  }
+}

@@ -1,0 +1,105 @@
+/*
+ * Kleine Illustrationen des Katalogs „Dodaci“ (AddonArt.tsx). Nur die Farb-Variablen des Panels,
+ * überall dieselbe Linienstärke. Orange zeigt immer das, was dazukommt bzw. geändert wird.
+ */
+.art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Fläche mit feiner Kontur: Fenster, Karte, Blatt, Telefon */
+.card {
+  fill: var(--color-site-ink-2);
+  stroke: var(--color-site-line-strong);
+  stroke-width: 1.5;
+}
+/* ruhige Fläche ohne Kontur */
+.soft {
+  fill: var(--color-site-ink-1);
+}
+/* Platzhalter für Text und Bildpunkte */
+.mute {
+  fill: var(--color-site-deco);
+}
+.ink {
+  fill: var(--color-site-fg-1);
+}
+.paper {
+  fill: var(--color-site-ink-2);
+}
+.accent {
+  fill: var(--color-site-accent);
+}
+.peach {
+  fill: var(--color-site-peach);
+}
+
+/* Linien */
+.line,
+.hair,
+.accentLine,
+.paperLine {
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.line {
+  stroke: var(--color-site-fg-1);
+}
+.hair {
+  stroke: var(--color-site-line-strong);
+}
+.accentLine {
+  stroke: var(--color-site-accent);
+}
+/* helle Linie auf dunkler oder oranger Fläche */
+.paperLine {
+  stroke: var(--color-site-ink-2);
+}
+.onAccentLine {
+  fill: none;
+  stroke: var(--color-site-on-accent);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Kürzel in den Sprach-Schaltern und „Aa“ */
+.label,
+.labelOnAccent,
+.labelQuiet,
+.glyph {
+  font-family: var(--font-site);
+  font-weight: 700;
+  text-anchor: middle;
+}
+.label,
+.labelOnAccent,
+.labelQuiet {
+  font-size: 9px;
+  letter-spacing: 0.04em;
+}
+.label {
+  fill: var(--color-site-fg-1);
+}
+.labelOnAccent {
+  fill: var(--color-site-on-accent);
+}
+.labelQuiet {
+  fill: var(--color-site-fg-3);
+}
+.glyph {
+  fill: var(--color-site-fg-1);
+  font-family: var(--font-site-display);
+  font-size: 30px;
+  letter-spacing: -0.03em;
+}
+
+/* Anfasser einer Auswahl (etwas wird geändert) */
+.node {
+  fill: var(--color-site-ink-2);
+  stroke: var(--color-site-accent);
+  stroke-width: 1.5;
+}

@@ -1,0 +1,186 @@
+{
+  "addons": {
+    "title": "Add-ons and changes",
+    "lead": "Choose what you would like us to add or change and send us a request. We will send you an offer with a price; once you accept it, the invoice comes to your profile.",
+    "offerWaiting": "{count, plural, one {# offer is waiting for you} other {# offers are waiting for you}}",
+    "offerWaitingLink": "View",
+    "project": {
+      "label": "For which project?",
+      "hint": "The list below follows the project: website or app."
+    },
+    "catalog": {
+      "title": "What would you like?",
+      "lead": "Choose one or more. You see the price in the offer, before you accept anything.",
+      "groupLabel": "Add-ons and changes to choose from",
+      "selected": "selected",
+      "count": "{count, plural, =0 {Nothing selected} one {# item selected} other {# items selected}}",
+      "extra-language": {
+        "title": "Additional language",
+        "text": "Your website in one more language."
+      },
+      "extra-page": {
+        "title": "Additional subpage",
+        "text": "A new subpage in every language of your site. You send us the text."
+      },
+      "contact-form": {
+        "title": "Contact form",
+        "text": "A contact form on your site, as an add-on to the START plan."
+      },
+      "qr-menu": {
+        "title": "QR menu",
+        "text": "A multilingual menu with allergens and a QR stand, up to 60 items."
+      },
+      "editor": {
+        "title": "Editor",
+        "text": "You change prices and photos in one part of the site yourself."
+      },
+      "copywriting": {
+        "title": "Copywriting",
+        "text": "We write the texts for your site for you."
+      },
+      "google-profile": {
+        "title": "Google Business Profile setup",
+        "text": "We set up your company's Google profile."
+      },
+      "logo-pack": {
+        "title": "Vector logo and site icons",
+        "text": "Logo as a vector (SVG), site icons and a square logo for Google."
+      },
+      "qr-poster": {
+        "title": "QR poster or table stand",
+        "text": "You get it ready to print."
+      },
+      "social-start": {
+        "title": "Social media start",
+        "text": "Instagram Business and a Facebook page, with profile and cover image."
+      },
+      "booking-embed": {
+        "title": "Booking system integration",
+        "text": "We embed the booking or rental system you already use into your site."
+      },
+      "site-change": {
+        "title": "Change to the website",
+        "text": "Text, photos or design – tell us what to change."
+      },
+      "app-feature": {
+        "title": "New feature in the app",
+        "text": "Tell us what new thing the app should do."
+      },
+      "app-change": {
+        "title": "Change in the app",
+        "text": "Tell us what to change in what is already there."
+      },
+      "app-language": {
+        "title": "Additional language in the app",
+        "text": "Your app in one more language."
+      },
+      "other": {
+        "title": "Something else",
+        "text": "Not on the list? Describe what you need."
+      }
+    },
+    "hint": {
+      "plus": "with the PLUS plan"
+    },
+    "form": {
+      "title": "Your request",
+      "selectedLabel": "Selected",
+      "noteLabel": "Describe exactly what you want",
+      "optional": "optional",
+      "required": "required",
+      "noteHint": "The more detail you give us, the more precise our offer will be.",
+      "counter": "{count} / {max}",
+      "filesLabel": "Your images and files",
+      "filesAdd": "Add images or files",
+      "filesHint": "Up to {max} files · JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT or ZIP · 25 MB per file at most",
+      "filesListLabel": "Files with the request",
+      "for": "Request for project: {project}",
+      "submit": "Send request",
+      "sending": "Sending …",
+      "sent": "Your request has been sent. When the offer is ready, you will find it here.",
+      "errors": {
+        "items": "Choose at least one item from the list.",
+        "tooManyItems": "One request can hold {max} items at most.",
+        "noteRequired": "Describe what you want – without a description we cannot prepare an offer.",
+        "noteTooLong": "The description is too long. {max} characters at most.",
+        "tooManyFiles": "One request can have {max} files at most.",
+        "waitUploads": "Wait until the files have been sent.",
+        "fixUploads": "Remove the files with an error or send them again.",
+        "gone": "The project or a file is no longer available. Reload the page and try again."
+      }
+    },
+    "list": {
+      "title": "Your requests",
+      "count": "{count, plural, one {# request} other {# requests}}",
+      "empty": {
+        "title": "No requests yet",
+        "text": "Once you send your first request, you can follow here what happens with it."
+      },
+      "sentBy": "Sent {date} · {name}",
+      "note": "Your description",
+      "files": "Attachments",
+      "reply": "Reply from ApexStack",
+      "stepsLabel": "Status of the request",
+      "step": {
+        "sent": "Sent",
+        "offer": "Offer",
+        "gift": "Gift",
+        "accepted": "Accepted",
+        "invoice": "Invoice",
+        "working": "In progress",
+        "done": "Done"
+      },
+      "status": {
+        "sent": "Sent",
+        "offered": "Offer is waiting for you",
+        "accepted": "Accepted",
+        "declined": "Declined",
+        "closed": "Withdrawn"
+      },
+      "work": {
+        "in_progress": {
+          "chip": "In progress",
+          "title": "We're working on it",
+          "text": "Your request is in progress. You can follow its status here."
+        },
+        "done": {
+          "chip": "Done",
+          "title": "Done",
+          "text": "The work on this request is finished."
+        }
+      },
+      "gift": "Gift",
+      "free": "Free",
+      "state": {
+        "sent": "We have your request. You will find our answer here.",
+        "offered": "The offer is ready. Have a look and accept it if it suits you.",
+        "offeredGift": "This one is on us. Accept the gift and we'll get started.",
+        "acceptedInvoice": "The offer is accepted. Invoice {number} is in your profile, under <link>Offers and invoices</link>.",
+        "accepted": "The offer is accepted. The invoice follows as soon as we confirm it; you will find it under <link>Offers and invoices</link>.",
+        "acceptedGift": "Gift accepted. We're doing this free of charge – there will be no invoice.",
+        "acceptedFree": "Request accepted. We're doing this free of charge – no offer and no invoice.",
+        "declined": "This request was declined, or the offer has expired.",
+        "closed": "This request was withdrawn."
+      },
+      "offer": {
+        "label": "Offer {number}",
+        "giftLabel": "Gift · offer {number}",
+        "free": "Free",
+        "regularValue": "Regular price {amount}",
+        "validUntil": "Valid until {date}",
+        "pdf": "Offer (PDF)",
+        "elsewhere": "You will find offer {number} under <link>Offers and invoices</link>."
+      },
+      "invoicePdf": "Invoice (PDF)"
+    },
+    "withdraw": {
+      "button": "Withdraw request",
+      "title": "Withdraw the request?",
+      "text": "We will no longer work on the request “{title}”. You can send a new one whenever you like.",
+      "yes": "Yes, withdraw",
+      "sending": "Withdrawing …",
+      "done": "The request “{title}” has been withdrawn.",
+      "conflict": "This request has already been handled in the meantime. The list is up to date now."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "issues": {
+    "title": "Fehler melden",
+    "lead": "Etwas funktioniert nicht, wie es soll? Beschreiben Sie uns, was passiert. Hier verfolgen Sie, wie weit wir mit jeder Meldung sind.",
+    "form": {
+      "title": "Neue Meldung",
+      "project": "In welchem Projekt?",
+      "titleLabel": "Kurzer Titel",
+      "descriptionLabel": "Beschreibung",
+      "descriptionHint": "Was passiert, und was haben Sie erwartet?",
+      "whereLabel": "Wo tritt es auf?",
+      "whereHint": "Adresse der Seite oder Bildschirm in der App.",
+      "optional": "freiwillig",
+      "counter": "{count} / {max}",
+      "severityLabel": "Wie sehr stört es Sie?",
+      "severity": {
+        "blocking": {
+          "title": "Blockiert die Arbeit",
+          "text": "Ich kann die Website oder die App nicht benutzen."
+        },
+        "annoying": {
+          "title": "Stört",
+          "text": "Es geht, erschwert aber die Benutzung."
+        },
+        "minor": {
+          "title": "Kleinigkeit",
+          "text": "Nicht eilig, sollte aber behoben werden."
+        }
+      },
+      "filesLabel": "Bildschirmfotos",
+      "filesAdd": "Bildschirmfotos hinzufügen",
+      "filesHint": "Bis zu {max} Dateien · JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT oder ZIP · höchstens 25 MB je Datei",
+      "filesListLabel": "Dateien zur Meldung",
+      "for": "Meldung für das Projekt: {project}",
+      "submit": "Meldung senden",
+      "sending": "Wird gesendet …",
+      "sent": "Ihre Meldung ist gesendet. Hier verfolgen Sie, wie weit wir sind.",
+      "errors": {
+        "titleShort": "Schreiben Sie einen kurzen Titel.",
+        "titleLong": "Der Titel ist zu lang. Höchstens {max} Zeichen.",
+        "descriptionShort": "Beschreiben Sie, was passiert – mindestens in einem Satz.",
+        "descriptionLong": "Die Beschreibung ist zu lang. Höchstens {max} Zeichen.",
+        "whereLong": "Dieses Feld ist zu lang. Höchstens {max} Zeichen.",
+        "severity": "Wählen Sie, wie sehr der Fehler Sie stört.",
+        "tooManyFiles": "Zu einer Meldung gehören höchstens {max} Dateien.",
+        "waitUploads": "Warten Sie, bis die Dateien gesendet sind.",
+        "fixUploads": "Entfernen Sie die Dateien mit Fehler oder senden Sie sie noch einmal.",
+        "gone": "Das Projekt oder eine Datei ist nicht mehr verfügbar. Laden Sie die Seite neu und versuchen Sie es noch einmal."
+      }
+    },
+    "list": {
+      "title": "Ihre Meldungen",
+      "count": "{count, plural, one {# Meldung} other {# Meldungen}}",
+      "empty": {
+        "title": "Noch keine Meldungen",
+        "text": "Wenn etwas nicht funktioniert, wie es soll, melden Sie es oben. Hier verfolgen Sie, wie weit wir sind."
+      },
+      "sentBy": "Gemeldet {date} · {name}",
+      "updated": "Letzte Änderung: {date}",
+      "description": "Beschreibung",
+      "where": "Wo es auftritt",
+      "files": "Anhänge",
+      "reply": "Antwort von ApexStack",
+      "stepsLabel": "Stand der Meldung",
+      "step": {
+        "reported": "Gemeldet",
+        "in_progress": "In Arbeit",
+        "resolved": "Behoben"
+      },
+      "status": {
+        "reported": "Gemeldet",
+        "in_progress": "In Arbeit",
+        "resolved": "Behoben",
+        "rejected": "Kein Fehler"
+      },
+      "severity": {
+        "blocking": "Blockiert die Arbeit",
+        "annoying": "Stört",
+        "minor": "Kleinigkeit"
+      },
+      "state": {
+        "reported": "Ihre Meldung liegt bei uns. Hier sehen Sie, wann wir daran arbeiten.",
+        "in_progress": "Wir arbeiten daran.",
+        "resolved": "Das ist behoben. Wenn es weiterhin nicht geht, sagen Sie uns Bescheid.",
+        "rejected": "Wir haben hier keinen Fehler gefunden. Wenn es weiterhin auftritt, sagen Sie uns Bescheid."
+      }
+    },
+    "reopen": {
+      "button": "Geht noch nicht",
+      "title": "Geht noch nicht?",
+      "text": "Schreiben Sie, was bei „{title}“ weiterhin passiert. Wir öffnen die Meldung wieder.",
+      "label": "Ihr Kommentar",
+      "counter": "{count} / {max}",
+      "submit": "Senden",
+      "sending": "Wird gesendet …",
+      "required": "Schreiben Sie, was weiterhin nicht geht.",
+      "tooLong": "Der Kommentar ist zu lang. Höchstens {max} Zeichen.",
+      "done": "Die Meldung „{title}“ ist wieder offen.",
+      "conflict": "Diese Meldung wurde inzwischen schon geändert. Die Liste ist jetzt aktuell."
+    }
+  }
+}

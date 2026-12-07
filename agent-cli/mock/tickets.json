@@ -1,0 +1,78 @@
+{
+  "_hinweis": "Mock-Daten für den Ticket-Befehl. Form = AgentTicket aus VORGABE-CONTROL-CENTER.md Abschnitt 16.3. Nur zum Testen offline, keine echten Kundendaten verschicken.",
+  "tickets": [
+    {
+      "ref": "G-2026-0031",
+      "kind": "issue",
+      "customer": { "id": "K-0001", "name": "ĐURIŠIĆ COMPANY" },
+      "project": { "id": "P-GO4Y-APP", "name": "Go4Y – Fahrgast-App", "type": "app" },
+      "title": "Dugme \"Rezerviši\" ne radi na telefonu",
+      "status": "reported",
+      "severity": "blocking",
+      "description": "Na iPhone-u, kad kliknem Rezerviši, ništa se ne dešava. Na računaru radi normalno.",
+      "where": "Ekran ture → dugme Rezerviši",
+      "files": [{ "id": "f1", "name": "screenshot-iphone.png", "size": 184320 }],
+      "createdAt": "2026-11-24T17:40:00Z",
+      "updatedAt": "2026-11-24T17:40:00Z",
+      "history": [
+        { "at": "2026-11-24T17:40:00Z", "by": "customer", "type": "created", "status": "reported", "text": "Dugme Rezerviši ne radi na telefonu." }
+      ]
+    },
+    {
+      "ref": "G-2026-0032",
+      "kind": "issue",
+      "customer": { "id": "K-0001", "name": "ĐURIŠIĆ COMPANY" },
+      "project": { "id": "P-GO4Y-WEB", "name": "Go4Y – Sajt", "type": "website" },
+      "title": "Slike se ne učitavaju na stranici ture",
+      "status": "in_progress",
+      "severity": "annoying",
+      "description": "Na stranici pojedinačne ture slike ostaju prazne, samo sivi okvir.",
+      "where": "go4y.net → tura → galerija",
+      "files": [],
+      "createdAt": "2026-11-23T09:10:00Z",
+      "updatedAt": "2026-11-24T08:05:00Z",
+      "history": [
+        { "at": "2026-11-23T09:10:00Z", "by": "customer", "type": "created", "status": "reported", "text": "Slike se ne učitavaju." },
+        { "at": "2026-11-24T08:05:00Z", "by": "agent", "type": "status", "status": "in_progress", "text": null }
+      ]
+    },
+    {
+      "ref": "Z-2026-0007",
+      "kind": "request",
+      "customer": { "id": "K-0001", "name": "ĐURIŠIĆ COMPANY" },
+      "project": { "id": "P-GO4Y-APP", "name": "Go4Y – Fahrgast-App", "type": "app" },
+      "title": "Uređivač",
+      "status": "accepted",
+      "severity": null,
+      "items": ["Uređivač sadržaja"],
+      "note": "Želim sam da mijenjam tekstove i cijene bez da vas zovem.",
+      "offerNumber": "P-2026-0019",
+      "invoiceNumber": null,
+      "createdAt": "2026-11-22T12:00:00Z",
+      "updatedAt": "2026-11-24T13:30:00Z",
+      "history": [
+        { "at": "2026-11-22T12:00:00Z", "by": "customer", "type": "created", "status": "sent", "text": "Uređivač." },
+        { "at": "2026-11-23T10:00:00Z", "by": "apexstack", "type": "status", "status": "offered", "text": null },
+        { "at": "2026-11-24T13:30:00Z", "by": "customer", "type": "status", "status": "accepted", "text": null }
+      ]
+    },
+    {
+      "ref": "Z-2026-0008",
+      "kind": "request",
+      "customer": { "id": "K-0001", "name": "ĐURIŠIĆ COMPANY" },
+      "project": { "id": "P-GO4Y-WEB", "name": "Go4Y – Sajt", "type": "website" },
+      "title": "Galerija slika po turi",
+      "status": "sent",
+      "severity": null,
+      "items": ["Galerija slika", "Izmjena na sajtu"],
+      "note": "Do 6 slika po turi, ja ih unosim.",
+      "offerNumber": null,
+      "invoiceNumber": null,
+      "createdAt": "2026-11-24T18:20:00Z",
+      "updatedAt": "2026-11-24T18:20:00Z",
+      "history": [
+        { "at": "2026-11-24T18:20:00Z", "by": "customer", "type": "created", "status": "sent", "text": "Galerija slika po turi." }
+      ]
+    }
+  ]
+}

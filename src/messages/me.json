@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Zona za klijente",
+    "description": "Zona za klijente ApexStackStudio: tvoji projekti na jednom mjestu."
+  },
+  "common": {
+    "zone": "Zona za klijente",
+    "skip": "Preskoči na sadržaj",
+    "language": "Jezik",
+    "languageCurrent": "Jezik: {name}",
+    "showPassword": "Prikaži lozinku",
+    "hidePassword": "Sakrij lozinku",
+    "backToLogin": "Nazad na prijavu",
+    "backToSite": "Nazad na sajt",
+    "newTab": "otvara se u novom prozoru"
+  },
+  "errors": {
+    "field": {
+      "required": "Ovo polje je obavezno.",
+      "email": "Unesi ispravnu e-mail adresu.",
+      "tooShort": "Lozinka mora imati najmanje {min} znakova.",
+      "tooLong": "Unos je predug.",
+      "mismatch": "Lozinke se ne poklapaju.",
+      "sameAsOld": "Nova lozinka mora biti drugačija od stare."
+    },
+    "form": {
+      "check": "Provjeri označena polja.",
+      "origin": "Zahtjev nije stigao sa ove stranice. Osvježi stranicu i pokušaj ponovo.",
+      "credentials": "E-mail ili lozinka nijesu tačni.",
+      "locked": "Previše neuspjelih pokušaja. Pokušaj ponovo za {minutes, plural, one {# minut} few {# minuta} other {# minuta}}.",
+      "refused": "Pristup za ovaj nalog je isključen. Javi se ApexStack-u.",
+      "unavailable": "Trenutno ne možemo da završimo zahtjev. Pokušaj ponovo za koji minut.",
+      "rateLimited": "Previše pokušaja. Sačekaj malo i pokušaj ponovo.",
+      "invitationInvalid": "Pozivnica više ne važi. Javi se ApexStack-u i poslaćemo ti novu.",
+      "emailTaken": "Za ovu e-mail adresu već postoji nalog. Prijavi se.",
+      "tokenInvalid": "Link više ne važi. Zatraži novi."
+    }
+  },
+  "login": {
+    "title": "Prijava",
+    "lead": "Prijavi se da vidiš svoje projekte.",
+    "email": "E-mail adresa",
+    "password": "Lozinka",
+    "forgot": "Zaboravljena lozinka?",
+    "submit": "Prijavi se",
+    "submitting": "Prijavljivanje …",
+    "invited": "Nalog se otvara preko pozivnice. Link dobijaš od nas e-mailom.",
+    "notice": {
+      "loggedOut": "Odjava je uspjela.",
+      "passwordChanged": "Lozinka je promijenjena. Prijavi se novom lozinkom.",
+      "accessOff": "Pristup za ovaj nalog je isključen. Javi se ApexStack-u.",
+      "sessionEnded": "Sesija je istekla. Prijavi se ponovo."
+    }
+  },
+  "register": {
+    "title": "Otvori nalog",
+    "lead": "Pozivnica za <b>{customer}</b> – izaberi lozinku i ulaziš u zonu.",
+    "email": "E-mail adresa",
+    "emailHint": "Adresa je vezana za pozivnicu i ne može se mijenjati.",
+    "name": "Ime i prezime",
+    "password": "Lozinka",
+    "passwordHint": "Najmanje {min} znakova.",
+    "repeat": "Ponovi lozinku",
+    "submit": "Otvori nalog",
+    "submitting": "Otvaranje naloga …",
+    "expires": "Pozivnica važi do {date}",
+    "invalid": {
+      "title": "Pozivnica ne važi",
+      "text": "Link je istekao, već je iskorišćen ili nije potpun. Provjeri da li je otvoren cijeli link iz e-maila.",
+      "contact": "Ako ne ide, javi se ApexStack-u i poslaćemo ti novu pozivnicu.",
+      "hasAccount": "Već imaš nalog?",
+      "login": "Prijavi se"
+    },
+    "unavailable": {
+      "title": "Pozivnicu trenutno ne možemo da provjerimo",
+      "text": "Pokušaj ponovo za koji minut. Tvoja pozivnica ostaje važeća.",
+      "retry": "Pokušaj ponovo"
+    },
+    "rateLimited": {
+      "title": "Previše pokušaja",
+      "text": "Sačekaj minut i otvori link ponovo. Tvoja pozivnica ostaje važeća.",
+      "retry": "Pokušaj ponovo"
+    },
+    "used": {
+      "title": "Ovaj link je već odradio svoj posao",
+      "text": "Pozivnica je iskorišćena i tvoj nalog već postoji. Nova registracija ne treba – samo se prijavi.",
+      "login": "Prijavi se",
+      "forgot": "Zaboravljena lozinka?",
+      "stamp": "ISKORIŠĆENO",
+      "ticket": "POZIVNICA",
+      "contact": "Misliš da je greška? Javi se ApexStack-u."
+    }
+  },
+  "forgot": {
+    "title": "Zaboravljena lozinka",
+    "lead": "Unesi e-mail adresu naloga. Poslaćemo ti link za novu lozinku.",
+    "email": "E-mail adresa",
+    "submit": "Pošalji link",
+    "submitting": "Slanje …",
+    "sent": {
+      "title": "Provjeri e-mail",
+      "text": "Ako nalog sa tom adresom postoji, upravo smo poslali link za novu lozinku. Važi {minutes} minuta.",
+      "spam": "Nema poruke? Pogledaj i neželjenu poštu."
+    }
+  },
+  "reset": {
+    "title": "Nova lozinka",
+    "lead": "Izaberi novu lozinku za svoj nalog.",
+    "password": "Nova lozinka",
+    "passwordHint": "Najmanje {min} znakova.",
+    "repeat": "Ponovi novu lozinku",
+    "submit": "Sačuvaj lozinku",
+    "submitting": "Čuvanje …",
+    "invalid": {
+      "title": "Link ne važi",
+      "text": "Link za novu lozinku važi 60 minuta i može se iskoristiti jednom.",
+      "again": "Zatraži novi link"
+    }
+  },
+  "nav": {
+    "label": "Dijelovi zone",
+    "overview": "Pregled",
+    "visitors": "Posjete",
+    "uptime": "Dostupnost",
+    "messages": "Poruke",
+    "files": "Fajlovi",
+    "billing": "Ponude i računi",
+    "approvals": "Odobrenja",
+    "reports": "Izvještaji",
+    "domains": "Domeni i održavanje",
+    "settings": "Podešavanja",
+    "more": "Više",
+    "moreTitle": "Svi dijelovi zone",
+    "close": "Zatvori",
+    "apps": "Aplikacije",
+    "addons": "Dodaci",
+    "issues": "Prijava greške"
+  },
+  "navShort": {
+    "overview": "Pregled",
+    "visitors": "Posjete",
+    "uptime": "Dostupnost",
+    "messages": "Poruke",
+    "files": "Fajlovi",
+    "billing": "Finansije",
+    "approvals": "Odobrenja",
+    "reports": "Izvještaji",
+    "domains": "Domeni",
+    "settings": "Podešavanja",
+    "apps": "Aplikacije",
+    "addons": "Dodaci",
+    "issues": "Greške"
+  },
+  "user": {
+    "menu": "Nalog i jezik",
+    "account": "Nalog",
+    "logout": "Odjavi se"
+  },
+  "home": {
+    "greeting": "Zdravo, {name}.",
+    "lead": "Ovdje vidiš dokle su tvoji projekti stigli i šta je sljedeće.",
+    "projects": "Tvoji projekti",
+    "empty": {
+      "title": "Još nema projekata",
+      "text": "Čim ti dodijelimo projekat, vidjećeš ga ovdje."
+    },
+    "unavailable": {
+      "title": "Podaci trenutno nijesu dostupni",
+      "text": "Ne možemo da učitamo tvoje projekte. Pokušaj ponovo za koji minut.",
+      "retry": "Pokušaj ponovo"
+    }
+  },
+  "project": {
+    "type": {
+      "website": "Sajt",
+      "app": "Aplikacija",
+      "webApp": "Web aplikacija",
+      "system": "Sistem u pozadini",
+      "other": "Projekat"
+    },
+    "stage": {
+      "planning": "Planiranje",
+      "development": "Razvoj",
+      "live": "Uživo",
+      "paused": "Pauzirano"
+    },
+    "stageLabel": "Stanje projekta",
+    "step": "Korak {current} od {total}",
+    "progress": "Završeno {percent} %",
+    "next": "Sljedeći korak",
+    "waiting": {
+      "customer": "Čeka na tebe",
+      "apexstack": "Radimo na tome"
+    },
+    "due": "do {date}",
+    "updated": "Ažurirano {date}",
+    "details": "Detalji projekta",
+    "detailsFor": "Detalji projekta {name}",
+    "visit": "Otvori {domain}"
+  },
+  "soon": {
+    "badge": "U pripremi",
+    "title": "Stiže u sljedećoj etapi",
+    "text": "Ovaj dio zone još gradimo. Čim bude spreman, naći ćeš ga ovdje.",
+    "back": "Nazad na pregled"
+  },
+  "notFound": {
+    "title": "Stranica ne postoji",
+    "text": "Adresa nije tačna ili je stranica uklonjena.",
+    "back": "Nazad na pregled"
+  },
+  "error": {
+    "title": "Nešto nije u redu",
+    "text": "Stranica se nije učitala. Pokušaj ponovo.",
+    "retry": "Pokušaj ponovo"
+  },
+  "mail": {
+    "reset": {
+      "subject": "Nova lozinka za Zonu za klijente",
+      "greeting": "Zdravo {name},",
+      "intro": "stigao je zahtjev za novu lozinku za Zonu za klijente. Klikni na dugme i izaberi je.",
+      "action": "Izaberi novu lozinku",
+      "validity": "Link važi {minutes} minuta i može se iskoristiti jednom.",
+      "ignore": "Ako zahtjev nije tvoj, zanemari ovu poruku. Tvoja lozinka ostaje ista.",
+      "closing": "Pozdrav,",
+      "signature": "Leo"
+    }
+  }
+}

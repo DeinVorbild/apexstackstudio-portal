@@ -1,0 +1,164 @@
+/*
+ * Arbeitsstand einer angenommenen Anfrage: „in Arbeit“ lebt (pulsierender Punkt, laufender Balken),
+ * „fertig“ steht ruhig da (Haken, der einmal aufspringt). Wer Bewegung reduziert hat, sieht beides ohne.
+ */
+.banner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 14px;
+  row-gap: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius-site-tile);
+  background: var(--color-site-peach);
+}
+.banner[data-work="done"] {
+  background: var(--color-site-ink-3);
+  box-shadow: inset 0 0 0 1px var(--color-site-line);
+}
+
+.mark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-site-accent);
+}
+/* heller Kern des Punkts */
+.mark::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-site-ink-2);
+  animation: w-core 1.8s ease-in-out infinite;
+}
+/* Ring, der sich vom Punkt löst */
+.mark::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--color-site-accent);
+  animation: w-ring 1.8s var(--ease-site-out) infinite;
+}
+.banner[data-work="done"] .mark {
+  background: var(--color-site-fg-1);
+  color: var(--color-site-ink-0);
+  animation: w-pop 0.55s var(--ease-site-out) backwards;
+}
+.banner[data-work="done"] .mark::before,
+.banner[data-work="done"] .mark::after {
+  content: none;
+}
+.mark svg {
+  width: 18px;
+  height: 18px;
+}
+
+.title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--color-site-fg-1);
+}
+.text {
+  margin-top: 2px;
+  font-size: var(--text-site-small);
+  line-height: var(--text-site-small--line-height);
+  color: var(--color-site-fg-2);
+}
+
+/* laufender Balken: kein Prozentwert, nur „es bewegt sich“ */
+.bar {
+  position: relative;
+  grid-column: 1 / -1;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 9999px;
+  background: rgb(255 90 31 / 0.2);
+}
+.bar::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 42%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, rgb(255 90 31 / 0.35), var(--color-site-accent) 55%, var(--color-site-ember));
+  animation: w-run 1.9s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Punkt im Abzeichen „U radu“ */
+.chipDot {
+  position: relative;
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-site-accent);
+}
+.chipDot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px var(--color-site-accent);
+  animation: w-ring 1.8s var(--ease-site-out) infinite;
+}
+
+@keyframes w-run {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+@keyframes w-ring {
+  from {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  75%,
+  to {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+@keyframes w-core {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.72);
+  }
+}
+@keyframes w-pop {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mark,
+  .mark::before,
+  .mark::after,
+  .chipDot::after,
+  .bar::before {
+    animation: none !important;
+  }
+  .mark::after,
+  .chipDot::after {
+    display: none;
+  }
+  /* ohne Bewegung: ein ruhiger, durchgehender Balken statt eines Stücks, das wie ein Prozentwert aussähe */
+  .bar::before {
+    width: 100%;
+    opacity: 0.45;
+  }
+}

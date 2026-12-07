@@ -1,0 +1,338 @@
+{
+  "writeCommon": {
+    "download": "Herunterladen",
+    "downloadNamed": "{name} herunterladen",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "retry": "Erneut versuchen",
+    "you": "Sie",
+    "apexstack": "ApexStack",
+    "conversation": {
+      "title": "Unterhaltung",
+      "label": "Antworten",
+      "placeholder": "Nachricht schreiben…",
+      "send": "Senden",
+      "sending": "Wird gesendet…",
+      "sent": "Nachricht gesendet.",
+      "closed": "Diese Unterhaltung ist geschlossen.",
+      "required": "Schreiben Sie eine Nachricht, bevor Sie senden.",
+      "tooLong": "Die Nachricht ist zu lang (höchstens {max}).",
+      "counter": "{count} / {max}",
+      "autoNote": "Der ApexStack-Assistent kann automatisch antworten."
+    },
+    "noProject": "Ohne Projekt",
+    "today": "Heute",
+    "yesterday": "Gestern",
+    "dateShort": "{day}. {month}",
+    "dateLong": "{day}. {month} {year}",
+    "months": {
+      "m1": "Jan.",
+      "m2": "Feb.",
+      "m3": "März",
+      "m4": "Apr.",
+      "m5": "Mai",
+      "m6": "Juni",
+      "m7": "Juli",
+      "m8": "Aug.",
+      "m9": "Sept.",
+      "m10": "Okt.",
+      "m11": "Nov.",
+      "m12": "Dez."
+    },
+    "errors": {
+      "network": "Keine Verbindung zum Server. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.",
+      "unavailable": "Das geht im Moment nicht. Versuchen Sie es in einer Minute erneut.",
+      "rateLimited": "Zu viele Anfragen auf einmal. Warten Sie kurz und versuchen Sie es erneut.",
+      "forbidden": "Die Anfrage kam nicht von dieser Seite. Laden Sie die Seite neu und versuchen Sie es erneut.",
+      "invalid": "Die Eingabe ist nicht gültig. Prüfen Sie sie und versuchen Sie es erneut.",
+      "notFound": "Das gibt es nicht mehr. Laden Sie die Seite neu."
+    },
+    "unavailable": {
+      "title": "Die Daten sind gerade nicht erreichbar",
+      "text": "Dieser Teil der Zone lässt sich im Moment nicht laden. Versuchen Sie es in einer Minute erneut.",
+      "retry": "Erneut versuchen"
+    }
+  },
+  "chat": {
+    "title": "Nachrichten",
+    "lead": "Hier schreiben Sie uns direkt. Ein Gespräch für alle Ihre Projekte.",
+    "partner": "ApexStack",
+    "partnerHint": "Ein Gespräch für alle Ihre Projekte",
+    "logLabel": "Gespräch mit ApexStack",
+    "unreadBadge": "{count, plural, one {# ungelesene Nachricht} other {# ungelesene Nachrichten}}",
+    "empty": {
+      "title": "Schreiben Sie uns die erste Nachricht",
+      "text": "Eine Frage, eine Idee oder Material für Ihr Projekt – hier ist der richtige Ort. Die Antwort kommt in dieses Gespräch."
+    },
+    "beginning": "Beginn des Gesprächs",
+    "loadOlder": "Ältere Nachrichten laden",
+    "loadingOlder": "Wird geladen …",
+    "olderFailed": "Die älteren Nachrichten ließen sich nicht laden. Versuchen Sie es erneut.",
+    "newMarker": "Neu",
+    "jumpToNew": "Neue Nachrichten",
+    "announceNew": "Neue Nachricht: {name}",
+    "offline": "Die Verbindung ist unterbrochen. Wir versuchen es erneut …",
+    "input": {
+      "label": "Nachricht",
+      "placeholder": "Nachricht schreiben …",
+      "send": "Senden",
+      "hint": "Enter sendet · Umschalt + Enter für eine neue Zeile",
+      "counter": "{count} / {max}",
+      "tooLong": "Die Nachricht ist zu lang. Höchstens {max} Zeichen.",
+      "waitUploads": "Warten Sie, bis die Dateien hochgeladen sind.",
+      "fixUploads": "Entfernen Sie die Dateien mit Fehler oder laden Sie sie erneut hoch."
+    },
+    "attach": {
+      "button": "Datei anhängen",
+      "drop": "Dateien hier ablegen",
+      "listLabel": "Dateien zu dieser Nachricht",
+      "waiting": "Wartet",
+      "uploading": "Wird hochgeladen: {percent} %",
+      "done": "Bereit",
+      "remove": "{name} entfernen",
+      "retry": "{name} erneut hochladen",
+      "tooMany": "Eine Nachricht kann höchstens {max} Dateien haben.",
+      "tooLarge": "Größer als 25 MB.",
+      "type": "Dieser Dateityp ist nicht erlaubt.",
+      "empty": "Die Datei ist leer.",
+      "failed": "Das Hochladen ist fehlgeschlagen."
+    },
+    "status": {
+      "sending": "Wird gesendet …",
+      "sent": "Gesendet",
+      "read": "Gelesen",
+      "failed": "Nicht gesendet"
+    },
+    "failed": {
+      "network": "Keine Verbindung zum Server.",
+      "rateLimited": "Zu viele Nachrichten auf einmal. Warten Sie kurz.",
+      "invalid": "Die Nachricht wurde nicht angenommen.",
+      "unavailable": "Die Nachricht lässt sich im Moment nicht senden.",
+      "retry": "Erneut senden",
+      "discard": "Löschen"
+    },
+    "file": {
+      "download": "{name} herunterladen ({size})"
+    }
+  },
+  "files": {
+    "title": "Dateien",
+    "lead": "Schicken Sie uns Logo, Texte und Fotos – und laden Sie herunter, was wir Ihnen geschickt haben.",
+    "upload": {
+      "title": "Dateien senden",
+      "drop": "Dateien hierher ziehen",
+      "dropActive": "Loslassen, um die Dateien zu senden",
+      "or": "oder",
+      "choose": "Dateien auswählen",
+      "hint": "JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT oder ZIP · höchstens 25 MB je Datei",
+      "project": "Projekt",
+      "category": "Art",
+      "queueLabel": "Dateien, die gesendet werden",
+      "waiting": "Wartet",
+      "uploading": "Wird hochgeladen: {percent} %",
+      "done": "Gesendet",
+      "remove": "{name} aus der Liste entfernen",
+      "retry": "{name} erneut hochladen",
+      "clear": "Liste leeren",
+      "summary": "{done} von {total} gesendet",
+      "allDone": "{count, plural, one {# Datei gesendet.} other {# Dateien gesendet.}}",
+      "errors": {
+        "tooLarge": "Größer als 25 MB. Verkleinern Sie die Datei oder senden Sie sie in mehreren Teilen.",
+        "type": "Dieser Dateityp ist nicht erlaubt. Möglich sind JPG, PNG, WebP, HEIC, SVG, PDF, DOCX, XLSX, TXT und ZIP.",
+        "mismatch": "Der Inhalt passt nicht zur Dateiendung, oder der Typ ist nicht erlaubt.",
+        "empty": "Die Datei ist leer.",
+        "project": "Das gewählte Projekt ist nicht mehr verfügbar. Laden Sie die Seite neu.",
+        "failed": "Das Hochladen ist fehlgeschlagen."
+      }
+    },
+    "category": {
+      "material": "Material",
+      "design": "Entwurf",
+      "document": "Dokument",
+      "other": "Sonstiges"
+    },
+    "filter": {
+      "label": "Dateien anzeigen",
+      "all": "Alle Dateien"
+    },
+    "list": {
+      "title": "Gesendete und erhaltene Dateien",
+      "count": "{count, plural, one {# Datei} other {# Dateien}}",
+      "name": "Name",
+      "project": "Projekt",
+      "category": "Art",
+      "size": "Größe",
+      "date": "Datum",
+      "from": "Von",
+      "fromApexstack": "ApexStack · {name}"
+    },
+    "empty": {
+      "title": "Noch keine Dateien",
+      "text": "Sobald Sie uns eine Datei schicken oder wir Ihnen, erscheint sie hier.",
+      "filtered": "Zu diesem Projekt gibt es noch keine Dateien."
+    }
+  },
+  "billing": {
+    "title": "Angebote und Rechnungen",
+    "lead": "Sehen Sie Angebote an, nehmen Sie sie hier an und laden Sie Rechnungen als PDF herunter.",
+    "pdf": "PDF herunterladen",
+    "pdfNamed": "PDF herunterladen: {name}",
+    "project": "Projekt",
+    "offers": {
+      "title": "Angebote",
+      "empty": "Im Moment gibt es keine Angebote."
+    },
+    "offer": {
+      "label": "Angebot {number}",
+      "untitled": "Angebot",
+      "sentOn": "Gesendet am {date}",
+      "validUntil": "Gültig bis {date}",
+      "textLabel": "Was wir machen",
+      "textMore": "Alles zeigen",
+      "textLess": "Weniger zeigen",
+      "accept": "Angebot annehmen",
+      "acceptGift": "Geschenk annehmen",
+      "gift": "Geschenk",
+      "free": "Kostenlos",
+      "regularValue": "Regulärer Preis {amount}",
+      "giftNote": "Ein Geschenk – kostenlos und ohne Rechnung.",
+      "acceptedBy": "Angenommen: {name}, {date}",
+      "question": "Haben Sie eine Frage oder einen Änderungswunsch? <link>Schreiben Sie uns unter Nachrichten.</link>",
+      "status": {
+        "sent": "Wartet auf Ihre Antwort",
+        "accepted": "Angenommen",
+        "declined": "Abgelehnt",
+        "expired": "Abgelaufen"
+      },
+      "confirm": {
+        "title": "Angebot annehmen?",
+        "text": "Sie nehmen das Angebot {number} über {amount} an. Die Annahme lässt sich in der Zone nicht zurücknehmen.",
+        "yes": "Ja, ich nehme an",
+        "sending": "Wird angenommen …"
+      },
+      "confirmGift": {
+        "title": "Geschenk annehmen?",
+        "text": "Sie nehmen das Geschenk aus Angebot {number} an. Sie zahlen nichts, und es kommt keine Rechnung."
+      },
+      "done": "Das Angebot {number} ist angenommen. Die Rechnung kommt in Ihr Profil, sobald wir sie bestätigt haben. Vielen Dank!",
+      "doneInvoice": "Das Angebot {number} ist angenommen. Die Rechnung {invoice} liegt jetzt unter „Rechnungen“. Vielen Dank!",
+      "doneGift": "Das Geschenk aus Angebot {number} ist angenommen. Wir legen los.",
+      "conflict": "Dieses Angebot wurde inzwischen schon bearbeitet. Die Liste ist jetzt aktuell."
+    },
+    "invoices": {
+      "title": "Rechnungen",
+      "empty": "Noch keine Rechnungen.",
+      "open": "Zu zahlen",
+      "allPaid": "Keine offenen Rechnungen.",
+      "openCount": "{count, plural, one {# offene Rechnung} other {# offene Rechnungen}}",
+      "overdueCount": "{count, plural, one {# überfällig} other {# überfällig}}"
+    },
+    "invoice": {
+      "label": "Rechnung {number}",
+      "number": "Nummer",
+      "issued": "Datum",
+      "due": "Fällig am",
+      "total": "Betrag",
+      "paid": "Bezahlt",
+      "state": "Stand",
+      "issuedOn": "Ausgestellt am {date}",
+      "dueOn": "Fällig am {date}",
+      "paidOf": "Bezahlt {paid} von {total}",
+      "status": {
+        "open": "Offen",
+        "partially_paid": "Teilweise bezahlt",
+        "paid": "Bezahlt",
+        "overdue": "Überfällig",
+        "cancelled": "Storniert"
+      }
+    }
+  },
+  "approvals": {
+    "title": "Freigaben",
+    "lead": "Sehen Sie den Entwurf an und geben Sie ihn frei – oder schreiben Sie uns, was wir ändern sollen.",
+    "pending": "Wartet auf Sie",
+    "done": "Beantwortet",
+    "empty": {
+      "title": "Im Moment gibt es nichts freizugeben",
+      "text": "Sobald wir einen Entwurf vorbereitet haben, finden Sie ihn hier."
+    },
+    "nonePending": "Im Moment wartet nichts auf Sie.",
+    "requested": "Gesendet am {date}",
+    "preview": "Vorschau öffnen",
+    "files": "Dateien zum Entwurf",
+    "approve": "Freigeben",
+    "changes": "Änderungen wünschen",
+    "comment": "Kommentar",
+    "responded": "{name} · {date}",
+    "status": {
+      "pending": "Wartet auf Antwort",
+      "approved": "Freigegeben",
+      "changes_requested": "Änderungen gewünscht"
+    },
+    "dialog": {
+      "approveTitle": "Entwurf freigeben?",
+      "approveText": "Sie geben „{title}“ frei. Die Antwort lässt sich in der Zone danach nicht mehr ändern.",
+      "approveComment": "Kommentar (freiwillig)",
+      "approveSubmit": "Ja, ich gebe frei",
+      "changesTitle": "Was sollen wir ändern?",
+      "changesText": "Beschreiben Sie, was an „{title}“ geändert werden soll.",
+      "changesComment": "Ihr Kommentar",
+      "changesSubmit": "Kommentar senden",
+      "sending": "Wird gesendet …",
+      "counter": "{count} / {max}",
+      "required": "Schreiben Sie, was geändert werden soll.",
+      "tooLong": "Der Kommentar ist zu lang. Höchstens {max} Zeichen."
+    },
+    "result": {
+      "approved": "„{title}“ ist freigegeben. Vielen Dank!",
+      "changes": "Ihr Kommentar zu „{title}“ ist gesendet.",
+      "conflict": "Dieser Entwurf wurde schon beantwortet. Die Liste ist jetzt aktuell."
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "lead": "Ihr Konto, Sprache, Mitteilungen und Passwort.",
+    "account": {
+      "title": "Konto",
+      "name": "Vor- und Nachname",
+      "email": "E-Mail-Adresse",
+      "customer": "Kunde",
+      "note": "Name und E-Mail-Adresse ändern wir für Sie. Schreiben Sie uns unter Nachrichten."
+    },
+    "language": {
+      "title": "Sprache",
+      "text": "Die Sprache der Zone und der E-Mails, die wir Ihnen schicken.",
+      "selected": "ausgewählt"
+    },
+    "notifications": {
+      "title": "Mitteilungen per E-Mail",
+      "text": "Wenn wir antworten und Sie die Nachricht nach 10 Minuten noch nicht gelesen haben, schicken wir Ihnen eine E-Mail mit einem Link in die Zone. Der Text der Nachricht steht nicht in der E-Mail.",
+      "label": "E-Mail, wenn eine Antwort kommt",
+      "on": "Eingeschaltet",
+      "off": "Ausgeschaltet",
+      "savedOn": "Die Mitteilungen sind eingeschaltet.",
+      "savedOff": "Die Mitteilungen sind ausgeschaltet.",
+      "failed": "Die Einstellung wurde nicht gespeichert. Versuchen Sie es in einer Minute erneut.",
+      "unavailable": "Diese Einstellung ist gerade nicht erreichbar. Versuchen Sie es in einer Minute erneut."
+    },
+    "password": {
+      "title": "Passwort",
+      "text": "Nach der Änderung melden wir alle anderen Geräte ab. Dieses Gerät bleibt angemeldet.",
+      "current": "Aktuelles Passwort",
+      "next": "Neues Passwort",
+      "hint": "Mindestens {min} Zeichen.",
+      "repeat": "Neues Passwort wiederholen",
+      "submit": "Passwort ändern",
+      "submitting": "Wird gespeichert …",
+      "success": "Das Passwort ist geändert. Andere Geräte sind abgemeldet.",
+      "wrongCurrent": "Das aktuelle Passwort stimmt nicht."
+    },
+    "sessions": {
+      "title": "Abmelden",
+      "text": "Melden Sie sich auf diesem Gerät ab – oder auf allen Geräten zugleich.",
+      "logout": "Abmelden",
+      "everywhere": "Überall abmelden",
+      "everywhereHint": "„Überall abmelden“ beendet alle Sitzungen, auch auf diesem Gerät."
+    }
+  }
+}

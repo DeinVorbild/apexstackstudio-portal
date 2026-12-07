@@ -1,0 +1,20 @@
+# Auf dem Server unter /opt/apex-portal. Einstellungen und Geheimnisse NUR in /etc/apex-portal/env (Rechte 600).
+services:
+  portal:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: apex-portal:latest
+    container_name: apex-portal
+    restart: unless-stopped
+    # host: erreicht das Control Center unter 127.0.0.1:4100 und ist selbst nur auf 127.0.0.1:3020 erreichbar
+    network_mode: host
+    env_file: /etc/apex-portal/env
+    volumes:
+      - /var/lib/apex-portal:/data
+    mem_limit: 768m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
