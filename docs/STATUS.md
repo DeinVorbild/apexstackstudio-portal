@@ -606,3 +606,12 @@ samt Passwort im Control Center beim Kunden unter „E-Mail“ ein; das Panel si
 **Geprüft:** `npx tsc --noEmit` ohne Fehler · Unit 510 Tests grün (23 neu: `mail-api`, `mail-cc`) · HTTP 18 grün · Build ohne
 Fehler · Chromium gegen den gebauten Server (strenge CSP): Lesen, Bilder-Sperre, Antworten, Senden, 1440/1180 px und iPhone 15,
 keine Konsolenfehler. **Nicht geprüft:** gegen das echte Control Center und einen echten Mailserver; en/de im Browser.
+
+## Gebaut am 07.12.2026 spät, NICHT ausgerollt: Desktop-Programm Windows/macOS (`desktop/`)
+
+Leo will ein Programm für Windows und Mac, das er an Kunden schickt. `desktop/` (Tauri 2) öffnet
+`https://portal.apexstackstudio.com` in einem eigenen Fenster; Bau über GitHub Actions „Desktop-Programm“ (`.exe`, `.dmg`).
+Sicherheit: die Seite hat keine App-Rechte; fremde Adressen und neue Fenster → Standard-Browser; Downloads → „Downloads“.
+**Geprüft:** `cargo check` und `tauri build --no-bundle` unter Linux, Start unter Xvfb gegen den gebauten Server (Anmeldeseite
+erscheint). **Nicht geprüft:** Bau und Start unter Windows/macOS (läuft erst über den Workflow), Signatur fehlt (siehe
+`desktop/README.md`). Voraussetzung: das Panel läuft unter portal.apexstackstudio.com.
