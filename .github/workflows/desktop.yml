@@ -13,6 +13,11 @@ on:
         description: "Adresse des Panels (leer = https://portal.apexstackstudio.com/)"
         required: false
         default: ""
+      release:
+        description: "Als Download-Release veröffentlichen (Tag v<Version>, Link …/releases/latest)"
+        type: boolean
+        required: false
+        default: false
   push:
     branches: [main]
     paths:
@@ -81,3 +86,40 @@ jobs:
           path: ${{ matrix.files }}
           if-no-files-found: error
           retention-days: 30
+
+  # Stellt die Installer als öffentliches GitHub-Release bereit, damit Kunden einen festen Link bekommen:
+  # https://github.com/deinvorbild/apexstackstudio-portal/releases/latest/download/ApexStackStudio-Setup.exe
+  release:
+    name: Download-Release
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.release == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+
+      - name: Release anlegen oder aktualisieren
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION=$(node -p "require('./desktop/src-tauri/tauri.conf.json').version")
+          TAG="v$VERSION"
+          mkdir -p upload
+          cp dist/apexstackstudio-windows/*.exe upload/ApexStackStudio-Setup.exe
+          cp dist/apexstackstudio-macos/*.dmg upload/ApexStackStudio-macOS.dmg
+          NOTES="ApexStackStudio – Zona za klijente $VERSION
+
+          Windows: ApexStackStudio-Setup.exe herunterladen und starten. Noch nicht signiert: bei der SmartScreen-Warnung auf „Weitere Informationen“ → „Trotzdem ausführen“ klicken.
+          macOS (Apple Silicon): ApexStackStudio-macOS.dmg öffnen, Programm in „Programme“ ziehen, beim ersten Start Rechtsklick → „Öffnen“."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" upload/* --clobber
+          else
+            gh release create "$TAG" upload/* --target "$GITHUB_SHA" --title "ApexStackStudio $VERSION" --notes "$NOTES" --latest
+          fi
