@@ -25,7 +25,7 @@ on:
       - .github/workflows/desktop.yml
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: desktop-${{ github.ref }}
@@ -45,11 +45,13 @@ jobs:
             bundles: nsis
             artifact: apexstackstudio-windows
             files: desktop/src-tauri/target/release/bundle/nsis/*.exe
+            release_name: ApexStackStudio-Setup.exe
           - name: macOS (Apple Silicon)
             os: macos-latest
             bundles: app,dmg
             artifact: apexstackstudio-macos
             files: desktop/src-tauri/target/release/bundle/dmg/*.dmg
+            release_name: ApexStackStudio-macOS.dmg
 
     steps:
       - uses: actions/checkout@v5
@@ -87,39 +89,21 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-  # Stellt die Installer als öffentliches GitHub-Release bereit, damit Kunden einen festen Link bekommen:
-  # https://github.com/deinvorbild/apexstackstudio-portal/releases/latest/download/ApexStackStudio-Setup.exe
-  release:
-    name: Download-Release
-    needs: build
-    if: github.event_name == 'workflow_dispatch' && github.event.inputs.release == 'true'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v5
 
-      - uses: actions/download-artifact@v4
-        with:
-          path: dist
-
-      - name: Release anlegen oder aktualisieren
+      # Stellt den Installer als öffentliches GitHub-Release bereit (fester Link für Kunden), z. B.
+      # https://github.com/deinvorbild/apexstackstudio-portal/releases/latest/download/ApexStackStudio-Setup.exe
+      # Jedes Betriebssystem lädt seine Datei selbst hoch, damit Windows nicht auf macOS warten muss.
+      - name: Download-Release anlegen oder aktualisieren
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.release == 'true'
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
         run: |
           set -euo pipefail
           VERSION=$(node -p "require('./desktop/src-tauri/tauri.conf.json').version")
           TAG="v$VERSION"
           mkdir -p upload
-          cp dist/apexstackstudio-windows/*.exe upload/ApexStackStudio-Setup.exe
-          cp dist/apexstackstudio-macos/*.dmg upload/ApexStackStudio-macOS.dmg
-          NOTES="ApexStackStudio – Zona za klijente $VERSION
-
-          Windows: ApexStackStudio-Setup.exe herunterladen und starten. Noch nicht signiert: bei der SmartScreen-Warnung auf „Weitere Informationen“ → „Trotzdem ausführen“ klicken.
-          macOS (Apple Silicon): ApexStackStudio-macOS.dmg öffnen, Programm in „Programme“ ziehen, beim ersten Start Rechtsklick → „Öffnen“."
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" upload/* --clobber
-          else
-            gh release create "$TAG" upload/* --target "$GITHUB_SHA" --title "ApexStackStudio $VERSION" --notes "$NOTES" --latest
-          fi
+          cp ${{ matrix.files }} "upload/${{ matrix.release_name }}"
+          NOTES="ApexStackStudio – Zona za klijente $VERSION. Windows: ApexStackStudio-Setup.exe herunterladen und starten; bei der SmartScreen-Warnung auf „Weitere Informationen“ → „Trotzdem ausführen“. macOS: ApexStackStudio-macOS.dmg öffnen, Programm in „Programme“ ziehen, beim ersten Start Rechtsklick → „Öffnen“."
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "ApexStackStudio $VERSION" --notes "$NOTES" --latest 2>/dev/null || true
+          gh release upload "$TAG" "upload/${{ matrix.release_name }}" --clobber
